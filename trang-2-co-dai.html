@@ -1839,9 +1839,13 @@ function renderDino3DSVG(id, spec) {
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 360" width="360" height="360">${defs}<rect width="360" height="360" fill="url(#${g('bg')})"/>${art}</svg>`;
 }
 
-    // Cached image resolver (13 Pixar WebP + 87 Sculpted 3D Clay SVGs)
+    // Cached image resolver (prioritizes external files in ./images/, falls back to 13 Pixar WebP + 87 Sculpted 3D Clay SVGs)
     const IMG_CACHE = {};
-    function getDinoImg(id) {
+    const EXT_IMG_CACHE = {};
+    const EXT_IMG_PENDING = {};
+    const DINO_BY_ID = Object.fromEntries(DINOS.map(d => [d.id, d]));
+
+    function getFallbackDinoImg(id) {
       if (IMG_CACHE[id]) return IMG_CACHE[id];
       if (PIXAR_MAP[id]) {
         IMG_CACHE[id] = PIXAR_MAP[id];
@@ -1854,6 +1858,118 @@ function renderDino3DSVG(id, spec) {
         return IMG_CACHE[id];
       }
       return '';
+    }
+
+    function getDinoImg(id) {
+      if (EXT_IMG_CACHE[id]) return EXT_IMG_CACHE[id];
+      return getFallbackDinoImg(id);
+    }
+
+    function getExternalImgCandidates(dino) {
+      const padNum = String(dino.num).padStart(2, '0');
+      const rawNum = String(dino.num);
+      const enSlug = (dino.enName || '').toLowerCase().replace(/[^a-z0-9-]+/g, '-').replace(/^-|-$/g, '');
+      const enCompact = enSlug.replace(/-/g, '');
+      const slugs = [dino.id];
+      if (enSlug && !slugs.includes(enSlug)) slugs.push(enSlug);
+      if (enCompact && !slugs.includes(enCompact)) slugs.push(enCompact);
+
+      const prefixes = [];
+      for (const s of slugs) prefixes.push(`images/${padNum}-${s}`);
+      if (rawNum !== padNum) {
+        for (const s of slugs) prefixes.push(`images/${rawNum}-${s}`);
+      }
+      for (const s of slugs) prefixes.push(`images/${s}`);
+      prefixes.push(`images/${padNum}`);
+      if (rawNum !== padNum) prefixes.push(`images/${rawNum}`);
+
+      const exts = ['webp', 'png', 'jpg', 'jpeg', 'svg'];
+      const candidates = [];
+      for (const p of prefixes) {
+        for (const ext of exts) candidates.push(`${p}.${ext}`);
+      }
+      return candidates;
+    }
+
+    function probeImageUrl(url) {
+      return new Promise(resolve => {
+        const img = new Image();
+        img.onload = () => resolve((img.naturalWidth > 0 || url.endsWith('.svg')) ? url : null);
+        img.onerror = () => resolve(null);
+        img.src = url;
+      });
+    }
+
+    function applyResolvedExternalImg(id, url) {
+      if (!url) return;
+      document.querySelectorAll('img[data-dino-id]').forEach(el => {
+        if (el.dataset.dinoId === id && el.getAttribute('src') !== url) {
+          el.src = url;
+        }
+      });
+    }
+
+    function isDinoVisibleInDom(id) {
+      const nodes = document.querySelectorAll('img[data-dino-id]');
+      for (let i = 0; i < nodes.length; i++) {
+        if (nodes[i].dataset.dinoId === id) return true;
+      }
+      return false;
+    }
+
+    function resolveExternalDinoImg(id) {
+      if (Object.prototype.hasOwnProperty.call(EXT_IMG_CACHE, id)) {
+        return Promise.resolve(EXT_IMG_CACHE[id]);
+      }
+      if (EXT_IMG_PENDING[id]) return EXT_IMG_PENDING[id];
+      const dino = DINO_BY_ID[id];
+      if (!dino) return Promise.resolve(null);
+
+      const candidates = getExternalImgCandidates(dino);
+      const task = (async () => {
+        try {
+          for (let i = 0; i < candidates.length; i++) {
+            const hit = await probeImageUrl(candidates[i]);
+            if (hit) {
+              EXT_IMG_CACHE[id] = hit;
+              applyResolvedExternalImg(id, hit);
+              return hit;
+            }
+          }
+          EXT_IMG_CACHE[id] = null;
+          return null;
+        } finally {
+          delete EXT_IMG_PENDING[id];
+        }
+      })();
+      EXT_IMG_PENDING[id] = task;
+      return task;
+    }
+
+    function hydrateExternalImages(ids) {
+      const queue = [];
+      const seen = new Set();
+      for (const id of ids) {
+        if (!id || seen.has(id)) continue;
+        seen.add(id);
+        if (EXT_IMG_CACHE[id]) {
+          applyResolvedExternalImg(id, EXT_IMG_CACHE[id]);
+          continue;
+        }
+        if (Object.prototype.hasOwnProperty.call(EXT_IMG_CACHE, id)) continue;
+        queue.push(id);
+      }
+      if (!queue.length) return;
+      const workerCount = Math.min(4, queue.length);
+      for (let w = 0; w < workerCount; w++) {
+        (async () => {
+          while (queue.length) {
+            const nextId = queue.shift();
+            if (!nextId || !isDinoVisibleInDom(nextId)) continue;
+            await resolveExternalDinoImg(nextId);
+          }
+        })();
+      }
     }
 
     const state = {
@@ -2098,7 +2214,7 @@ function renderDino3DSVG(id, spec) {
         return `
           <article class="dino-card${learned}" data-id="${d.id}">
             <div class="dino-media" data-action="both" data-index="${idx}" role="button" tabindex="0" aria-label="Nghe ${d.vnName} và ${d.enName}">
-              <img src="${getDinoImg(d.id)}" alt="Ảnh 3D ${d.vnName} - ${d.enName}" loading="lazy" />
+              <img data-dino-id="${d.id}" src="${getDinoImg(d.id)}" alt="Ảnh 3D ${d.vnName} - ${d.enName}" loading="lazy" />
               <span class="num-tag">#${d.num}</span>
               <span class="diet-tag">${d.dietLabel}</span>
               <span class="learned-badge" title="Bé đã nghe!">★</span>
@@ -2132,13 +2248,16 @@ function renderDino3DSVG(id, spec) {
           <button class="pager-btn" type="button" data-page="${state.page + 1}" ${state.page >= totalPages ? 'disabled' : ''}>Trang sau ➡️</button>
         `;
       }
+      hydrateExternalImages(slice.map(d => d.id));
     }
 
     // TAB 2: READING STUDIO
     function renderStudio() {
       const dino = DINOS[state.studioIndex];
-      document.getElementById('studio-img').src = getDinoImg(dino.id);
-      document.getElementById('studio-img').alt = `Ảnh 3D ${dino.vnName} (${dino.enName})`;
+      const studioImg = document.getElementById('studio-img');
+      studioImg.dataset.dinoId = dino.id;
+      studioImg.src = getDinoImg(dino.id);
+      studioImg.alt = `Ảnh 3D ${dino.vnName} (${dino.enName})`;
       document.getElementById('studio-num').textContent = `#${dino.num}`;
       document.getElementById('studio-diet').textContent = dino.dietLabel;
 
@@ -2169,7 +2288,7 @@ function renderDino3DSVG(id, spec) {
       const chDinos = DINOS.map((d, idx) => ({ d, idx })).filter(x => x.d.chapter === dino.chapter);
       document.getElementById('studio-thumbs').innerHTML = chDinos.map(({ d, idx }) => `
         <button class="thumb-dot${idx === state.studioIndex ? ' active' : ''}" type="button" data-thumb="${idx}" title="#${d.num} ${d.vnName} (${d.enName})">
-          <img src="${getDinoImg(d.id)}" alt="${d.vnName}" loading="lazy" />
+          <img data-dino-id="${d.id}" src="${getDinoImg(d.id)}" alt="${d.vnName}" loading="lazy" />
         </button>
       `).join('');
 
@@ -2177,6 +2296,9 @@ function renderDino3DSVG(id, spec) {
         document.querySelectorAll('[data-studio-ch]').forEach(btn => {
           btn.classList.toggle('active', btn.dataset.studioCh === dino.chapter);
         });
+      }
+      if (state.activeTab === 'studio') {
+        hydrateExternalImages([dino.id, ...chDinos.map(x => x.d.id)]);
       }
     }
 
@@ -2250,10 +2372,13 @@ function renderDino3DSVG(id, spec) {
 
       document.getElementById('quiz-grid').innerHTML = state.quizOptions.map(d => `
         <button class="quiz-option" type="button" data-qid="${d.id}">
-          <img src="${getDinoImg(d.id)}" alt="Chọn khủng long" />
+          <img data-dino-id="${d.id}" src="${getDinoImg(d.id)}" alt="Chọn khủng long" />
           <span class="quiz-option-name">${state.quizShowText ? (state.quizMode === 'en' ? d.enName : d.vnName) : '???'}</span>
         </button>
       `).join('');
+      if (state.activeTab === 'quiz') {
+        hydrateExternalImages(state.quizOptions.map(d => d.id));
+      }
     }
 
     function speakQuizPrompt(forceSlow) {
@@ -2322,7 +2447,10 @@ function renderDino3DSVG(id, spec) {
       document.querySelectorAll('.nav-tab').forEach(b => b.classList.toggle('active', b.dataset.tab === tabName));
       document.querySelectorAll('.view-panel').forEach(p => p.classList.toggle('active', p.id === `panel-${tabName}`));
       if (tabName === 'studio') renderStudio();
-      else if (tabName === 'quiz' && !state.quizTarget) startQuizRound(true);
+      else if (tabName === 'quiz') {
+        if (!state.quizTarget) startQuizRound(true);
+        else hydrateExternalImages(state.quizOptions.map(d => d.id));
+      }
     }
 
     function applySiteConfig() {
@@ -2526,6 +2654,11 @@ function renderDino3DSVG(id, spec) {
           const el = clone.querySelector(sel);
           if (el) el.innerHTML = '';
         });
+        const clonedStudioImg = clone.querySelector('#studio-img');
+        if (clonedStudioImg) {
+          clonedStudioImg.setAttribute('src', '');
+          clonedStudioImg.removeAttribute('data-dino-id');
+        }
         try {
           await navigator.clipboard.writeText('<!DOCTYPE html>\n' + clone.outerHTML);
           btn.textContent = '✅ Đã sao chép! Dán vào Google Sites nhé';
