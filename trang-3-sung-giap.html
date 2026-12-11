@@ -1841,9 +1841,35 @@ function renderDino3DSVG(id, spec) {
 
     // Cached image resolver (prioritizes external files in ./images/, falls back to 13 Pixar WebP + 87 Sculpted 3D Clay SVGs)
     const IMG_CACHE = {};
+    const EXT_IMG_MANIFEST = {"baryonyx":"images/web/08-baryonyx.webp","compsognathus":"images/web/10-compsognathus.webp","deinocheirus":"images/web/100-deinocheirus.webp","deinonychus":"images/web/11-deinonychus.webp","utahraptor":"images/web/12-utahraptor.webp","carcharodontosaurus":"images/web/13-carcharodontosaurus.webp","suchomimus":"images/web/14-suchomimus.webp","acrocanthosaurus":"images/web/15-acrocanthosaurus.webp","albertosaurus":"images/web/16-albertosaurus.webp","tarbosaurus":"images/web/17-tarbosaurus.webp","coelophysis":"images/web/18-coelophysis.webp","herrerasaurus":"images/web/19-herrerasaurus.webp","majungasaurus":"images/web/20-majungasaurus.webp","diplodocus":"images/web/22-diplodocus.webp","apatosaurus":"images/web/23-apatosaurus.webp","brontosaurus":"images/web/24-brontosaurus.webp","argentinosaurus":"images/web/25-argentinosaurus.webp","amargasaurus":"images/web/26-amargasaurus.webp","camarasaurus":"images/web/27-camarasaurus.webp","mamenchisaurus":"images/web/28-mamenchisaurus.webp","saltasaurus":"images/web/29-saltasaurus.webp","nigersaurus":"images/web/30-nigersaurus.webp","dreadnoughtus":"images/web/31-dreadnoughtus.webp","patagotitan":"images/web/32-patagotitan.webp","giraffatitan":"images/web/33-giraffatitan.webp","plateosaurus":"images/web/34-plateosaurus.webp","shunosaurus":"images/web/35-shunosaurus.webp","alamosaurus":"images/web/36-alamosaurus.webp","titanosaurus":"images/web/37-titanosaurus.webp","barosaurus":"images/web/38-barosaurus.webp","cetiosaurus":"images/web/39-cetiosaurus.webp","europasaurus":"images/web/40-europasaurus.webp","styracosaurus":"images/web/44-styracosaurus.webp","pachyrhinosaurus":"images/web/45-pachyrhinosaurus.webp","protoceratops":"images/web/46-protoceratops.webp","pachycephalosaurus":"images/web/47-pachycephalosaurus.webp","kentrosaurus":"images/web/48-kentrosaurus.webp","euoplocephalus":"images/web/49-euoplocephalus.webp","nodosaurus":"images/web/50-nodosaurus.webp","polacanthus":"images/web/51-polacanthus.webp","tuojiangosaurus":"images/web/52-tuojiangosaurus.webp","chasmosaurus":"images/web/53-chasmosaurus.webp","pentaceratops":"images/web/54-pentaceratops.webp","centrosaurus":"images/web/55-centrosaurus.webp","torosaurus":"images/web/56-torosaurus.webp","stygimoloch":"images/web/57-stygimoloch.webp","dracorex":"images/web/58-dracorex.webp","minmi":"images/web/59-minmi.webp","huayangosaurus":"images/web/60-huayangosaurus.webp","parasaurolophus":"images/web/61-parasaurolophus.webp","iguanodon":"images/web/62-iguanodon.webp","corythosaurus":"images/web/63-corythosaurus.webp","maiasaura":"images/web/64-maiasaura.webp","edmontosaurus":"images/web/65-edmontosaurus.webp","lambeosaurus":"images/web/66-lambeosaurus.webp","gallimimus":"images/web/67-gallimimus.webp","struthiomimus":"images/web/68-struthiomimus.webp","ornithomimus":"images/web/69-ornithomimus.webp","psittacosaurus":"images/web/70-psittacosaurus.webp","ouranosaurus":"images/web/71-ouranosaurus.webp","hypsilophodon":"images/web/72-hypsilophodon.webp","dryosaurus":"images/web/73-dryosaurus.webp","muttaburrasaurus":"images/web/74-muttaburrasaurus.webp","tenontosaurus":"images/web/75-tenontosaurus.webp","saurolophus":"images/web/76-saurolophus.webp","tsintaosaurus":"images/web/77-tsintaosaurus.webp","camptosaurus":"images/web/78-camptosaurus.webp","leaellynasaura":"images/web/79-leaellynasaura.webp","heterodontosaurus":"images/web/80-heterodontosaurus.webp","pterodactylus":"images/web/82-pterodactyl.webp","quetzalcoatlus":"images/web/83-quetzalcoatlus.webp","dimorphodon":"images/web/84-dimorphodon.webp","rhamphorhynchus":"images/web/85-rhamphorhynchus.webp","tapejara":"images/web/86-tapejara.webp","mosasaurus":"images/web/87-mosasaurus.webp","plesiosaurus":"images/web/88-plesiosaurus.webp","elasmosaurus":"images/web/89-elasmosaurus.webp","ichthyosaurus":"images/web/90-ichthyosaurus.webp","liopleurodon":"images/web/91-liopleurodon.webp","kronosaurus":"images/web/92-kronosaurus.webp","archaeopteryx":"images/web/93-archaeopteryx.webp","microraptor":"images/web/94-microraptor.webp","oviraptor":"images/web/95-oviraptor.webp","therizinosaurus":"images/web/96-therizinosaurus.webp","troodon":"images/web/97-troodon.webp","sinosauropteryx":"images/web/98-sinosauropteryx.webp","dimetrodon":"images/web/99-dimetrodon.webp"};
     const EXT_IMG_CACHE = {};
     const EXT_IMG_PENDING = {};
     const DINO_BY_ID = Object.fromEntries(DINOS.map(d => [d.id, d]));
+
+    // Ảnh đã biết sẵn (do scripts/tao_anh_web.py ghi): dùng ngay, không cần dò tên file
+    Object.assign(EXT_IMG_CACHE, EXT_IMG_MANIFEST);
+
+    // Tải trước toàn bộ ảnh khi trình duyệt rảnh, để chuyển trang / mở thẻ là có ảnh ngay
+    function preloadDinoImages() {
+      const order = SITE_CONFIG.singleChapter
+        ? [...DINOS.filter(d => d.chapter === SITE_CONFIG.singleChapter), ...DINOS.filter(d => d.chapter !== SITE_CONFIG.singleChapter)]
+        : DINOS;
+      const urls = order.map(d => EXT_IMG_MANIFEST[d.id]).filter(Boolean);
+      const idle = window.requestIdleCallback || (cb => setTimeout(cb, 200));
+      const kept = [];
+      let i = 0;
+      const next = () => {
+        if (i >= urls.length) return;
+        const img = new Image();
+        img.decoding = 'async';
+        img.onload = img.onerror = () => idle(next);
+        img.src = urls[i++];
+        kept.push(img);
+      };
+      for (let k = 0; k < 4; k++) next();
+    }
+    if (document.readyState === 'complete') preloadDinoImages();
+    else window.addEventListener('load', preloadDinoImages);
 
     function getFallbackDinoImg(id) {
       if (IMG_CACHE[id]) return IMG_CACHE[id];
@@ -1925,7 +1951,10 @@ function renderDino3DSVG(id, spec) {
       const dino = DINO_BY_ID[id];
       if (!dino) return Promise.resolve(null);
 
-      const candidates = getExternalImgCandidates(dino);
+      // Đã có danh sách ảnh: chỉ dò tên chuẩn NN-id.* cho loài chưa có trong danh sách
+      const candidates = Object.keys(EXT_IMG_MANIFEST).length
+        ? ['webp', 'png', 'jpg'].map(ext => `images/${String(dino.num).padStart(2, '0')}-${dino.id}.${ext}`)
+        : getExternalImgCandidates(dino);
       const task = (async () => {
         try {
           for (let i = 0; i < candidates.length; i++) {

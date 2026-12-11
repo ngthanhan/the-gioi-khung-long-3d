@@ -12,6 +12,15 @@ Chỉ cần **thả file ảnh mới vào thẳng thư mục `images/`** này r�
 4. **13 ảnh Pixar mẫu hiện có:** Đã xuất sẵn vào thư mục con [`mau-pixar-13/`](./mau-pixar-13/) để xem trước hoặc dùng làm ảnh tham chiếu phong cách (*Style Reference*) khi tạo ảnh mới — các file trong thư mục con này **không** tự ghi đè cho đến khi bạn chép/lưu bản mới ra thẳng `images/`.
 5. **Nếu dùng GitHub Pages:** Sau khi thêm ảnh vào `images/`, nhớ `git add images/`, commit và push lên GitHub.
 
+## ⚡ Bản ảnh nhẹ cho web (`images/web/`)
+Ảnh gốc PNG 2048x2048 nặng ~5–6 MB/ảnh. Trang web dùng bản WebP 1024x1024 (~25 KB/ảnh) trong `images/web/` và tải trước toàn bộ ảnh nên hiện ngay. Mỗi khi thêm hoặc thay ảnh trong `images/`, chạy:
+
+```
+python3 scripts/tao_anh_web.py
+```
+
+Script tạo bản WebP và cập nhật danh sách ảnh (`EXT_IMG_MANIFEST`) trong `index.html` và 5 trang `trang-*.html`. Nếu chưa chạy script, ảnh mới đặt tên chuẩn `NN-id.png` vẫn hiện được nhưng tải chậm hơn.
+
 ## 📋 Danh sách tên file chuẩn cho 100 loài
 
 | # | Tên file gợi ý (nhận `.webp/.png/.jpg/.jpeg/.svg`) | ID thay thế ngắn | Tên Tiếng Việt | Tên Tiếng Anh | Ảnh gốc trong HTML |
