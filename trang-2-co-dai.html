@@ -1,0 +1,2552 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chủ đề 2: Khủng long cổ dài — Thế Giới Khủng Long 3D</title>
+  <meta name="description" content="Trang tập đọc và phát âm song ngữ Tiếng Việt - Tiếng Anh về 100 loài khủng long 3D dành cho bé 3 đến 5 tuổi, sẵn sàng nhúng vào Google Sites." />
+  <style>
+    :root {
+      --bg: #FFFBF2;
+      --bg-warm: #FEF5E4;
+      --surface: #FFFFFF;
+      --surface-soft: #F7F3EA;
+      --ink: #22302A;
+      --ink-muted: #566760;
+      --border: #E8DEC8;
+      --leaf: #2E8555;
+      --leaf-dark: #21643F;
+      --leaf-soft: #E5F5EC;
+      --vn: #E35345;
+      --vn-dark: #B93B2F;
+      --vn-soft: #FDECEB;
+      --en: #2A7AE4;
+      --en-dark: #1E5CB3;
+      --en-soft: #EAF2FD;
+      --sun: #F4A623;
+      --sun-dark: #C87F0E;
+      --sun-soft: #FEF4DF;
+      --radius-lg: 24px;
+      --radius-pill: 999px;
+      --shadow-card: 0 10px 26px rgba(45, 38, 22, 0.07), 0 2px 6px rgba(45, 38, 22, 0.04);
+      --shadow-hover: 0 16px 34px rgba(45, 38, 22, 0.11), 0 4px 10px rgba(45, 38, 22, 0.06);
+      --font: "Nunito", "Quicksand", "SF Pro Rounded", "Segoe UI Rounded", ui-rounded, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    }
+
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--font);
+      line-height: 1.5;
+      overflow-x: hidden;
+    }
+
+    button, input, select {
+      font-family: inherit;
+      color: inherit;
+    }
+
+    button {
+      cursor: pointer;
+      border: none;
+      background: none;
+    }
+
+    button:focus-visible, input:focus-visible, select:focus-visible {
+      outline: 3px solid var(--sun);
+      outline-offset: 2px;
+    }
+
+    /* Sticky Header */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(255, 251, 242, 0.95);
+      backdrop-filter: blur(10px);
+      border-bottom: 2px solid var(--border);
+    }
+
+    .header-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 12px 18px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      min-width: 0;
+    }
+
+    .brand-icon {
+      width: 46px;
+      height: 46px;
+      border-radius: 15px;
+      background: var(--leaf);
+      color: #fff;
+      display: grid;
+      place-items: center;
+      box-shadow: 0 4px 0 var(--leaf-dark);
+      flex-shrink: 0;
+    }
+
+    .brand-text h1 {
+      margin: 0;
+      font-size: 1.18rem;
+      font-weight: 900;
+      letter-spacing: -0.01em;
+      line-height: 1.2;
+    }
+
+    .brand-text p {
+      margin: 2px 0 0;
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--ink-muted);
+    }
+
+    .nav-tabs {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--surface-soft);
+      padding: 5px;
+      border-radius: var(--radius-pill);
+      border: 1.5px solid var(--border);
+    }
+
+    .nav-tab {
+      padding: 9px 16px;
+      border-radius: var(--radius-pill);
+      font-size: 0.92rem;
+      font-weight: 800;
+      color: var(--ink-muted);
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: background 0.16s ease, color 0.16s ease;
+      white-space: nowrap;
+    }
+
+    .nav-tab:hover { color: var(--ink); background: rgba(255,255,255,0.75); }
+    .nav-tab.active {
+      background: var(--leaf);
+      color: #fff;
+      box-shadow: 0 3px 0 var(--leaf-dark);
+    }
+
+    .header-tools {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .tool-btn {
+      padding: 8px 13px;
+      border-radius: var(--radius-pill);
+      background: var(--surface);
+      border: 1.5px solid var(--border);
+      font-size: 0.84rem;
+      font-weight: 800;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      box-shadow: 0 2px 0 var(--border);
+      transition: transform 0.12s ease, background 0.15s ease;
+    }
+
+    .tool-btn:hover { background: var(--bg-warm); }
+    .tool-btn:active { transform: translateY(2px); box-shadow: none; }
+    .tool-btn.slow-on {
+      background: var(--sun-soft);
+      border-color: var(--sun);
+      color: #8A5300;
+      box-shadow: 0 2px 0 var(--sun);
+    }
+    .tool-btn.gsites-btn {
+      background: var(--leaf-soft);
+      border-color: #B4DFC5;
+      color: var(--leaf-dark);
+      box-shadow: 0 2px 0 #B4DFC5;
+    }
+
+    .main {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 18px 18px 48px;
+    }
+
+    /* Speaking Toast */
+    .speak-banner {
+      position: fixed;
+      left: 50%;
+      bottom: 18px;
+      transform: translateX(-50%) translateY(110px);
+      z-index: 60;
+      background: var(--ink);
+      color: #fff;
+      padding: 12px 22px;
+      border-radius: var(--radius-pill);
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-weight: 800;
+      font-size: 0.98rem;
+      box-shadow: 0 14px 32px rgba(0,0,0,0.22);
+      transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+      max-width: calc(100vw - 32px);
+      pointer-events: none;
+    }
+
+    .speak-banner.visible { transform: translateX(-50%) translateY(0); }
+
+    .wave-bars { display: inline-flex; align-items: flex-end; gap: 3px; height: 18px; }
+    .wave-bars span {
+      width: 4px;
+      border-radius: 3px;
+      background: var(--sun);
+      animation: wave 0.65s ease-in-out infinite alternate;
+    }
+    .wave-bars span:nth-child(2) { animation-delay: 0.15s; }
+    .wave-bars span:nth-child(3) { animation-delay: 0.3s; }
+    .wave-bars span:nth-child(4) { animation-delay: 0.45s; }
+    @keyframes wave { from { height: 5px; } to { height: 18px; } }
+
+    /* Hero */
+    .hero {
+      background: linear-gradient(135deg, #F3FAF5 0%, #FFF7E4 100%);
+      border: 2px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 20px 22px;
+      margin-bottom: 18px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      box-shadow: var(--shadow-card);
+    }
+
+    .hero-copy { flex: 1 1 320px; }
+    .hero-copy h2 {
+      margin: 0 0 5px;
+      font-size: clamp(1.3rem, 2.4vw, 1.75rem);
+      font-weight: 900;
+      letter-spacing: -0.02em;
+      line-height: 1.25;
+    }
+    .hero-copy p {
+      margin: 0;
+      color: var(--ink-muted);
+      font-size: 0.94rem;
+      font-weight: 600;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 9px;
+    }
+
+    .progress-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 10px 15px;
+      border-radius: var(--radius-pill);
+      background: var(--surface);
+      border: 2px solid #F2D399;
+      font-weight: 900;
+      font-size: 0.92rem;
+      color: #8A5300;
+    }
+
+    /* Chapter & Search Toolbar */
+    .explore-toolbar {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+
+    .chapter-strip {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      padding-bottom: 4px;
+      scrollbar-width: thin;
+    }
+
+    .filter-pill {
+      padding: 9px 15px;
+      border-radius: var(--radius-pill);
+      background: var(--surface);
+      border: 2px solid var(--border);
+      font-size: 0.88rem;
+      font-weight: 800;
+      color: var(--ink-muted);
+      white-space: nowrap;
+      transition: all 0.15s ease;
+    }
+
+    .filter-pill:hover { border-color: var(--leaf); color: var(--ink); }
+    .filter-pill.active {
+      background: var(--leaf);
+      border-color: var(--leaf-dark);
+      color: #fff;
+    }
+
+    .search-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .search-box {
+      position: relative;
+      flex: 1 1 260px;
+      max-width: 420px;
+    }
+
+    .search-box input {
+      width: 100%;
+      padding: 11px 16px 11px 40px;
+      border-radius: var(--radius-pill);
+      border: 2px solid var(--border);
+      background: var(--surface);
+      font-size: 0.94rem;
+      font-weight: 700;
+    }
+
+    .search-box input:focus {
+      border-color: var(--leaf);
+    }
+
+    .search-icon {
+      position: absolute;
+      left: 14px;
+      top: 50%;
+      transform: translateY(-50%);
+      pointer-events: none;
+      font-size: 1rem;
+    }
+
+    .result-meta {
+      font-size: 0.88rem;
+      font-weight: 800;
+      color: var(--ink-muted);
+    }
+
+    /* Dino Grid */
+    .dino-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(252px, 1fr));
+      gap: 18px;
+    }
+
+    .dino-card {
+      background: var(--surface);
+      border: 2px solid var(--border);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: var(--shadow-card);
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+    }
+
+    .dino-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-hover);
+      border-color: #D5C4A1;
+    }
+
+    .dino-card.speaking {
+      border-color: var(--sun);
+      box-shadow: 0 0 0 4px rgba(244, 166, 35, 0.24), var(--shadow-hover);
+    }
+
+    .dino-media {
+      position: relative;
+      aspect-ratio: 1 / 1;
+      overflow: hidden;
+      background: var(--surface-soft);
+      cursor: pointer;
+    }
+
+    .dino-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.3s ease;
+    }
+
+    .dino-card:hover .dino-media img { transform: scale(1.04); }
+    .dino-card.speaking .dino-media img { animation: dinoBounce 0.55s ease-in-out infinite alternate; }
+    @keyframes dinoBounce {
+      from { transform: scale(1.02) translateY(0); }
+      to { transform: scale(1.06) translateY(-6px); }
+    }
+
+    .num-tag {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      padding: 4px 9px;
+      border-radius: var(--radius-pill);
+      background: rgba(34, 48, 42, 0.78);
+      color: #fff;
+      font-size: 0.74rem;
+      font-weight: 900;
+    }
+
+    .diet-tag {
+      position: absolute;
+      bottom: 10px;
+      left: 10px;
+      padding: 4px 10px;
+      border-radius: var(--radius-pill);
+      background: rgba(255, 255, 255, 0.92);
+      font-size: 0.75rem;
+      font-weight: 800;
+      color: var(--ink);
+      box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+    }
+
+    .learned-badge {
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      background: var(--sun);
+      color: #fff;
+      display: grid;
+      place-items: center;
+      font-size: 0.95rem;
+      box-shadow: 0 3px 8px rgba(200, 127, 14, 0.35);
+      opacity: 0;
+      transform: scale(0.5);
+      transition: all 0.22s ease;
+    }
+
+    .dino-card.learned .learned-badge { opacity: 1; transform: scale(1); }
+
+    .tap-hint {
+      position: absolute;
+      bottom: 10px;
+      right: 10px;
+      padding: 4px 9px;
+      border-radius: var(--radius-pill);
+      background: rgba(34, 48, 42, 0.72);
+      color: #fff;
+      font-size: 0.72rem;
+      font-weight: 700;
+    }
+
+    .dino-body {
+      padding: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+      flex: 1;
+    }
+
+    .dino-names { text-align: center; }
+    .dino-vn { margin: 0; font-size: 1.14rem; font-weight: 900; line-height: 1.24; }
+    .dino-en { margin: 3px 0 0; font-size: 1rem; font-weight: 800; color: var(--en); }
+    .dino-phonetic { margin: 3px 0 0; font-size: 0.78rem; font-weight: 700; color: var(--ink-muted); }
+
+    .audio-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      margin-top: auto;
+    }
+
+    .btn-speak {
+      min-height: 45px;
+      padding: 9px 10px;
+      border-radius: 14px;
+      font-weight: 900;
+      font-size: 0.88rem;
+      color: #fff;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+      transition: transform 0.1s ease, filter 0.15s ease;
+      user-select: none;
+    }
+
+    .btn-speak:hover { filter: brightness(1.05); }
+    .btn-speak:active { transform: translateY(3px); }
+    .btn-vn { background: var(--vn); box-shadow: 0 4px 0 var(--vn-dark); }
+    .btn-vn:active { box-shadow: 0 1px 0 var(--vn-dark); }
+    .btn-en { background: var(--en); box-shadow: 0 4px 0 var(--en-dark); }
+    .btn-en:active { box-shadow: 0 1px 0 var(--en-dark); }
+    .btn-leaf { background: var(--leaf); box-shadow: 0 4px 0 var(--leaf-dark); }
+    .btn-leaf:active { box-shadow: 0 1px 0 var(--leaf-dark); }
+    .btn-sun { background: var(--sun); color: #2B1A00; box-shadow: 0 4px 0 var(--sun-dark); }
+    .btn-sun:active { box-shadow: 0 1px 0 var(--sun-dark); }
+
+    .btn-study-link {
+      width: 100%;
+      padding: 8px 10px;
+      border-radius: 12px;
+      background: var(--surface-soft);
+      border: 1.5px solid var(--border);
+      font-size: 0.84rem;
+      font-weight: 800;
+      color: var(--leaf-dark);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+    }
+
+    .btn-study-link:hover { background: var(--leaf-soft); border-color: #B4DFC5; }
+
+    /* Pagination */
+    .pager {
+      margin-top: 24px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+    }
+
+    .pager-btn {
+      min-height: 46px;
+      padding: 10px 18px;
+      border-radius: 15px;
+      background: var(--surface);
+      border: 2px solid var(--border);
+      font-size: 0.94rem;
+      font-weight: 900;
+      box-shadow: 0 3px 0 var(--border);
+    }
+
+    .pager-btn:hover:not(:disabled) { background: var(--bg-warm); }
+    .pager-btn:disabled { opacity: 0.45; cursor: not-allowed; }
+    .pager-info { font-size: 0.94rem; font-weight: 900; color: var(--ink-muted); padding: 0 8px; }
+
+    /* Section visibility */
+    .view-panel { display: none; }
+    .view-panel.active { display: block; animation: fadeSlide 0.22s ease; }
+    @keyframes fadeSlide {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* TAB 2: READING STUDIO */
+    .studio-top-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+
+    .studio-select {
+      padding: 9px 14px;
+      border-radius: var(--radius-pill);
+      border: 2px solid var(--border);
+      background: var(--surface);
+      font-size: 0.92rem;
+      font-weight: 800;
+      max-width: 100%;
+    }
+
+    .studio-card {
+      background: var(--surface);
+      border: 2px solid var(--border);
+      border-radius: 28px;
+      padding: 22px;
+      box-shadow: var(--shadow-card);
+      display: grid;
+      grid-template-columns: minmax(250px, 380px) 1fr;
+      gap: 24px;
+      align-items: center;
+    }
+
+    .studio-visual { display: flex; flex-direction: column; align-items: center; gap: 12px; }
+    .studio-frame {
+      width: 100%;
+      aspect-ratio: 1 / 1;
+      border-radius: 24px;
+      overflow: hidden;
+      border: 3px solid var(--border);
+      background: var(--surface-soft);
+      position: relative;
+      cursor: pointer;
+    }
+
+    .studio-frame img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .studio-frame.speaking img { animation: dinoBounce 0.5s ease-in-out infinite alternate; }
+    .studio-bilingual-btn { width: 100%; min-height: 50px; font-size: 0.98rem; }
+
+    .studio-content { display: flex; flex-direction: column; gap: 16px; min-width: 0; }
+    .lang-box { border-radius: 20px; padding: 16px; border: 2px solid transparent; }
+    .lang-box.vn-box { background: var(--vn-soft); border-color: #F7CBC6; }
+    .lang-box.en-box { background: var(--en-soft); border-color: #C7DEFA; }
+
+    .lang-label {
+      font-size: 0.82rem;
+      font-weight: 900;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      display: block;
+      margin-bottom: 10px;
+    }
+    .vn-box .lang-label { color: var(--vn-dark); }
+    .en-box .lang-label { color: var(--en-dark); }
+
+    .syllable-row { display: flex; flex-wrap: wrap; gap: 9px; margin-bottom: 12px; }
+    .syllable-btn {
+      padding: 9px 16px;
+      border-radius: 15px;
+      background: #fff;
+      border: 2.5px solid var(--border);
+      font-size: clamp(1.12rem, 2vw, 1.42rem);
+      font-weight: 900;
+      box-shadow: 0 4px 0 #DFD3BC;
+      transition: transform 0.12s ease, background 0.15s ease;
+    }
+    .syllable-btn:hover { transform: translateY(-2px); border-color: var(--sun); }
+    .syllable-btn.lit {
+      background: var(--sun);
+      border-color: var(--sun-dark);
+      color: #2B1A00;
+      box-shadow: 0 4px 0 var(--sun-dark);
+      transform: scale(1.07);
+    }
+
+    .phonetic-strip { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-bottom: 12px; font-size: 0.9rem; font-weight: 800; }
+    .ipa-chip { background: #fff; padding: 4px 10px; border-radius: var(--radius-pill); border: 1.5px solid #C7DEFA; color: var(--en-dark); font-family: ui-monospace, monospace; font-size: 0.85rem; }
+    .read-aid { background: #fff; padding: 4px 10px; border-radius: var(--radius-pill); border: 1.5px solid #F2D399; color: #8A5300; }
+
+    .studio-btn-row { display: flex; flex-wrap: wrap; gap: 9px; }
+    .studio-btn-row .btn-speak { flex: 1 1 145px; }
+
+    .fact-line {
+      margin-top: 11px;
+      padding-top: 10px;
+      border-top: 1.5px dashed rgba(0,0,0,0.1);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      font-size: 0.92rem;
+      font-weight: 700;
+    }
+
+    .mini-say-btn {
+      padding: 6px 11px;
+      border-radius: var(--radius-pill);
+      background: #fff;
+      border: 1.5px solid rgba(0,0,0,0.12);
+      font-size: 0.8rem;
+      font-weight: 800;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .studio-nav {
+      margin-top: 18px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .nav-big-btn {
+      min-height: 50px;
+      padding: 10px 20px;
+      border-radius: 16px;
+      background: var(--surface);
+      border: 2px solid var(--border);
+      font-size: 0.96rem;
+      font-weight: 900;
+      box-shadow: 0 4px 0 var(--border);
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .nav-big-btn:hover { background: var(--bg-warm); }
+    .nav-big-btn:active { transform: translateY(3px); box-shadow: 0 1px 0 var(--border); }
+
+    .dino-thumbs {
+      margin-top: 14px;
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      padding: 6px 2px;
+    }
+
+    .thumb-dot {
+      width: 48px;
+      height: 48px;
+      flex: 0 0 auto;
+      border-radius: 14px;
+      overflow: hidden;
+      border: 2.5px solid var(--border);
+      padding: 0;
+      background: var(--surface);
+      transition: transform 0.14s ease, border-color 0.14s ease;
+    }
+
+    .thumb-dot img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .thumb-dot.active {
+      border-color: var(--leaf);
+      transform: scale(1.12);
+      box-shadow: 0 4px 12px rgba(46, 133, 85, 0.28);
+    }
+
+    /* TAB 3: QUIZ */
+    .quiz-shell { max-width: 840px; margin: 0 auto; }
+    .quiz-controls {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+
+    .quiz-mode-pills { display: flex; flex-wrap: wrap; gap: 7px; align-items: center; }
+    .quiz-score {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 9px 16px;
+      border-radius: var(--radius-pill);
+      background: var(--sun-soft);
+      border: 2px solid var(--sun);
+      font-weight: 900;
+      color: #8A5300;
+    }
+
+    .quiz-prompt-card {
+      background: var(--surface);
+      border: 2px solid var(--border);
+      border-radius: 26px;
+      padding: 20px;
+      text-align: center;
+      box-shadow: var(--shadow-card);
+      margin-bottom: 18px;
+    }
+
+    .quiz-question-label { margin: 0 0 6px; font-size: 0.96rem; font-weight: 800; color: var(--ink-muted); }
+    .quiz-target-word { margin: 0 0 14px; font-size: clamp(1.5rem, 3.2vw, 2.2rem); font-weight: 900; min-height: 1.3em; }
+    .quiz-prompt-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
+
+    .quiz-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+    .quiz-option {
+      background: var(--surface);
+      border: 3px solid var(--border);
+      border-radius: 22px;
+      padding: 10px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+      box-shadow: var(--shadow-card);
+      transition: transform 0.15s ease, border-color 0.15s ease;
+    }
+    .quiz-option:hover:not(:disabled) { transform: translateY(-3px); border-color: var(--en); }
+    .quiz-option img { width: 100%; max-width: 230px; aspect-ratio: 1 / 1; object-fit: cover; border-radius: 16px; display: block; }
+    .quiz-option-name { font-size: 0.96rem; font-weight: 800; color: var(--ink-muted); }
+    .quiz-option.correct { border-color: var(--leaf); background: var(--leaf-soft); transform: scale(1.03); }
+    .quiz-option.wrong { border-color: var(--vn); background: var(--vn-soft); animation: gentleShake 0.35s ease; }
+    @keyframes gentleShake { 0%,100%{transform:translateX(0)} 25%{transform:translateX(-6px)} 75%{transform:translateX(6px)} }
+
+    .quiz-feedback {
+      margin-top: 16px;
+      min-height: 62px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      text-align: center;
+      font-size: 1.1rem;
+      font-weight: 900;
+    }
+    .quiz-feedback.good { color: var(--leaf-dark); }
+    .quiz-feedback.try-again { color: var(--vn-dark); }
+
+    /* Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 80;
+      background: rgba(25, 34, 30, 0.56);
+      backdrop-filter: blur(4px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 18px;
+    }
+    .modal-backdrop.open { display: flex; }
+    .modal-box {
+      background: var(--surface);
+      border-radius: 26px;
+      border: 2px solid var(--border);
+      max-width: 650px;
+      width: 100%;
+      max-height: 88vh;
+      overflow-y: auto;
+      padding: 22px;
+      box-shadow: 0 24px 60px rgba(0,0,0,0.25);
+    }
+    .modal-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 12px;
+      padding-bottom: 10px;
+      border-bottom: 2px solid var(--surface-soft);
+    }
+    .modal-head h3 { margin: 0; font-size: 1.2rem; font-weight: 900; }
+    .modal-close { width: 36px; height: 36px; border-radius: 50%; background: var(--surface-soft); font-size: 1.15rem; font-weight: 900; display: grid; place-items: center; }
+    .step-list { margin: 10px 0 16px; padding-left: 20px; display: flex; flex-direction: column; gap: 8px; font-size: 0.93rem; }
+    .step-list strong { color: var(--leaf-dark); }
+    .voice-status-box { background: var(--surface-soft); border-radius: 16px; padding: 12px 14px; font-size: 0.86rem; color: var(--ink-muted); margin-top: 12px; border: 1.5px solid var(--border); }
+
+    /* Confetti */
+    .confetti-piece {
+      position: fixed;
+      top: 40%;
+      left: 50%;
+      width: 10px;
+      height: 10px;
+      border-radius: 3px;
+      pointer-events: none;
+      z-index: 99;
+      animation: confettiFly 0.95s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+    @keyframes confettiFly {
+      0% { transform: translate(0,0) rotate(0deg) scale(1); opacity: 1; }
+      100% { transform: translate(var(--dx), var(--dy)) rotate(var(--rot)) scale(0.4); opacity: 0; }
+    }
+
+    .site-footer {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 18px;
+      border-top: 2px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      font-size: 0.84rem;
+      font-weight: 700;
+      color: var(--ink-muted);
+    }
+
+    @media (max-width: 860px) {
+      .studio-card { grid-template-columns: 1fr; padding: 16px; gap: 16px; }
+      .studio-visual { max-width: 330px; margin: 0 auto; width: 100%; }
+    }
+
+    @media (max-width: 640px) {
+      .header-inner { padding: 10px 14px; }
+      .nav-tabs { width: 100%; justify-content: space-between; order: 3; }
+      .nav-tab { flex: 1; justify-content: center; padding: 8px 8px; font-size: 0.84rem; }
+      .brand-text p { display: none; }
+      .hero { padding: 15px; }
+      .dino-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 11px; }
+      .dino-body { padding: 10px; gap: 7px; }
+      .dino-vn { font-size: 0.98rem; }
+      .dino-en { font-size: 0.88rem; }
+      .dino-phonetic { font-size: 0.72rem; }
+      .audio-row { grid-template-columns: 1fr; gap: 6px; }
+      .btn-speak { min-height: 40px; font-size: 0.84rem; }
+      .quiz-grid { gap: 10px; }
+      .quiz-option { padding: 8px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="brand">
+        <div class="brand-icon" aria-hidden="true">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none">
+            <path d="M12 19c3.5 0 6-2 6-5.2 0-2.2-1.8-4.3-4-4.8-.6-.1-1.3-.2-2-.2s-1.4.1-2 .2c-2.2.5-4 2.6-4 4.8C6 17 8.5 19 12 19Z" fill="currentColor"/>
+            <circle cx="7" cy="6.5" r="2" fill="currentColor"/>
+            <circle cx="12" cy="4.5" r="2.1" fill="currentColor"/>
+            <circle cx="17" cy="6.5" r="2" fill="currentColor"/>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <h1 id="brand-title">Thế Giới 100 Khủng Long 3D</h1>
+          <p id="brand-sub">Tập đọc &amp; Phát âm Việt – Anh cho bé 3–5 tuổi</p>
+        </div>
+      </div>
+
+      <nav class="nav-tabs" aria-label="Chế độ học">
+        <button id="tab-explore" class="nav-tab active" type="button" data-tab="explore">🦕 Khám phá</button>
+        <button id="tab-studio" class="nav-tab" type="button" data-tab="studio">📖 Tập đọc</button>
+        <button id="tab-quiz" class="nav-tab" type="button" data-tab="quiz">⭐ Đố vui</button>
+      </nav>
+
+      <div class="header-tools">
+        <button id="btn-speed" class="tool-btn" type="button" title="Chuyển tốc độ đọc chậm cho bé 3-5 tuổi">
+          <span id="speed-icon">🐇</span>
+          <span id="speed-label">Đọc vừa</span>
+        </button>
+        <button id="btn-gsites" class="tool-btn gsites-btn" type="button">
+          📋 Đưa lên Google Sites
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="main">
+    <!-- TAB 1: EXPLORE -->
+    <section id="panel-explore" class="view-panel active" aria-labelledby="tab-explore">
+      <div class="hero">
+        <div class="hero-copy">
+          <h2 id="hero-heading">Chào bé yêu! Cùng học đọc 100 bạn Khủng Long 3D nhé!</h2>
+          <p id="hero-desc">Bấm <strong style="color:var(--vn-dark)">Tiếng Việt</strong> hoặc <strong style="color:var(--en-dark)">English</strong> trên mỗi thẻ để nghe phát âm rõ ràng, hoặc bấm vào ảnh để nghe cả 2 tiếng.</p>
+        </div>
+        <div class="hero-actions">
+          <button id="btn-welcome-vn" class="btn-speak btn-vn" style="padding: 9px 15px;" type="button">🔊 Chào bé (VN)</button>
+          <button id="btn-welcome-en" class="btn-speak btn-en" style="padding: 9px 15px;" type="button">🔊 Hello! (EN)</button>
+          <div class="progress-pill" id="progress-pill">⭐ Đã nghe: 0 / 100</div>
+        </div>
+      </div>
+
+      <div class="explore-toolbar">
+        <div id="chapter-strip" class="chapter-strip" role="group" aria-label="Chọn chủ đề khủng long"></div>
+        <div class="search-row">
+          <div class="search-box">
+            <span class="search-icon" aria-hidden="true">🔍</span>
+            <input id="search-input" type="search" placeholder="Tìm tên khủng long (Việt hoặc Anh)..." autocomplete="off" />
+          </div>
+          <span id="result-meta" class="result-meta"></span>
+        </div>
+      </div>
+
+      <div id="dino-grid" class="dino-grid"></div>
+      <div id="pager" class="pager"></div>
+    </section>
+
+    <!-- TAB 2: READING STUDIO -->
+    <section id="panel-studio" class="view-panel" aria-labelledby="tab-studio">
+      <div class="studio-top-bar">
+        <div id="studio-chapter-pills" class="chapter-strip" style="padding-bottom:0;"></div>
+        <select id="studio-jump" class="studio-select" aria-label="Chọn nhanh bạn khủng long"></select>
+      </div>
+
+      <div class="studio-card">
+        <div class="studio-visual">
+          <div id="studio-frame" class="studio-frame" role="button" tabindex="0" title="Bấm ảnh để nghe song ngữ">
+            <img id="studio-img" src="" alt="" />
+            <span id="studio-num" class="num-tag"></span>
+            <span id="studio-diet" class="diet-tag"></span>
+            <span class="tap-hint">👆 Chạm ảnh để nghe</span>
+          </div>
+          <button id="studio-both-btn" class="btn-speak btn-leaf studio-bilingual-btn" type="button">
+            🔊 Nghe song ngữ: Việt → Anh
+          </button>
+        </div>
+
+        <div class="studio-content">
+          <div class="lang-box vn-box">
+            <span class="lang-label">🇻🇳 Tập đọc Tiếng Việt (chạm từng tiếng)</span>
+            <div id="studio-vn-syllables" class="syllable-row"></div>
+            <div class="studio-btn-row">
+              <button id="studio-say-vn" class="btn-speak btn-vn" type="button">🔊 Đọc Tiếng Việt</button>
+              <button id="studio-spell-vn" class="btn-speak btn-sun" type="button">🐢 Đánh vần từng tiếng</button>
+            </div>
+            <div class="fact-line">
+              <span id="studio-fact-vn"></span>
+              <button id="studio-say-fact-vn" class="mini-say-btn" type="button">🔊 Nghe câu</button>
+            </div>
+          </div>
+
+          <div class="lang-box en-box">
+            <span class="lang-label">🇬🇧 English Pronunciation (tap parts)</span>
+            <div id="studio-en-syllables" class="syllable-row"></div>
+            <div class="phonetic-strip">
+              <span id="studio-ipa" class="ipa-chip"></span>
+              <span id="studio-vi-guide" class="read-aid"></span>
+            </div>
+            <div class="studio-btn-row">
+              <button id="studio-say-en" class="btn-speak btn-en" type="button">🔊 Listen English</button>
+              <button id="studio-slow-en" class="btn-speak btn-sun" type="button">🐢 Slow English</button>
+            </div>
+            <div class="fact-line">
+              <span id="studio-fact-en"></span>
+              <button id="studio-say-fact-en" class="mini-say-btn" type="button">🔊 Listen</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="studio-nav">
+        <button id="studio-prev" class="nav-big-btn" type="button">⬅️ Bạn trước</button>
+        <span id="studio-counter" class="pager-info"></span>
+        <button id="studio-next" class="nav-big-btn" type="button">Bạn tiếp theo ➡️</button>
+      </div>
+      <div id="studio-thumbs" class="dino-thumbs" aria-label="Danh sách ảnh nhỏ trong nhóm"></div>
+    </section>
+
+    <!-- TAB 3: QUIZ -->
+    <section id="panel-quiz" class="view-panel" aria-labelledby="tab-quiz">
+      <div class="quiz-shell">
+        <div class="quiz-controls">
+          <div class="quiz-mode-pills">
+            <button class="filter-pill active" type="button" data-qmode="vi">🇻🇳 Tiếng Việt</button>
+            <button class="filter-pill" type="button" data-qmode="en">🇬🇧 English</button>
+            <button class="filter-pill" type="button" data-qmode="both">🌍 Việt + Anh</button>
+            <button id="btn-toggle-hint" class="filter-pill" type="button">👀 Hiện chữ</button>
+            <select id="quiz-chapter-select" class="studio-select" aria-label="Chọn nhóm khủng long để đố vui"></select>
+          </div>
+          <div class="quiz-score" id="quiz-score">⭐ Điểm của bé: 0</div>
+        </div>
+
+        <div class="quiz-prompt-card">
+          <p class="quiz-question-label" id="quiz-question-label">Bé hãy nghe và bấm vào đúng bạn khủng long nhé!</p>
+          <div class="quiz-target-word" id="quiz-target-word">...</div>
+          <div class="quiz-prompt-actions">
+            <button id="quiz-replay" class="btn-speak btn-leaf" style="padding:11px 22px; font-size:0.98rem;" type="button">🔊 Nghe lại câu hỏi</button>
+            <button id="quiz-replay-slow" class="btn-speak btn-sun" style="padding:11px 18px; font-size:0.98rem;" type="button">🐢 Nghe chậm</button>
+          </div>
+        </div>
+
+        <div id="quiz-grid" class="quiz-grid"></div>
+        <div id="quiz-feedback" class="quiz-feedback" aria-live="polite"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span id="footer-brand">🦕 Thế Giới 100 Khủng Long 3D • Tập đọc &amp; Phát âm cho bé 3–5 tuổi</span>
+    <span id="voice-footer-status">🔊 Âm thanh sẵn sàng (Việt – Anh)</span>
+  </footer>
+
+  <div id="speak-banner" class="speak-banner" role="status" aria-live="polite">
+    <span class="wave-bars" aria-hidden="true"><span></span><span></span><span></span><span></span></span>
+    <span id="speak-banner-text">Đang đọc...</span>
+  </div>
+
+  <!-- Google Sites Guide Modal -->
+  <div id="gsites-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-box">
+      <div class="modal-head">
+        <h3 id="modal-title">📋 Cách đưa 100 Khủng Long lên Google Sites</h3>
+        <button id="modal-close" class="modal-close" type="button" aria-label="Đóng">✕</button>
+      </div>
+      <p style="margin:0 0 10px; color:var(--ink-muted); font-weight:600;">
+        Bạn có thể đưa <strong>trọn bộ 100 loài vào 1 trang duy nhất</strong> (chỉ ~220 KB, dán thẳng cực nhanh), hoặc tạo <strong>5 trang con theo 5 chủ đề</strong> (mỗi trang 20 loài siêu nhẹ trong thư mục <code>google-sites-pages/</code>):
+      </p>
+      <ol class="step-list">
+        <li>Mở <strong>sites.google.com</strong> → tạo <strong>Trang web trống (Blank site)</strong>.</li>
+        <li>Vào <strong>Chèn (Insert) → Nhúng (Embed) → Mã nhúng (Embed code)</strong>.</li>
+        <li>Bấm <strong>Sao chép mã HTML 100 loài</strong> bên dưới (hoặc mở từng file trong <code>google-sites-pages/</code> để dán vào 5 trang con).</li>
+        <li>Dán vào ô Mã nhúng → bấm <strong>Tiếp theo → Chèn</strong> → kéo rộng toàn trang và bấm <strong>Xuất bản (Publish)</strong>!</li>
+      </ol>
+      <div style="display:flex; flex-wrap:wrap; gap:10px;">
+        <button id="btn-copy-html" class="btn-speak btn-leaf" style="flex:1 1 220px;" type="button">📋 Sao chép mã nhúng Google Sites</button>
+        <button id="btn-test-voices" class="btn-speak btn-en" style="flex:1 1 160px;" type="button">🔊 Kiểm tra giọng đọc</button>
+      </div>
+      <div id="voice-status-box" class="voice-status-box">Đang kiểm tra giọng đọc...</div>
+    </div>
+  </div>
+
+  <script>
+    const SITE_CONFIG = {"singleChapter": "longneck", "brandTitle": "🦕 Chủ đề 2: Khủng long cổ dài", "brandSub": "20 bạn khủng long 3D • Tập đọc & Phát âm Việt – Anh (Long-Necks)", "heroHeading": "🦕 Chủ đề 2: Khủng long cổ dài (20 bạn)", "footerBrand": "🦕 Thế Giới 100 Khủng Long 3D • Phần 2/5: Khủng long cổ dài", "hideGsitesButton": true};
+    const CHAPTERS = [{"id": "longneck", "num": 2, "icon": "🦕", "titleVn": "Khủng long cổ dài", "titleEn": "Long-Necks", "descVn": "20 bạn khổng lồ hiền lành thích ăn lá cao"}];
+    const DINOS = [{"num": 21, "id": "brachiosaurus", "chapter": "longneck", "vnName": "Khủng long cổ dài", "vnSyllables": ["Khủng", "long", "cổ", "dài"], "enName": "Brachiosaurus", "enSyllables": ["Bra", "chi", "o", "sau", "rus"], "ipa": "/ˌbræk-i-ə-ˈsɔːr-əs/", "viGuide": "Brắc - ki - ô - xo - rớt", "dietLabel": "🌿 Ăn cỏ", "factVn": "Chiếc cổ siêu dài để ăn lá xanh trên ngọn cây cao!", "factEn": "A super long neck to eat leaves at the top of tall trees!", "imgSource": "EXISTING:brachiosaurus"}, {"num": 22, "id": "diplodocus", "chapter": "longneck", "vnName": "Khủng long đuôi roi", "vnSyllables": ["Khủng", "long", "đuôi", "roi"], "enName": "Diplodocus", "enSyllables": ["Di", "plo", "do", "cus"], "ipa": "/dɪ-ˈplɒd-ə-kəs/", "viGuide": "Đi - plo - đơ - khớt", "dietLabel": "🌿 Ăn cỏ", "factVn": "Thân siêu dài với chiếc đuôi mảnh vẫy qua vẫy lại!", "factEn": "Super long body with a whippy swishing tail!", "imgSource": "NEW:diplodocus"}, {"num": 23, "id": "apatosaurus", "chapter": "longneck", "vnName": "Khủng long cổ mập", "vnSyllables": ["Khủng", "long", "cổ", "mập"], "enName": "Apatosaurus", "enSyllables": ["A", "pa", "to", "sau", "rus"], "ipa": "/ə-ˌpæt-ə-ˈsɔːr-əs/", "viGuide": "A - pa - tô - xo - rớt", "dietLabel": "🌿 Ăn cỏ", "factVn": "Chiếc cổ khỏe khoắn và bước đi thật nhẹ nhàng êm ái!", "factEn": "Strong thick neck and gentle steady footsteps!", "imgSource": "NEW:apatosaurus"}, {"num": 24, "id": "brontosaurus", "chapter": "longneck", "vnName": "Khủng long sấm sét", "vnSyllables": ["Khủng", "long", "sấm", "sét"], "enName": "Brontosaurus", "enSyllables": ["Bron", "to", "sau", "rus"], "ipa": "/ˌbrɒn-tə-ˈsɔːr-əs/", "viGuide": "Bron - tô - xo - rớt", "dietLabel": "🌿 Ăn cỏ", "factVn": "Tên nghĩa là thằn lằn sấm nhưng tính tình siêu hiền lành!", "factEn": "Called thunder lizard, yet so sweet and gentle!", "imgSource": "NEW:brontosaurus"}, {"num": 25, "id": "argentinosaurus", "chapter": "longneck", "vnName": "Khủng long siêu khổng lồ", "vnSyllables": ["Khủng", "long", "siêu", "to"], "enName": "Argentinosaurus", "enSyllables": ["Ar", "gen", "ti", "no", "sau", "rus"], "ipa": "/ˌɑːr-dʒən-ˌtiː-nə-ˈsɔːr-əs/", "viGuide": "A - gen - ti - nô - xo - rớt", "dietLabel": "🌿 Ăn cỏ", "factVn": "Một trong những bạn khủng long to lớn nhất từng sống!", "factEn": "One of the biggest giant dinosaurs to ever walk Earth!", "imgSource": "NEW:argentinosaurus"}, {"num": 26, "id": "amargasaurus", "chapter": "longneck", "vnName": "Khủng long gai cổ", "vnSyllables": ["Khủng", "long", "gai", "cổ"], "enName": "Amargasaurus", "enSyllables": ["A", "mar", "ga", "sau", "rus"], "ipa": "/ə-ˌmɑːr-ɡə-ˈsɔːr-əs/", "viGuide": "A - ma - ga - xo - rớt", "dietLabel": "🌿 Ăn cỏ", "factVn": "Có hai hàng gai mềm xếp đẹp như bờm ngựa dọc chiếc cổ!", "factEn": "Two neat rows of cool spines along its long neck!", "imgSource": "NEW:amargasaurus"}, {"num": 27, "id": "camarasaurus", "chapter": "longneck", "vnName": "Khủng long đầu vuông", "vnSyllables": ["Khủng", "long", "đầu", "vuông"], "enName": "Camarasaurus", "enSyllables": ["Ca", "ma", "ra", "sau", "rus"], "ipa": "/ˌkæm-ə-rə-ˈsɔːr-əs/", "viGuide": "Ca - ma - ra - xo - rớt", "dietLabel": "🌿 Ăn cỏ", "factVn": "Cái đầu tròn mũm mĩm và rất thích đi chơi theo đàn!", "factEn": "Cute boxy rounded head and loves walking with friends!", "imgSource": "NEW:camarasaurus"}, {"num": 28, "id": "mamenchisaurus", "chapter": "longneck", "vnName": "Khủng long cổ siêu dài", "vnSyllables": ["Khủng", "long", "siêu", "dài"], "enName": "Mamenchisaurus", "enSyllables": ["Ma", "men", "chi", "sau", "rus"], "ipa": "/mə-ˌmɛn-tʃi-ˈsɔːr-əs/", "viGuide": "Ma - men - chi - xo - rớt", "dietLabel": "🌿 Ăn cỏ", "factVn": "Chiếc cổ dài chiếm tới nửa chiều dài cả cơ thể luôn!", "factEn": "Its super long neck is half of its whole body length!", "imgSource": "NEW:mamenchisaurus"}, {"num": 29, "id": "saltasaurus", "chapter": "longneck", "vnName": "Khủng long cổ dài mặc giáp", "vnSyllables": ["Khủng", "long", "giáp", "tròn"], "enName": "Saltasaurus", "enSyllables": ["Sal", "ta", "sau", "rus"], "ipa": "/ˌsæl-tə-ˈsɔːr-əs/", "viGuide": "Xan - ta - xo - rớt", "dietLabel": "🌿 Ăn cỏ", "factVn": "Bạn cổ dài nhỏ nhắn có những chấm giáp tròn trên lưng!", "factEn": "A smaller long-neck with bumpy armor dots on its back!", "imgSource": "NEW:saltasaurus"}, {"num": 30, "id": "nigersaurus", "chapter": "longneck", "vnName": "Khủng long miệng rộng", "vnSyllables": ["Khủng", "long", "miệng", "rộng"], "enName": "Nigersaurus", "enSyllables": ["Ni", "ger", "sau", "rus"], "ipa": "/ˈnaɪ-dʒər-sɔːr-əs/", "viGuide": "Nai - dơ - xo - rớt", "dietLabel": "🌿 Ăn cỏ", "factVn": "Chiếc miệng rộng như máy cắt cỏ để gặm lá non sát đất!", "factEn": "Wide lawnmower mouth for munching soft green ferns!", "imgSource": "NEW:nigersaurus"}, {"num": 31, "id": "dreadnoughtus", "chapter": "longneck", "vnName": "Khủng long không biết sợ", "vnSyllables": ["Khủng", "long", "dũng", "cảm"], "enName": "Dreadnoughtus", "enSyllables": ["Dread", "nough", "tus"], "ipa": "/drɛd-ˈnɔː-təs/", "viGuide": "Đrét - no - tớt", "dietLabel": "🌿 Ăn cỏ", "factVn": "To lớn và dũng cảm, chẳng sợ điều gì cả!", "factEn": "So big and brave that it fears nothing at all!", "imgSource": "NEW:dreadnoughtus"}, {"num": 32, "id": "patagotitan", "chapter": "longneck", "vnName": "Khủng long khổng lồ hiền hòa", "vnSyllables": ["Khủng", "long", "hiền", "hòa"], "enName": "Patagotitan", "enSyllables": ["Pa", "ta", "go", "ti", "tan"], "ipa": "/ˌpæt-ə-ɡə-ˈtaɪ-tən/", "viGuide": "Pa - ta - gô - tai - tần", "dietLabel": "🌿 Ăn cỏ", "factVn": "Cả ngày thong thả gặm những cành lá xanh mướt!", "factEn": "Spends all day happily munching fresh green treetops!", "imgSource": "NEW:patagotitan"}, {"num": 33, "id": "giraffatitan", "chapter": "longneck", "vnName": "Khủng long hươu cao cổ", "vnSyllables": ["Khủng", "long", "hươu", "cao"], "enName": "Giraffatitan", "enSyllables": ["Gi", "raf", "fa", "ti", "tan"], "ipa": "/dʒɪ-ˌræf-ə-ˈtaɪ-tən/", "viGuide": "Gi - ráp - pha - tai - tần", "dietLabel": "🌿 Ăn cỏ", "factVn": "Cao vút như chú hươu cao cổ với đôi chân trước thật dài!", "factEn": "Tall like a giraffe with super long front legs!", "imgSource": "NEW:giraffatitan"}, {"num": 34, "id": "plateosaurus", "chapter": "longneck", "vnName": "Khủng long cổ dài nhỏ", "vnSyllables": ["Khủng", "long", "cổ", "nhỏ"], "enName": "Plateosaurus", "enSyllables": ["Pla", "te", "o", "sau", "rus"], "ipa": "/ˌplæt-i-ə-ˈsɔːr-əs/", "viGuide": "Pla - tê - ô - xo - rớt", "dietLabel": "🌿 Ăn cỏ", "factVn": "Có thể đứng bằng hai chân sau để với lá cây trên cao!", "factEn": "Can stand on two back legs to reach tasty high leaves!", "imgSource": "NEW:plateosaurus"}, {"num": 35, "id": "shunosaurus", "chapter": "longneck", "vnName": "Khủng long đuôi chùy cổ dài", "vnSyllables": ["Khủng", "long", "chùy", "nhỏ"], "enName": "Shunosaurus", "enSyllables": ["Shu", "no", "sau", "rus"], "ipa": "/ˌʃuː-nə-ˈsɔːr-əs/", "viGuide": "Xu - nô - xo - rớt", "dietLabel": "🌿 Ăn cỏ", "factVn": "Bạn cổ dài đặc biệt có một quả chùy tròn xinh ở chóp đuôi!", "factEn": "A special long-neck with a tiny round club on its tail!", "imgSource": "NEW:shunosaurus"}, {"num": 36, "id": "alamosaurus", "chapter": "longneck", "vnName": "Khủng long A-la-mô", "vnSyllables": ["Khủng", "long", "A", "la"], "enName": "Alamosaurus", "enSyllables": ["A", "la", "mo", "sau", "rus"], "ipa": "/ˌæl-ə-mə-ˈsɔːr-əs/", "viGuide": "A - la - mô - xo - rớt", "dietLabel": "🌿 Ăn cỏ", "factVn": "Bạn cổ dài lớn thích đi dạo dưới ánh nắng ấm áp!", "factEn": "A huge friendly long-neck who loves sunny meadows!", "imgSource": "NEW:alamosaurus"}, {"num": 37, "id": "titanosaurus", "chapter": "longneck", "vnName": "Khủng long Ti-tan", "vnSyllables": ["Khủng", "long", "Ti", "tan"], "enName": "Titanosaurus", "enSyllables": ["Ti", "ta", "no", "sau", "rus"], "ipa": "/taɪ-ˌtæn-ə-ˈsɔːr-əs/", "viGuide": "Tai - ta - nô - xo - rớt", "dietLabel": "🌿 Ăn cỏ", "factVn": "Tên có nghĩa là người khổng lồ rất yêu thiên nhiên!", "factEn": "Its name means giant titan who loves green forests!", "imgSource": "NEW:titanosaurus"}, {"num": 38, "id": "barosaurus", "chapter": "longneck", "vnName": "Khủng long cổ vươn cao", "vnSyllables": ["Khủng", "long", "vươn", "cao"], "enName": "Barosaurus", "enSyllables": ["Ba", "ro", "sau", "rus"], "ipa": "/ˌbær-ə-ˈsɔːr-əs/", "viGuide": "Ba - rô - xo - rớt", "dietLabel": "🌿 Ăn cỏ", "factVn": "Cổ vươn thật xa để với tới những chùm lá ngon nhất!", "factEn": "Stretches its super long neck to reach the tastiest leaves!", "imgSource": "NEW:barosaurus"}, {"num": 39, "id": "cetiosaurus", "chapter": "longneck", "vnName": "Khủng long cá voi đất liền", "vnSyllables": ["Khủng", "long", "xê", "ti"], "enName": "Cetiosaurus", "enSyllables": ["Ce", "ti", "o", "sau", "rus"], "ipa": "/ˌsiː-ti-ə-ˈsɔːr-əs/", "viGuide": "Xê - ti - ô - xo - rớt", "dietLabel": "🌿 Ăn cỏ", "factVn": "Thân hình mập mạp đáng yêu và bước đi chậm rãi!", "factEn": "Plump, friendly body with slow gentle footsteps!", "imgSource": "NEW:cetiosaurus"}, {"num": 40, "id": "europasaurus", "chapter": "longneck", "vnName": "Khủng long cổ dài tí hon", "vnSyllables": ["Khủng", "long", "đảo", "nhỏ"], "enName": "Europasaurus", "enSyllables": ["Eu", "ro", "pa", "sau", "rus"], "ipa": "/jʊə-ˌroʊ-pə-ˈsɔːr-əs/", "viGuide": "Diu - rô - pa - xo - rớt", "dietLabel": "🌿 Ăn cỏ", "factVn": "Bạn cổ dài bé xíu đáng yêu sống trên hòn đảo xanh!", "factEn": "An adorable miniature long-neck from a cozy green island!", "imgSource": "NEW:europasaurus"}];
+    const PIXAR_MAP = {"brachiosaurus": "data:image/webp;base64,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"};
+    const VISUAL_SPECS = {"diplodocus": {"shape": "sauropod", "p": ["#6FA67B", "#9CD0A7", "#477351", "#F5EDD6", "#E8B44F", "#EBF6ED", "#FBF8F0"], "f": {"whipTail": true, "spots": true}}, "apatosaurus": {"shape": "sauropod", "p": ["#7D90B8", "#A9BAE0", "#506287", "#F5EEDB", "#E69A5A", "#ECEFF8", "#FAF7F0"], "f": {"thickNeck": true}}, "brontosaurus": {"shape": "sauropod", "p": ["#6AA1B5", "#9ACDE0", "#417082", "#F6EED8", "#F2B84B", "#E8F4F8", "#FBF8F0"], "f": {"thickNeck": true, "spots": true}}, "argentinosaurus": {"shape": "sauropod", "p": ["#8BA86A", "#B6D195", "#5B753E", "#F6EED4", "#E59A4E", "#EFF6E7", "#FBF7EE"], "f": {"giant": true, "stripes": true}}, "amargasaurus": {"shape": "sauropod", "p": ["#5C8EC2", "#8EBCEB", "#386291", "#F6EED9", "#F27B58", "#E8F1FB", "#FBF7F0"], "f": {"neckSpines": true}}, "camarasaurus": {"shape": "sauropod", "p": ["#D9985A", "#F2BE8A", "#9E642F", "#FAF0D8", "#7FB069", "#FCF2E6", "#FAF7EF"], "f": {"boxHead": true, "spots": true}}, "mamenchisaurus": {"shape": "sauropod", "p": ["#63B0A0", "#94DCD0", "#3C7D70", "#F6EED7", "#F2AF4A", "#E6F7F3", "#FBF8F0"], "f": {"extraLongNeck": true, "spots": true}}, "saltasaurus": {"shape": "sauropod", "p": ["#C98C6B", "#E7B396", "#8F583B", "#F7EED8", "#F2C96B", "#FAEEE7", "#FBF7F0"], "f": {"armorDots": true}}, "nigersaurus": {"shape": "sauropod", "p": ["#A3B15C", "#CBE087", "#6F7D34", "#F8F0D6", "#E68B50", "#F2F6E5", "#FBF8EF"], "f": {"wideMouth": true, "spots": true}}, "dreadnoughtus": {"shape": "sauropod", "p": ["#5F899C", "#8FB6C9", "#3C5E6E", "#F5EED8", "#E8A54B", "#E9F2F6", "#FBF7F0"], "f": {"giant": true}}, "patagotitan": {"shape": "sauropod", "p": ["#7AB58D", "#A7DCBA", "#4E8260", "#F6EED7", "#F0B556", "#EAF7EE", "#FBF8F0"], "f": {"giant": true, "spots": true}}, "giraffatitan": {"shape": "sauropod", "p": ["#E3A854", "#F7CD88", "#A87328", "#FAF1DA", "#B86B43", "#FDF4E4", "#FBF8F0"], "f": {"extraLongNeck": true, "giraffeSpots": true}}, "plateosaurus": {"shape": "sauropod", "p": ["#8CB567", "#B7DA95", "#5C803D", "#F7EED5", "#E58555", "#EFF6E8", "#FBF8F0"], "f": {"shortNeck": true, "stripes": true}}, "shunosaurus": {"shape": "sauropod", "p": ["#B87FA6", "#DEA9CC", "#804E71", "#F8EEDB", "#F2B857", "#F7ECF4", "#FBF7F0"], "f": {"tailClub": true, "spots": true}}, "alamosaurus": {"shape": "sauropod", "p": ["#CF8659", "#EDB189", "#94542D", "#F8EED8", "#68A67D", "#FBEFE6", "#FBF8F0"], "f": {"stripes": true}}, "titanosaurus": {"shape": "sauropod", "p": ["#5BA199", "#8CCEC6", "#366E68", "#F6EED8", "#F09E56", "#E6F5F3", "#FBF8F0"], "f": {"armorDots": true, "giant": true}}, "barosaurus": {"shape": "sauropod", "p": ["#729AC7", "#A1C4EB", "#4A6D96", "#F6EED9", "#F2BD57", "#EAF1FA", "#FBF8F0"], "f": {"extraLongNeck": true}}, "cetiosaurus": {"shape": "sauropod", "p": ["#899E7B", "#B4C7A7", "#5B6E4E", "#F5EED7", "#E3A357", "#EFF3EC", "#FBF8F0"], "f": {"thickNeck": true}}, "europasaurus": {"shape": "sauropod", "p": ["#6EC2B3", "#9CE6D9", "#448A7E", "#FAF2DB", "#F4937A", "#E6F8F5", "#FCF9F1"], "f": {"shortNeck": true, "spots": true}}};
+
+    // Sculpted 3D Clay-Toy SVG Renderer for 87 dinosaur species across 16 anatomical archetypes
+function renderDino3DSVG(id, spec) {
+  const [body, light, dark, belly, accent, bg1, bg2] = spec.p;
+  const f = spec.f || {};
+  const g = (name) => `${id}_${name}`;
+
+  const defs = `
+    <defs>
+      <radialGradient id="${g('bg')}" cx="50%" cy="42%" r="65%">
+        <stop offset="0%" stop-color="${bg2}"/>
+        <stop offset="100%" stop-color="${bg1}"/>
+      </radialGradient>
+      <radialGradient id="${g('body')}" cx="34%" cy="28%" r="72%">
+        <stop offset="0%" stop-color="${light}"/>
+        <stop offset="56%" stop-color="${body}"/>
+        <stop offset="100%" stop-color="${dark}"/>
+      </radialGradient>
+      <radialGradient id="${g('head')}" cx="32%" cy="26%" r="72%">
+        <stop offset="0%" stop-color="${light}"/>
+        <stop offset="54%" stop-color="${body}"/>
+        <stop offset="100%" stop-color="${dark}"/>
+      </radialGradient>
+      <linearGradient id="${g('belly')}" x1="0%" y1="0%" x2="0%" y2="100%">
+        <stop offset="0%" stop-color="#FFFDF6"/>
+        <stop offset="65%" stop-color="${belly}"/>
+        <stop offset="100%" stop-color="${belly}" stop-opacity="0.88"/>
+      </linearGradient>
+      <radialGradient id="${g('accent')}" cx="35%" cy="25%" r="75%">
+        <stop offset="0%" stop-color="#FFF4D9" stop-opacity="0.75"/>
+        <stop offset="30%" stop-color="${accent}"/>
+        <stop offset="100%" stop-color="${dark}"/>
+      </radialGradient>
+      <radialGradient id="${g('ivory')}" cx="32%" cy="25%" r="75%">
+        <stop offset="0%" stop-color="#FFFFFF"/>
+        <stop offset="65%" stop-color="#F6EBD4"/>
+        <stop offset="100%" stop-color="#CBB896"/>
+      </radialGradient>
+      <radialGradient id="${g('shadow')}" cx="50%" cy="50%" r="50%">
+        <stop offset="0%" stop-color="#4A3F2E" stop-opacity="0.22"/>
+        <stop offset="70%" stop-color="#4A3F2E" stop-opacity="0.08"/>
+        <stop offset="100%" stop-color="#4A3F2E" stop-opacity="0"/>
+      </radialGradient>
+      <filter id="${g('soft')}" x="-10%" y="-10%" width="120%" height="120%">
+        <feDropShadow dx="0" dy="6" stdDeviation="5" flood-color="#2D2417" flood-opacity="0.14"/>
+      </filter>
+    </defs>
+  `;
+
+  // Cute glossy Pixar-style baby eye helper
+  const eye = (cx, cy, r = 17) => `
+    <g>
+      <ellipse cx="${cx}" cy="${cy}" rx="${r}" ry="${r * 1.08}" fill="#FFFFFF" stroke="${dark}" stroke-width="1.5" stroke-opacity="0.28"/>
+      <ellipse cx="${cx - r * 0.08}" cy="${cy + r * 0.04}" rx="${r * 0.72}" ry="${r * 0.78}" fill="#2C1D14"/>
+      <circle cx="${cx - r * 0.1}" cy="${cy + r * 0.06}" r="${r * 0.44}" fill="#140D09"/>
+      <circle cx="${cx - r * 0.34}" cy="${cy - r * 0.34}" r="${r * 0.28}" fill="#FFFFFF"/>
+      <circle cx="${cx + r * 0.26}" cy="${cy + r * 0.32}" r="${r * 0.13}" fill="#FFFFFF" opacity="0.88"/>
+      <path d="M ${cx - r * 0.85} ${cy - r * 0.92} Q ${cx} ${cy - r * 1.38} ${cx + r * 0.85} ${cy - r * 0.82}" fill="none" stroke="${dark}" stroke-width="3.2" stroke-linecap="round" opacity="0.65"/>
+    </g>
+  `;
+
+  const cheek = (cx, cy, rx = 13, ry = 8) =>
+    `<ellipse cx="${cx}" cy="${cy}" rx="${rx}" ry="${ry}" fill="#F48A8A" opacity="0.34"/>`;
+
+  const toes = (x, y, s = 1) => `
+    <g transform="translate(${x},${y}) scale(${s})">
+      <ellipse cx="-12" cy="0" rx="5.5" ry="4" fill="url(#${g('ivory')})"/>
+      <ellipse cx="0" cy="2" rx="6" ry="4.2" fill="url(#${g('ivory')})"/>
+      <ellipse cx="12" cy="0" rx="5.5" ry="4" fill="url(#${g('ivory')})"/>
+    </g>
+  `;
+
+  const spotsOverlay = (pts) => pts.map(([x, y, rx, ry]) =>
+    `<ellipse cx="${x}" cy="${y}" rx="${rx}" ry="${ry}" fill="${accent}" opacity="0.52"/>`
+  ).join('');
+
+  const stripesOverlay = (paths) => paths.map(d =>
+    `<path d="${d}" fill="none" stroke="${accent}" stroke-width="7" stroke-linecap="round" opacity="0.52"/>`
+  ).join('');
+
+  let art = '';
+  const sh = spec.shape;
+
+  // 1. THEROPOD (sturdy bipedal meat-eater)
+  if (sh === 'theropod') {
+    const ridge = f.tallRidge
+      ? `<path d="M 165 125 Q 205 142 248 195 Q 278 228 312 222 Q 282 248 242 230 Q 202 188 165 152 Z" fill="url(#${g('accent')})"/>`
+      : f.ridge
+      ? `<path d="M 176 140 L 194 128 L 204 152 L 222 144 L 228 170 L 248 166 L 252 192 L 270 190 L 274 212" fill="none" stroke="${accent}" stroke-width="10" stroke-linejoin="round" stroke-linecap="round"/>`
+      : '';
+    const headDecor = f.foreheadHorn
+      ? `<path d="M 136 86 Q 146 58 158 84 Z" fill="url(#${g('ivory')})"/>`
+      : f.browBump
+      ? `<ellipse cx="115" cy="96" rx="11" ry="6" fill="${accent}"/><ellipse cx="164" cy="94" rx="11" ry="6" fill="${accent}"/>`
+      : '';
+    art = `
+      <ellipse cx="182" cy="306" rx="98" ry="20" fill="url(#${g('shadow')})"/>
+      <g filter="url(#${g('soft')})">
+        <!-- Back leg -->
+        <path d="M 138 232 Q 124 268 134 294 Q 148 302 164 294 Q 168 262 162 236 Z" fill="${dark}"/>
+        ${toes(144, 294, 0.85)}
+        <!-- Tail -->
+        <path d="M 218 220 Q 272 232 315 194 Q 305 244 252 260 Q 225 266 205 256 Z" fill="url(#${g('body')})"/>
+        ${ridge}
+        <!-- Torso -->
+        <ellipse cx="178" cy="222" rx="54" ry="56" fill="url(#${g('body')})"/>
+        <ellipse cx="155" cy="228" rx="33" ry="44" fill="url(#${g('belly')})"/>
+        ${f.stripes ? stripesOverlay(['M 192 192 Q 214 198 224 212', 'M 198 214 Q 220 220 230 232', 'M 244 234 Q 262 232 274 240']) : ''}
+        ${f.spots ? spotsOverlay([[206,204,9,7],[220,224,7,6],[252,235,6,5]]) : ''}
+        <!-- Front leg -->
+        <path d="M 184 230 Q 176 268 186 298 Q 204 306 220 296 Q 224 260 214 232 Z" fill="url(#${g('body')})"/>
+        ${toes(198, 298, 0.95)}
+        <!-- Cute little arms -->
+        <path d="M 134 202 Q 114 210 116 226 Q 124 230 132 222 Q 138 216 144 212 Z" fill="${dark}"/>
+        <path d="M 164 206 Q 146 216 150 232 Q 160 236 168 226 Q 174 218 178 214 Z" fill="url(#${g('body')})"/>
+        <!-- Big cute head -->
+        <path d="M 86 144 Q 82 92 142 84 Q 206 82 212 138 Q 214 180 162 186 Q 94 186 86 144 Z" fill="url(#${g('head')})"/>
+        <path d="M 94 154 Q 132 184 192 168 Q 176 190 134 188 Q 100 182 94 154 Z" fill="url(#${g('belly')})"/>
+        ${headDecor}
+        <!-- Glossy highlight -->
+        <ellipse cx="136" cy="102" rx="34" ry="12" fill="#FFFFFF" opacity="0.22" transform="rotate(-8 136 102)"/>
+        ${eye(118, 128, 16)}
+        ${eye(168, 126, 17)}
+        ${cheek(102, 146, 11, 7)}
+        ${cheek(182, 146, 12, 7)}
+        <!-- Nostril & smile -->
+        <circle cx="105" cy="134" r="3" fill="${dark}" opacity="0.6"/>
+        <circle cx="122" cy="136" r="3" fill="${dark}" opacity="0.6"/>
+        <path d="M 102 154 Q 138 176 178 156" fill="none" stroke="#4D261D" stroke-width="4" stroke-linecap="round"/>
+        ${f.teeth ? `<path d="M 118 161 L 122 168 L 126 162 M 136 165 L 140 172 L 144 165 M 154 163 L 158 170 L 162 161" fill="#FFFFFF"/>` : ''}
+      </g>
+    `;
+  }
+
+  // 2. SPINO_SNOUT (crocodile-snout fish eater: Baryonyx, Suchomimus)
+  else if (sh === 'spino_snout') {
+    const lowSail = f.lowSail ? `<path d="M 184 156 Q 222 132 254 196 Q 232 214 194 202 Z" fill="url(#${g('accent')})"/>` : '';
+    art = `
+      <ellipse cx="182" cy="306" rx="102" ry="20" fill="url(#${g('shadow')})"/>
+      <g filter="url(#${g('soft')})">
+        <path d="M 142 232 Q 130 268 140 294 Q 154 302 170 294 Q 172 262 166 236 Z" fill="${dark}"/>
+        ${toes(150, 294, 0.85)}
+        <path d="M 218 220 Q 278 230 322 196 Q 310 246 254 260 Q 222 266 204 256 Z" fill="url(#${g('body')})"/>
+        ${lowSail}
+        <ellipse cx="184" cy="222" rx="52" ry="54" fill="url(#${g('body')})"/>
+        <ellipse cx="162" cy="228" rx="31" ry="42" fill="url(#${g('belly')})"/>
+        ${f.spots ? spotsOverlay([[206,202,9,7],[222,222,7,5],[254,235,6,5]]) : ''}
+        ${f.stripes ? stripesOverlay(['M 196 196 Q 216 200 228 214','M 204 218 Q 224 222 234 234']) : ''}
+        <path d="M 186 232 Q 180 268 188 298 Q 206 306 222 296 Q 224 260 214 232 Z" fill="url(#${g('body')})"/>
+        ${toes(200, 298, 0.95)}
+        <!-- Arms with big fishing thumb claw -->
+        <path d="M 156 204 Q 128 214 128 232 Q 138 238 152 228 L 166 218 Z" fill="url(#${g('body')})"/>
+        ${f.thumbClaw ? `<path d="M 128 228 Q 110 236 116 248 Q 126 244 134 234 Z" fill="url(#${g('ivory')})"/>` : ''}
+        <!-- Elongated friendly croc snout head -->
+        <path d="M 122 114 Q 158 84 202 106 Q 220 132 204 166 Q 176 184 126 176 L 76 164 Q 58 154 66 136 Q 76 122 122 114 Z" fill="url(#${g('head')})"/>
+        <path d="M 74 154 Q 124 176 194 162 Q 176 184 128 180 Q 86 174 74 154 Z" fill="url(#${g('belly')})"/>
+        <ellipse cx="148" cy="108" rx="30" ry="10" fill="#FFFFFF" opacity="0.22" transform="rotate(-6 148 108)"/>
+        ${eye(148, 126, 15)}
+        ${eye(186, 126, 15)}
+        ${cheek(132, 144, 10, 6)}
+        ${cheek(198, 144, 10, 6)}
+        <circle cx="84" cy="138" r="3.5" fill="${dark}" opacity="0.65"/>
+        <path d="M 74 152 Q 116 170 176 156" fill="none" stroke="#4D261D" stroke-width="3.8" stroke-linecap="round"/>
+      </g>
+    `;
+  }
+
+  // 3. RAPTOR (agile runner with curved sickle claw & optional feathers)
+  else if (sh === 'raptor') {
+    const featherHead = f.feathers ? `
+      <path d="M 176 92 Q 204 72 214 92 Q 196 102 178 106 Z" fill="url(#${g('accent')})"/>
+      <path d="M 184 102 Q 214 90 222 108 Q 202 116 184 114 Z" fill="${accent}" opacity="0.85"/>
+    ` : '';
+    const tailPlume = (f.plume || f.feathers) ? `
+      <path d="M 284 184 Q 322 162 332 184 Q 318 212 282 204 Z" fill="url(#${g('accent')})"/>
+    ` : '';
+    const scale = f.tiny ? 'transform="translate(22,26) scale(0.86)"' : '';
+    art = `
+      <ellipse cx="182" cy="304" rx="94" ry="18" fill="url(#${g('shadow')})"/>
+      <g filter="url(#${g('soft')})" ${scale}>
+        <!-- Back running leg -->
+        <path d="M 152 224 Q 134 256 122 282 Q 136 292 152 282 Q 166 254 172 228 Z" fill="${dark}"/>
+        <!-- Long balancing tail -->
+        <path d="M 206 206 Q 266 200 318 176 Q 312 214 256 234 Q 220 242 198 232 Z" fill="url(#${g('body')})"/>
+        ${tailPlume}
+        <!-- Lean athletic torso -->
+        <ellipse cx="176" cy="212" rx="46" ry="44" fill="url(#${g('body')})" transform="rotate(-14 176 212)"/>
+        <ellipse cx="158" cy="222" rx="28" ry="33" fill="url(#${g('belly')})" transform="rotate(-14 158 222)"/>
+        ${f.stripes ? stripesOverlay(['M 188 188 Q 208 194 218 206','M 228 202 Q 248 202 260 212','M 268 194 Q 284 192 294 200']) : ''}
+        ${f.spots ? spotsOverlay([[196,196,8,6],[214,212,6,5],[248,208,6,4]]) : ''}
+        <!-- Front leg with raised sickle claw -->
+        <path d="M 184 224 Q 194 262 212 292 Q 228 298 238 286 Q 228 252 212 222 Z" fill="url(#${g('body')})"/>
+        ${f.sickle ? `<path d="M 208 288 Q 190 278 196 264 Q 208 268 214 282 Z" fill="url(#${g('ivory')})"/>` : ''}
+        ${toes(224, 292, 0.85)}
+        <!-- Playful outstretched arms -->
+        <path d="M 148 192 Q 116 198 112 216 Q 122 222 138 212 L 156 204 Z" fill="url(#${g('body')})"/>
+        <!-- Graceful neck & cheerful head -->
+        <path d="M 146 184 Q 142 152 154 134 L 182 146 Q 176 172 178 192 Z" fill="url(#${g('body')})"/>
+        ${featherHead}
+        <path d="M 88 128 Q 92 86 146 84 Q 198 86 202 128 Q 202 162 156 168 Q 98 168 88 128 Z" fill="url(#${g('head')})"/>
+        <path d="M 96 140 Q 134 166 186 152 Q 168 172 132 170 Q 102 164 96 140 Z" fill="url(#${g('belly')})"/>
+        <ellipse cx="140" cy="100" rx="30" ry="10" fill="#FFFFFF" opacity="0.22"/>
+        ${eye(124, 120, 15)}
+        ${eye(168, 120, 15)}
+        ${cheek(108, 136, 10, 6)}
+        ${cheek(182, 136, 10, 6)}
+        <path d="M 102 142 Q 138 162 176 144" fill="none" stroke="#4D261D" stroke-width="3.8" stroke-linecap="round"/>
+      </g>
+    `;
+  }
+
+  // 4. SAUROPOD (gentle long-neck giant — 19 species with custom neck/tail/spines/club/spots!)
+  else if (sh === 'sauropod') {
+    const neckTopY = f.extraLongNeck ? 60 : f.shortNeck ? 116 : 82;
+    const neckW = f.thickNeck ? 22 : f.extraLongNeck ? 15 : 18;
+    const headCx = f.extraLongNeck ? 124 : 118;
+    const headCy = neckTopY + 14;
+    const tailPath = f.whipTail
+      ? `M 232 214 Q 290 226 336 184 Q 326 218 286 244 Q 252 256 226 248 Z`
+      : `M 232 216 Q 282 224 316 196 Q 308 242 262 254 Q 238 258 220 250 Z`;
+    const neckSpines = f.neckSpines ? `
+      <path d="M ${headCx + 24} ${headCy + 10} L ${headCx + 48} ${headCy - 6} M ${headCx + 24} ${headCy + 28} L ${headCx + 52} ${headCy + 14} M ${headCx + 26} ${headCy + 48} L ${headCx + 54} ${headCy + 36} M ${headCx + 30} ${headCy + 68} L ${headCx + 58} ${headCy + 58}" stroke="${accent}" stroke-width="7" stroke-linecap="round"/>
+    ` : '';
+    const tailClub = f.tailClub ? `<circle cx="314" cy="202" r="14" fill="url(#${g('ivory')})"/>` : '';
+    const armorDots = f.armorDots ? `
+      <circle cx="176" cy="186" r="7" fill="url(#${g('ivory')})"/>
+      <circle cx="196" cy="182" r="8" fill="url(#${g('ivory')})"/>
+      <circle cx="216" cy="188" r="7" fill="url(#${g('ivory')})"/>
+      <circle cx="188" cy="202" r="6" fill="url(#${g('ivory')})"/>
+      <circle cx="210" cy="204" r="6" fill="url(#${g('ivory')})"/>
+    ` : '';
+    const giraffeSpots = f.giraffeSpots ? spotsOverlay([[182,196,12,10],[208,204,13,10],[226,222,10,8],[166,222,9,8],[132,148,7,6],[136,174,8,6]]) : '';
+    const normalSpots = f.spots ? spotsOverlay([[186,198,11,9],[212,208,9,8],[228,224,7,6],[134,154,6,5]]) : '';
+    const backStripes = f.stripes ? stripesOverlay(['M 176 190 Q 192 204 198 220','M 198 188 Q 214 202 220 218','M 220 196 Q 234 208 238 222']) : '';
+
+    art = `
+      <ellipse cx="184" cy="306" rx="108" ry="20" fill="url(#${g('shadow')})"/>
+      <g filter="url(#${g('soft')})">
+        <!-- Back legs -->
+        <rect x="132" y="232" width="32" height="64" rx="15" fill="${dark}"/>
+        <rect x="206" y="232" width="32" height="64" rx="15" fill="${dark}"/>
+        <!-- Tail -->
+        <path d="${tailPath}" fill="url(#${g('body')})"/>
+        ${tailClub}
+        <!-- Neck -->
+        ${neckSpines}
+        <path d="M ${headCx - neckW} ${headCy + 12} Q ${headCx - neckW - 2} 175 130 216 L 178 214 Q 162 162 ${headCx + neckW} ${headCy + 14} Z" fill="url(#${g('body')})"/>
+        <path d="M ${headCx - neckW + 4} ${headCy + 24} Q ${headCx - neckW + 4} 176 136 218 L 156 218 Q 144 170 ${headCx - 2} ${headCy + 24} Z" fill="url(#${g('belly')})" opacity="0.9"/>
+        <!-- Plump gentle torso -->
+        <ellipse cx="190" cy="222" rx="64" ry="48" fill="url(#${g('body')})"/>
+        <ellipse cx="184" cy="242" rx="46" ry="24" fill="url(#${g('belly')})"/>
+        ${giraffeSpots}${normalSpots}${backStripes}${armorDots}
+        <!-- Front legs -->
+        <rect x="148" y="234" width="34" height="66" rx="16" fill="url(#${g('body')})"/>
+        <rect x="218" y="234" width="34" height="66" rx="16" fill="url(#${g('body')})"/>
+        ${toes(165, 297, 0.85)}
+        ${toes(235, 297, 0.85)}
+        <!-- Cute rounded / boxy / wide-mouth head -->
+        <ellipse cx="${headCx}" cy="${headCy}" rx="${f.wideMouth ? 44 : f.boxHead ? 40 : 38}" ry="${f.boxHead ? 34 : 32}" fill="url(#${g('head')})"/>
+        <ellipse cx="${headCx - 8}" cy="${headCy - 16}" rx="20" ry="8" fill="#FFFFFF" opacity="0.24"/>
+        ${eye(headCx - 16, headCy - 2, 13)}
+        ${eye(headCx + 16, headCy - 2, 13)}
+        ${cheek(headCx - 26, headCy + 11, 9, 5.5)}
+        ${cheek(headCx + 26, headCy + 11, 9, 5.5)}
+        <path d="M ${headCx - 18} ${headCy + 14} Q ${headCx} ${headCy + 26} ${headCx + 18} ${headCy + 14}" fill="none" stroke="#4D261D" stroke-width="3.6" stroke-linecap="round"/>
+      </g>
+    `;
+  }
+
+  // 5. CERATOPS (horned & frilled herbivores)
+  else if (sh === 'ceratops') {
+    const frillR = f.frill === 'huge' || f.frill === 'tall' ? 76 : f.frill === 'wide' ? 72 : f.frill === 'small' ? 50 : 64;
+    const crownSpikes = f.frill === 'crown' ? `
+      <path d="M 106 88 L 88 54 L 122 76 Z" fill="url(#${g('ivory')})"/>
+      <path d="M 134 74 L 136 38 L 154 70 Z" fill="url(#${g('ivory')})"/>
+      <path d="M 168 72 L 184 38 L 188 76 Z" fill="url(#${g('ivory')})"/>
+      <path d="M 196 86 L 222 60 L 208 102 Z" fill="url(#${g('ivory')})"/>
+    ` : `
+      <circle cx="102" cy="96" r="8" fill="url(#${g('ivory')})"/>
+      <circle cx="128" cy="74" r="9" fill="url(#${g('ivory')})"/>
+      <circle cx="164" cy="70" r="9" fill="url(#${g('ivory')})"/>
+      <circle cx="196" cy="88" r="8" fill="url(#${g('ivory')})"/>
+      <circle cx="212" cy="118" r="8" fill="url(#${g('ivory')})"/>
+    `;
+    const horns = f.noseBoss
+      ? `<ellipse cx="116" cy="158" rx="18" ry="12" fill="url(#${g('ivory')})"/>`
+      : f.bigNoseHorn || f.noseHorn
+      ? `<path d="M 106 160 Q 114 114 128 156 Z" fill="url(#${g('ivory')})"/>`
+      : f.fiveHorns
+      ? `<path d="M 104 122 Q 94 74 120 112 Z" fill="url(#${g('ivory')})"/>
+         <path d="M 156 116 Q 168 72 176 116 Z" fill="url(#${g('ivory')})"/>
+         <path d="M 114 162 Q 118 134 128 160 Z" fill="url(#${g('ivory')})"/>
+         <path d="M 86 164 L 68 172 L 88 176 Z" fill="url(#${g('ivory')})"/>
+         <path d="M 186 164 L 204 172 L 184 176 Z" fill="url(#${g('ivory')})"/>`
+      : f.browHorns
+      ? `<path d="M 104 124 Q 90 72 122 114 Z" fill="url(#${g('ivory')})"/>
+         <path d="M 154 118 Q 168 70 176 118 Z" fill="url(#${g('ivory')})"/>`
+      : '';
+
+    art = `
+      <ellipse cx="182" cy="306" rx="104" ry="20" fill="url(#${g('shadow')})"/>
+      <g filter="url(#${g('soft')})">
+        <path d="M 224 226 Q 274 238 308 214 Q 294 256 248 264 Z" fill="url(#${g('body')})"/>
+        <rect x="122" y="232" width="34" height="62" rx="16" fill="${dark}"/>
+        <rect x="210" y="232" width="34" height="62" rx="16" fill="${dark}"/>
+        <ellipse cx="192" cy="226" rx="64" ry="48" fill="url(#${g('body')})"/>
+        <ellipse cx="180" cy="244" rx="44" ry="24" fill="url(#${g('belly')})"/>
+        <rect x="140" y="234" width="36" height="64" rx="17" fill="url(#${g('body')})"/>
+        <rect x="220" y="234" width="36" height="64" rx="17" fill="url(#${g('body')})"/>
+        ${toes(158, 296, 0.88)}
+        ${toes(238, 296, 0.88)}
+        <!-- Big decorative neck frill -->
+        ${crownSpikes}
+        <ellipse cx="156" cy="134" rx="${frillR}" ry="${frillR * 0.84}" fill="url(#${g('accent')})" stroke="${dark}" stroke-width="2" stroke-opacity="0.22"/>
+        <ellipse cx="156" cy="134" rx="${frillR * 0.78}" ry="${frillR * 0.62}" fill="url(#${g('body')})"/>
+        <!-- Cute chubby face -->
+        <ellipse cx="136" cy="158" rx="54" ry="44" fill="url(#${g('head')})"/>
+        <ellipse cx="132" cy="132" rx="26" ry="10" fill="#FFFFFF" opacity="0.2"/>
+        ${eye(110, 148, 15)}
+        ${eye(158, 148, 15)}
+        ${cheek(92, 166, 11, 6)}
+        ${cheek(174, 166, 11, 6)}
+        <path d="M 106 176 Q 134 194 162 176" fill="none" stroke="#4D261D" stroke-width="3.8" stroke-linecap="round"/>
+        ${horns}
+      </g>
+    `;
+  }
+
+  // 6. STEGOSAUR (plated back & spiked tail)
+  else if (sh === 'stegosaur') {
+    const plates = f.trianglePlates
+      ? `<polygon points="146,162 162,112 180,160" fill="url(#${g('accent')})"/>
+         <polygon points="178,154 198,100 218,156" fill="url(#${g('accent')})"/>
+         <polygon points="214,164 234,118 250,174" fill="url(#${g('accent')})"/>
+         <polygon points="246,184 268,148 278,198" fill="url(#${g('accent')})"/>`
+      : f.spikes
+      ? `<polygon points="148,162 162,118 178,160" fill="url(#${g('accent')})"/>
+         <polygon points="178,156 196,108 214,158" fill="url(#${g('accent')})"/>
+         <path d="M 218 168 L 244 126 L 236 178 Z" fill="url(#${g('ivory')})"/>
+         <path d="M 248 186 L 278 148 L 266 198 Z" fill="url(#${g('ivory')})"/>`
+      : `<path d="M 152 164 Q 164 124 180 162 Z" fill="url(#${g('accent')})"/>
+         <path d="M 182 156 Q 198 114 216 158 Z" fill="url(#${g('accent')})"/>
+         <path d="M 216 164 Q 232 128 248 172 Z" fill="url(#${g('accent')})"/>
+         <path d="M 248 186 Q 264 156 276 196 Z" fill="url(#${g('accent')})"/>`;
+    art = `
+      <ellipse cx="182" cy="304" rx="108" ry="20" fill="url(#${g('shadow')})"/>
+      <g filter="url(#${g('soft')})">
+        ${plates}
+        <!-- Tail with thagomizer spikes -->
+        <path d="M 236 206 Q 284 222 324 196 Q 312 240 264 250 Q 238 252 224 244 Z" fill="url(#${g('body')})"/>
+        <path d="M 294 202 L 306 176 L 308 202 Z" fill="url(#${g('ivory')})"/>
+        <path d="M 308 198 L 326 176 L 320 202 Z" fill="url(#${g('ivory')})"/>
+        <!-- Back legs -->
+        <rect x="136" y="232" width="32" height="62" rx="15" fill="${dark}"/>
+        <rect x="212" y="232" width="32" height="62" rx="15" fill="${dark}"/>
+        <!-- Arched body -->
+        <ellipse cx="196" cy="214" rx="68" ry="54" fill="url(#${g('body')})"/>
+        <ellipse cx="190" cy="240" rx="48" ry="24" fill="url(#${g('belly')})"/>
+        ${spotsOverlay([[180,196,9,7],[204,192,10,8],[224,206,8,6]])}
+        <!-- Front legs -->
+        <rect x="150" y="236" width="34" height="62" rx="16" fill="url(#${g('body')})"/>
+        <rect x="222" y="234" width="34" height="64" rx="16" fill="url(#${g('body')})"/>
+        ${toes(167, 296, 0.86)}
+        ${toes(239, 296, 0.86)}
+        <!-- Cute small friendly head -->
+        <ellipse cx="106" cy="204" rx="44" ry="38" fill="url(#${g('head')})"/>
+        <ellipse cx="102" cy="184" rx="22" ry="9" fill="#FFFFFF" opacity="0.22"/>
+        ${eye(88, 198, 13)}
+        ${eye(124, 198, 13)}
+        ${cheek(74, 212, 9, 5.5)}
+        ${cheek(138, 212, 9, 5.5)}
+        <path d="M 86 218 Q 106 232 126 218" fill="none" stroke="#4D261D" stroke-width="3.6" stroke-linecap="round"/>
+      </g>
+    `;
+  }
+
+  // 7. ANKYLOSAUR (armored tank with bumps/spines & optional tail club)
+  else if (sh === 'ankylosaur') {
+    const scale = f.tiny ? 'transform="translate(24,24) scale(0.86)"' : '';
+    const backArmor = f.backSpines
+      ? `<polygon points="154,174 166,136 180,174" fill="url(#${g('ivory')})"/>
+         <polygon points="184,168 198,128 212,168" fill="url(#${g('ivory')})"/>
+         <polygon points="214,174 228,138 242,176" fill="url(#${g('ivory')})"/>`
+      : `<circle cx="164" cy="176" r="10" fill="url(#${g('ivory')})"/>
+         <circle cx="192" cy="168" r="11" fill="url(#${g('ivory')})"/>
+         <circle cx="220" cy="174" r="10" fill="url(#${g('ivory')})"/>
+         <circle cx="176" cy="198" r="9" fill="url(#${g('ivory')})"/>
+         <circle cx="206" cy="196" r="9" fill="url(#${g('ivory')})"/>
+         <circle cx="234" cy="200" r="8" fill="url(#${g('ivory')})"/>`;
+    const club = f.tailClub ? `<ellipse cx="314" cy="208" rx="18" ry="15" fill="url(#${g('ivory')})"/>` : '';
+    art = `
+      <ellipse cx="182" cy="304" rx="110" ry="20" fill="url(#${g('shadow')})"/>
+      <g filter="url(#${g('soft')})" ${scale}>
+        <path d="M 244 222 Q 282 226 312 208 Q 302 246 256 254 Z" fill="url(#${g('body')})"/>
+        ${club}
+        <rect x="128" y="240" width="32" height="54" rx="14" fill="${dark}"/>
+        <rect x="214" y="240" width="32" height="54" rx="14" fill="${dark}"/>
+        <!-- Wide armored shell body -->
+        <ellipse cx="196" cy="222" rx="74" ry="48" fill="url(#${g('body')})"/>
+        <ellipse cx="190" cy="246" rx="54" ry="20" fill="url(#${g('belly')})"/>
+        ${backArmor}
+        <rect x="144" y="242" width="34" height="54" rx="15" fill="url(#${g('body')})"/>
+        <rect x="224" y="242" width="34" height="54" rx="15" fill="url(#${g('body')})"/>
+        ${toes(161, 294, 0.85)}
+        ${toes(241, 294, 0.85)}
+        <!-- Armored head -->
+        <ellipse cx="106" cy="208" rx="48" ry="40" fill="url(#${g('head')})"/>
+        <path d="M 74 182 L 62 172 L 82 176 Z M 136 180 L 150 170 L 144 188 Z" fill="url(#${g('ivory')})"/>
+        <ellipse cx="104" cy="186" rx="22" ry="9" fill="#FFFFFF" opacity="0.22"/>
+        ${eye(88, 204, 14)}
+        ${eye(124, 204, 14)}
+        ${cheek(72, 220, 9, 5.5)}
+        ${cheek(140, 220, 9, 5.5)}
+        <path d="M 86 224 Q 106 238 126 224" fill="none" stroke="#4D261D" stroke-width="3.6" stroke-linecap="round"/>
+      </g>
+    `;
+  }
+
+  // 8. PACHY (dome helmet bipedal herbivore: Pachycephalosaurus, Stygimoloch, Dracorex)
+  else if (sh === 'pachy') {
+    const spikes = f.dome === 'spiky' || f.dome === 'dragon' ? `
+      <path d="M 102 92 L 84 68 L 116 82 Z" fill="url(#${g('ivory')})"/>
+      <path d="M 132 78 L 132 48 L 148 76 Z" fill="url(#${g('ivory')})"/>
+      <path d="M 164 80 L 182 52 L 182 86 Z" fill="url(#${g('ivory')})"/>
+      <path d="M 188 98 L 214 80 L 198 112 Z" fill="url(#${g('ivory')})"/>
+    ` : `
+      <circle cx="106" cy="96" r="6" fill="url(#${g('ivory')})"/>
+      <circle cx="186" cy="96" r="6" fill="url(#${g('ivory')})"/>
+      <circle cx="196" cy="116" r="6" fill="url(#${g('ivory')})"/>
+    `;
+    art = `
+      <ellipse cx="182" cy="306" rx="94" ry="18" fill="url(#${g('shadow')})"/>
+      <g filter="url(#${g('soft')})">
+        <path d="M 142 232 Q 132 268 140 294 Q 154 300 168 292 Q 170 262 164 236 Z" fill="${dark}"/>
+        <path d="M 212 220 Q 268 228 312 198 Q 302 242 252 256 Z" fill="url(#${g('body')})"/>
+        <ellipse cx="178" cy="222" rx="48" ry="50" fill="url(#${g('body')})"/>
+        <ellipse cx="158" cy="228" rx="30" ry="38" fill="url(#${g('belly')})"/>
+        <path d="M 184 232 Q 178 268 188 298 Q 204 304 218 296 Q 220 260 212 232 Z" fill="url(#${g('body')})"/>
+        ${toes(198, 296, 0.9)}
+        <path d="M 148 206 Q 128 216 132 230 Q 142 234 154 224 Z" fill="url(#${g('body')})"/>
+        <!-- Glossy dome helmet -->
+        ${spikes}
+        <ellipse cx="148" cy="108" rx="46" ry="34" fill="url(#${g('accent')})"/>
+        <ellipse cx="136" cy="94" rx="22" ry="10" fill="#FFFFFF" opacity="0.45"/>
+        <!-- Face -->
+        <ellipse cx="144" cy="146" rx="52" ry="40" fill="url(#${g('head')})"/>
+        ${eye(120, 140, 15)}
+        ${eye(164, 140, 15)}
+        ${cheek(104, 156, 10, 6)}
+        ${cheek(180, 156, 10, 6)}
+        <path d="M 118 164 Q 142 178 166 164" fill="none" stroke="#4D261D" stroke-width="3.6" stroke-linecap="round"/>
+      </g>
+    `;
+  }
+
+  // 9. HADROSAUR (duck-billed dinosaurs with species-exact head crests!)
+  else if (sh === 'hadrosaur') {
+    let crest = '';
+    if (f.crest === 'tube') {
+      crest = `<path d="M 144 98 Q 202 68 238 56 Q 246 68 234 78 Q 198 96 162 122 Z" fill="url(#${g('accent')})"/>`;
+    } else if (f.crest === 'helmet') {
+      crest = `<path d="M 106 108 Q 146 46 198 102 Q 178 122 118 122 Z" fill="url(#${g('accent')})"/>`;
+    } else if (f.crest === 'hatchet') {
+      crest = `<path d="M 118 104 L 98 62 L 152 68 L 164 106 Z" fill="url(#${g('accent')})"/>`;
+    } else if (f.crest === 'unicorn') {
+      crest = `<path d="M 122 104 Q 112 46 130 44 Q 146 46 142 104 Z" fill="url(#${g('accent')})"/>`;
+    } else if (f.crest === 'spike') {
+      crest = `<path d="M 148 98 L 188 58 L 176 112 Z" fill="url(#${g('accent')})"/>`;
+    } else if (f.crest === 'puffNose') {
+      crest = `<ellipse cx="94" cy="124" rx="22" ry="18" fill="url(#${g('accent')})"/>`;
+    }
+    art = `
+      <ellipse cx="184" cy="306" rx="102" ry="20" fill="url(#${g('shadow')})"/>
+      <g filter="url(#${g('soft')})">
+        <path d="M 144 232 Q 132 268 140 294 Q 154 300 168 292 Q 170 262 164 236 Z" fill="${dark}"/>
+        <path d="M 218 220 Q 276 232 320 202 Q 308 248 256 260 Z" fill="url(#${g('body')})"/>
+        <ellipse cx="182" cy="222" rx="54" ry="52" fill="url(#${g('body')})"/>
+        <ellipse cx="160" cy="230" rx="34" ry="38" fill="url(#${g('belly')})"/>
+        ${f.stripes ? stripesOverlay(['M 196 196 Q 218 202 228 216','M 204 218 Q 224 224 234 236']) : ''}
+        ${f.spots ? spotsOverlay([[200,200,9,7],[218,220,7,6]]) : ''}
+        <path d="M 186 232 Q 180 268 188 298 Q 204 304 220 296 Q 222 260 212 232 Z" fill="url(#${g('body')})"/>
+        ${toes(200, 296, 0.92)}
+        <path d="M 146 206 Q 124 218 128 234 Q 140 238 154 224 Z" fill="url(#${g('body')})"/>
+        <!-- Neck & duck-billed head -->
+        <path d="M 144 192 Q 142 158 154 140 L 184 152 Q 178 178 180 198 Z" fill="url(#${g('body')})"/>
+        ${crest}
+        <path d="M 110 112 Q 150 86 192 108 Q 208 134 194 164 Q 168 180 120 174 L 78 166 Q 62 156 70 140 Q 78 126 110 112 Z" fill="url(#${g('head')})"/>
+        <ellipse cx="86" cy="154" rx="22" ry="14" fill="url(#${g('belly')})"/>
+        <ellipse cx="144" cy="108" rx="24" ry="9" fill="#FFFFFF" opacity="0.22"/>
+        ${eye(136, 128, 15)}
+        ${eye(174, 128, 15)}
+        ${cheek(118, 146, 10, 6)}
+        ${cheek(188, 146, 10, 6)}
+        <path d="M 78 154 Q 112 172 156 158" fill="none" stroke="#4D261D" stroke-width="3.6" stroke-linecap="round"/>
+      </g>
+    `;
+  }
+
+  // 10. IGUANODON & nimble plant-eaters (thumbs-up, sail, parrot beak, tail bristles, starry eyes)
+  else if (sh === 'iguanodon') {
+    const scale = f.tiny ? 'transform="translate(22,26) scale(0.86)"' : '';
+    const sail = f.sail ? `<path d="M 176 178 Q 214 114 256 184 Q 240 218 188 214 Z" fill="url(#${g('accent')})"/>` : '';
+    const tailBristles = f.tailBristles ? `
+      <path d="M 272 212 L 284 188 M 286 208 L 300 184 M 300 202 L 316 182" stroke="${accent}" stroke-width="5" stroke-linecap="round"/>
+    ` : '';
+    const thumb = f.thumbSpike ? `<path d="M 122 216 Q 112 196 124 196 Q 134 198 132 216 Z" fill="url(#${g('ivory')})"/>` : '';
+    const eyeR = f.bigEyes ? 18 : 15;
+    art = `
+      <ellipse cx="182" cy="306" rx="98" ry="18" fill="url(#${g('shadow')})"/>
+      <g filter="url(#${g('soft')})" ${scale}>
+        <path d="M 142 232 Q 132 268 140 294 Q 154 300 168 292 Q 170 262 164 236 Z" fill="${dark}"/>
+        <path d="M 214 220 Q 274 230 ${f.longTail ? '338 188' : '316 198'} Q 306 244 254 258 Z" fill="url(#${g('body')})"/>
+        ${tailBristles}
+        ${sail}
+        <ellipse cx="180" cy="222" rx="52" ry="50" fill="url(#${g('body')})"/>
+        <ellipse cx="158" cy="228" rx="32" ry="38" fill="url(#${g('belly')})"/>
+        ${f.spots ? spotsOverlay([[202,202,9,7],[218,222,7,6]]) : ''}
+        ${f.stripes ? stripesOverlay(['M 196 196 Q 216 202 226 216','M 204 218 Q 224 224 232 236']) : ''}
+        <path d="M 184 232 Q 178 268 188 298 Q 204 304 220 296 Q 222 260 212 232 Z" fill="url(#${g('body')})"/>
+        ${toes(198, 296, 0.9)}
+        <!-- Friendly arm + thumbs-up -->
+        <path d="M 148 206 Q 124 216 126 232 Q 138 236 154 224 Z" fill="url(#${g('body')})"/>
+        ${thumb}
+        <!-- Head -->
+        <ellipse cx="144" cy="136" rx="52" ry="44" fill="url(#${g('head')})"/>
+        ${f.parrotBeak ? `<path d="M 96 138 Q 74 148 92 164 Q 108 162 108 144 Z" fill="url(#${g('accent')})"/>` : ''}
+        <ellipse cx="136" cy="108" rx="24" ry="9" fill="#FFFFFF" opacity="0.22"/>
+        ${eye(120, 132, eyeR)}
+        ${eye(166, 132, eyeR)}
+        ${cheek(102, 152, 10, 6)}
+        ${cheek(182, 152, 10, 6)}
+        <path d="M 116 158 Q 142 174 168 158" fill="none" stroke="#4D261D" stroke-width="3.6" stroke-linecap="round"/>
+      </g>
+    `;
+  }
+
+  // 11. OSTRICH-MIMIC (Gallimimus, Struthiomimus, Ornithomimus)
+  else if (sh === 'ostrich') {
+    art = `
+      <ellipse cx="182" cy="308" rx="92" ry="16" fill="url(#${g('shadow')})"/>
+      <g filter="url(#${g('soft')})">
+        <!-- Swift running legs -->
+        <path d="M 164 228 L 138 274 L 122 294" fill="none" stroke="${dark}" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+        <!-- Long balancing tail -->
+        <path d="M 210 202 Q 272 198 326 172 Q 312 210 256 226 Z" fill="url(#${g('body')})"/>
+        <!-- Sleek body -->
+        <ellipse cx="182" cy="206" rx="48" ry="36" fill="url(#${g('body')})" transform="rotate(-12 182 206)"/>
+        <ellipse cx="174" cy="218" rx="34" ry="22" fill="url(#${g('belly')})" transform="rotate(-12 174 218)"/>
+        ${f.stripes ? stripesOverlay(['M 184 184 Q 204 192 212 206','M 206 184 Q 222 194 228 206']) : ''}
+        ${f.spots ? spotsOverlay([[186,192,8,6],[208,196,7,5]]) : ''}
+        <!-- Front leg -->
+        <path d="M 190 226 L 204 270 L 222 296" fill="none" stroke="url(#${g('body')})" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/>
+        ${toes(224, 297, 0.78)}
+        <!-- Graceful S-neck -->
+        <path d="M 148 192 Q 134 148 142 108 L 166 112 Q 160 150 172 188 Z" fill="url(#${g('body')})"/>
+        <!-- Cute bird-like head + beak -->
+        <ellipse cx="144" cy="98" rx="34" ry="28" fill="url(#${g('head')})"/>
+        <path d="M 114 96 L 78 106 L 114 116 Z" fill="url(#${g('accent')})"/>
+        ${eye(132, 94, 13)}
+        ${eye(160, 94, 13)}
+        ${cheek(120, 108, 8, 5)}
+        <path d="M 94 108 Q 118 118 138 112" fill="none" stroke="#4D261D" stroke-width="3" stroke-linecap="round"/>
+      </g>
+    `;
+  }
+
+  // 12. PTEROSAUR (flying winged dinosaurs)
+  else if (sh === 'pterosaur') {
+    const crest = f.crest === 'rainbow'
+      ? `<path d="M 150 124 Q 186 52 222 86 Q 214 134 176 140 Z" fill="url(#${g('accent')})"/>
+         <path d="M 156 124 Q 184 72 208 94 Q 198 128 172 136 Z" fill="#F4A261" opacity="0.8"/>`
+      : f.crest === 'tall'
+      ? `<path d="M 156 126 Q 194 64 218 84 Q 198 124 172 138 Z" fill="url(#${g('accent')})"/>`
+      : f.crest === 'puffin'
+      ? `<ellipse cx="118" cy="144" rx="28" ry="22" fill="url(#${g('accent')})"/>`
+      : `<path d="M 164 126 Q 198 94 212 108 Q 194 130 174 136 Z" fill="url(#${g('accent')})"/>`;
+    const diamondTail = f.diamondTail ? `
+      <path d="M 206 232 Q 252 256 294 268" fill="none" stroke="${body}" stroke-width="8" stroke-linecap="round"/>
+      <polygon points="292,254 322,272 292,286 276,268" fill="url(#${g('accent')})"/>
+    ` : '';
+    art = `
+      <ellipse cx="180" cy="312" rx="82" ry="14" fill="url(#${g('shadow')})"/>
+      <g filter="url(#${g('soft')})">
+        <!-- Wide soaring wings -->
+        <path d="M 154 184 Q 82 126 30 174 Q 76 196 96 226 Q 126 210 156 224 Z" fill="url(#${g('accent')})" opacity="0.9"/>
+        <path d="M 154 184 Q 82 126 30 174" fill="none" stroke="${dark}" stroke-width="8" stroke-linecap="round"/>
+        <path d="M 206 184 Q 278 126 330 174 Q 284 196 264 226 Q 234 210 204 224 Z" fill="url(#${g('accent')})" opacity="0.9"/>
+        <path d="M 206 184 Q 278 126 330 174" fill="none" stroke="${dark}" stroke-width="8" stroke-linecap="round"/>
+        ${diamondTail}
+        <!-- Cute floating body & tiny feet -->
+        <ellipse cx="180" cy="212" rx="38" ry="44" fill="url(#${g('body')})"/>
+        <ellipse cx="180" cy="218" rx="24" ry="32" fill="url(#${g('belly')})"/>
+        <ellipse cx="164" cy="258" rx="10" ry="14" fill="${dark}"/>
+        <ellipse cx="196" cy="258" rx="10" ry="14" fill="${dark}"/>
+        <!-- Head & beak -->
+        ${crest}
+        <ellipse cx="164" cy="144" rx="44" ry="38" fill="url(#${g('head')})"/>
+        <path d="M 124 142 L 72 154 L 128 168 Z" fill="url(#${g('accent')})"/>
+        <ellipse cx="162" cy="122" rx="22" ry="8" fill="#FFFFFF" opacity="0.24"/>
+        ${eye(144, 138, 15)}
+        ${eye(182, 138, 15)}
+        ${cheek(130, 154, 9, 5.5)}
+        ${cheek(196, 154, 9, 5.5)}
+        <path d="M 104 156 Q 138 172 174 158" fill="none" stroke="#4D261D" stroke-width="3.5" stroke-linecap="round"/>
+      </g>
+    `;
+  }
+
+  // 13. SEA_LONGNECK (Plesiosaurus, Elasmosaurus)
+  else if (sh === 'sea_longneck') {
+    const neckH = f.extraLongNeck ? 64 : 88;
+    art = `
+      <!-- Soft ocean wave & bubbles -->
+      <circle cx="64" cy="96" r="10" fill="#FFFFFF" opacity="0.55"/>
+      <circle cx="82" cy="76" r="6" fill="#FFFFFF" opacity="0.45"/>
+      <circle cx="296" cy="108" r="9" fill="#FFFFFF" opacity="0.55"/>
+      <circle cx="312" cy="86" r="5" fill="#FFFFFF" opacity="0.45"/>
+      <ellipse cx="182" cy="304" rx="112" ry="18" fill="url(#${g('shadow')})"/>
+      <g filter="url(#${g('soft')})">
+        <!-- Back flippers -->
+        <path d="M 142 238 Q 108 266 96 254 Q 108 228 148 224 Z" fill="${dark}"/>
+        <path d="M 222 240 Q 254 270 274 256 Q 258 228 220 226 Z" fill="${dark}"/>
+        <!-- Swimming tail -->
+        <path d="M 234 216 Q 284 222 316 198 Q 304 242 256 248 Z" fill="url(#${g('body')})"/>
+        <!-- Graceful curving long neck -->
+        <path d="M 110 ${neckH + 20} Q 96 160 132 214 L 166 206 Q 138 158 142 ${neckH + 20} Z" fill="url(#${g('body')})"/>
+        <!-- Streamlined sea body -->
+        <ellipse cx="192" cy="220" rx="64" ry="42" fill="url(#${g('body')})"/>
+        <ellipse cx="190" cy="238" rx="48" ry="20" fill="url(#${g('belly')})"/>
+        ${spotsOverlay([[176,204,10,8],[204,200,11,8],[226,214,8,6]])}
+        <!-- Front graceful flippers -->
+        <path d="M 164 236 Q 136 286 116 276 Q 124 240 168 226 Z" fill="url(#${g('body')})"/>
+        <path d="M 224 236 Q 248 282 268 272 Q 256 238 218 228 Z" fill="url(#${g('body')})"/>
+        <!-- Sweet smiling head -->
+        <ellipse cx="122" cy="${neckH + 10}" rx="38" ry="30" fill="url(#${g('head')})"/>
+        <ellipse cx="116" cy="${neckH - 4}" rx="18" ry="7" fill="#FFFFFF" opacity="0.25"/>
+        ${eye(106, neckH + 8, 12.5)}
+        ${eye(138, neckH + 8, 12.5)}
+        ${cheek(94, neckH + 20, 8, 5)}
+        ${cheek(148, neckH + 20, 8, 5)}
+        <path d="M 104 ${neckH + 22} Q 122 ${neckH + 34} 140 ${neckH + 22}" fill="none" stroke="#4D261D" stroke-width="3.4" stroke-linecap="round"/>
+      </g>
+    `;
+  }
+
+  // 14. SEA_SWIMMER (Mosasaurus, Ichthyosaurus, Liopleurodon, Kronosaurus)
+  else if (sh === 'sea_swimmer') {
+    const dorsal = f.dolphin ? `<path d="M 168 164 Q 198 112 216 168 Z" fill="url(#${g('body')})"/>` : '';
+    art = `
+      <circle cx="62" cy="108" r="10" fill="#FFFFFF" opacity="0.55"/>
+      <circle cx="84" cy="86" r="6" fill="#FFFFFF" opacity="0.45"/>
+      <circle cx="294" cy="102" r="9" fill="#FFFFFF" opacity="0.55"/>
+      <ellipse cx="182" cy="304" rx="112" ry="18" fill="url(#${g('shadow')})"/>
+      <g filter="url(#${g('soft')})">
+        <!-- Ocean tail fluke -->
+        <path d="M 244 202 Q 288 184 328 152 Q 318 198 302 212 Q 320 228 324 256 Q 284 236 244 226 Z" fill="url(#${g('body')})"/>
+        ${dorsal}
+        <!-- Streamlined swimmer torso + head -->
+        <path d="M 52 198 Q 66 154 148 152 Q 232 152 268 198 Q 268 242 184 248 Q 92 252 52 198 Z" fill="url(#${g('body')})"/>
+        <path d="M 68 212 Q 134 246 242 226 Q 214 252 146 250 Q 88 244 68 212 Z" fill="url(#${g('belly')})"/>
+        ${f.stripes ? stripesOverlay(['M 166 162 Q 180 184 182 204','M 194 162 Q 208 184 210 204','M 222 170 Q 234 188 236 204']) : ''}
+        ${f.spots ? spotsOverlay([[172,180,10,8],[200,178,9,7],[226,188,8,6]]) : ''}
+        <!-- Big swimming flippers -->
+        <path d="M 142 224 Q 118 282 94 270 Q 104 234 150 218 Z" fill="url(#${g('accent')})"/>
+        ${f.fourFlippers ? `<path d="M 218 224 Q 208 278 188 270 Q 194 236 226 218 Z" fill="url(#${g('accent')})"/>` : ''}
+        <ellipse cx="144" cy="168" rx="44" ry="12" fill="#FFFFFF" opacity="0.22"/>
+        ${eye(108, 188, 15)}
+        ${eye(144, 188, 14)}
+        ${cheek(92, 206, 10, 6)}
+        <path d="M 66 206 Q 104 224 146 210" fill="none" stroke="#4D261D" stroke-width="3.6" stroke-linecap="round"/>
+      </g>
+    `;
+  }
+
+  // 15. FEATHERED (Archaeopteryx, Microraptor, Oviraptor, Therizinosaurus, Troodon, Sinosauropteryx, Deinocheirus)
+  else if (sh === 'feathered') {
+    const tail = f.ringedTail ? `
+      <path d="M 212 216 Q 272 218 320 174 Q 316 222 262 248 Q 228 256 206 244 Z" fill="url(#${g('body')})"/>
+      <path d="M 248 214 L 244 248 M 272 206 L 270 240 M 294 192 L 296 222" stroke="#FFFBF2" stroke-width="11" stroke-linecap="round"/>
+    ` : `
+      <path d="M 212 214 Q 268 212 316 180 Q 308 228 256 248 Z" fill="url(#${g('body')})"/>
+      <path d="M 274 196 Q 318 168 332 192 Q 316 224 276 218 Z" fill="url(#${g('accent')})"/>
+    `;
+    const wings = (f.wings || f.fourWings) ? `
+      <path d="M 142 196 Q 80 156 52 202 Q 92 224 148 224 Z" fill="url(#${g('accent')})"/>
+      <path d="M 212 196 Q 274 156 302 202 Q 262 224 206 224 Z" fill="url(#${g('accent')})"/>
+    ` : f.longClaws ? `
+      <path d="M 146 202 Q 112 206 106 224 L 146 224 Z" fill="url(#${g('body')})"/>
+      <path d="M 108 218 Q 76 226 78 242 M 112 224 Q 82 238 88 252 M 118 228 Q 92 246 100 258" stroke="url(#${g('ivory')})" stroke-width="5.5" stroke-linecap="round" fill="none"/>
+    ` : `<path d="M 148 204 Q 118 214 124 232 Q 138 236 154 224 Z" fill="url(#${g('accent')})"/>`;
+    const crest = f.headCrest ? `<ellipse cx="148" cy="92" rx="22" ry="18" fill="url(#${g('accent')})"/>` :
+      `<path d="M 142 96 Q 158 68 176 88 Q 162 104 148 106 Z" fill="url(#${g('accent')})"/>`;
+    const hump = f.hump ? `<ellipse cx="196" cy="186" rx="34" ry="26" fill="url(#${g('accent')})"/>` : '';
+    const egg = f.egg ? `<ellipse cx="116" cy="282" rx="22" ry="28" fill="url(#${g('ivory')})" stroke="${accent}" stroke-width="2"/><circle cx="110" cy="276" r="4" fill="${accent}" opacity="0.5"/><circle cx="122" cy="288" r="5" fill="${accent}" opacity="0.5"/>` : '';
+
+    art = `
+      <ellipse cx="182" cy="306" rx="98" ry="18" fill="url(#${g('shadow')})"/>
+      <g filter="url(#${g('soft')})">
+        <path d="M 144 234 Q 134 268 142 294 Q 156 300 170 292 Z" fill="${dark}"/>
+        ${tail}
+        ${hump}
+        <ellipse cx="180" cy="220" rx="50" ry="50" fill="url(#${g('body')})"/>
+        <ellipse cx="162" cy="226" rx="30" ry="38" fill="url(#${g('belly')})"/>
+        <path d="M 186 234 Q 180 268 188 298 Q 204 304 220 296 Z" fill="url(#${g('body')})"/>
+        ${toes(198, 296, 0.9)}
+        ${wings}
+        ${egg}
+        ${crest}
+        <ellipse cx="148" cy="134" rx="48" ry="42" fill="url(#${g('head')})"/>
+        ${f.duckBill ? `<ellipse cx="98" cy="146" rx="24" ry="14" fill="url(#${g('accent')})"/>` : `<path d="M 104 134 L 78 144 L 106 154 Z" fill="url(#${g('accent')})"/>`}
+        <ellipse cx="144" cy="108" rx="22" ry="8" fill="#FFFFFF" opacity="0.22"/>
+        ${eye(128, 128, f.bigEyes ? 17 : 14.5)}
+        ${eye(168, 128, f.bigEyes ? 17 : 14.5)}
+        ${cheek(112, 146, 9, 5.5)}
+        ${cheek(182, 146, 9, 5.5)}
+        <path d="M 118 154 Q 146 168 172 154" fill="none" stroke="#4D261D" stroke-width="3.5" stroke-linecap="round"/>
+      </g>
+    `;
+  }
+
+  // 16. DIMETRODON (sunny fan-sail quadruped)
+  else {
+    art = `
+      <ellipse cx="182" cy="304" rx="112" ry="20" fill="url(#${g('shadow')})"/>
+      <g filter="url(#${g('soft')})">
+        <!-- Giant sunny fan sail -->
+        <path d="M 134 196 Q 188 64 256 196 Z" fill="url(#${g('accent')})"/>
+        <path d="M 164 192 L 172 126 M 188 192 L 194 114 M 212 192 L 216 126 M 234 192 L 236 146" stroke="#FFF6DE" stroke-width="4.5" stroke-linecap="round" opacity="0.65"/>
+        <!-- Tail -->
+        <path d="M 244 226 Q 288 232 326 206 Q 312 248 258 256 Z" fill="url(#${g('body')})"/>
+        <rect x="132" y="242" width="30" height="52" rx="14" fill="${dark}"/>
+        <rect x="216" y="242" width="30" height="52" rx="14" fill="${dark}"/>
+        <ellipse cx="196" cy="226" rx="70" ry="42" fill="url(#${g('body')})"/>
+        <ellipse cx="192" cy="246" rx="52" ry="18" fill="url(#${g('belly')})"/>
+        <rect x="148" y="244" width="32" height="52" rx="15" fill="url(#${g('body')})"/>
+        <rect x="226" y="244" width="32" height="52" rx="15" fill="url(#${g('body')})"/>
+        ${toes(164, 294, 0.85)}
+        ${toes(242, 294, 0.85)}
+        <ellipse cx="106" cy="206" rx="48" ry="38" fill="url(#${g('head')})"/>
+        <ellipse cx="102" cy="184" rx="22" ry="8" fill="#FFFFFF" opacity="0.22"/>
+        ${eye(88, 200, 14)}
+        ${eye(124, 200, 14)}
+        ${cheek(72, 216, 9, 5.5)}
+        ${cheek(140, 216, 9, 5.5)}
+        <path d="M 84 222 Q 106 236 128 222" fill="none" stroke="#4D261D" stroke-width="3.6" stroke-linecap="round"/>
+      </g>
+    `;
+  }
+
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 360" width="360" height="360">${defs}<rect width="360" height="360" fill="url(#${g('bg')})"/>${art}</svg>`;
+}
+
+    // Cached image resolver (13 Pixar WebP + 87 Sculpted 3D Clay SVGs)
+    const IMG_CACHE = {};
+    function getDinoImg(id) {
+      if (IMG_CACHE[id]) return IMG_CACHE[id];
+      if (PIXAR_MAP[id]) {
+        IMG_CACHE[id] = PIXAR_MAP[id];
+        return IMG_CACHE[id];
+      }
+      const spec = VISUAL_SPECS[id];
+      if (spec) {
+        const svg = renderDino3DSVG(id, spec);
+        IMG_CACHE[id] = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg);
+        return IMG_CACHE[id];
+      }
+      return '';
+    }
+
+    const state = {
+      activeTab: 'explore',
+      chapter: SITE_CONFIG.singleChapter || 'all',
+      search: '',
+      page: 1,
+      perPage: SITE_CONFIG.singleChapter ? 20 : 12,
+      slowMode: false,
+      studioIndex: 0,
+      learnedIds: new Set(),
+      quizMode: 'vi',
+      quizChapter: SITE_CONFIG.singleChapter || 'all',
+      quizShowText: true,
+      quizScore: 0,
+      quizTarget: null,
+      quizOptions: [],
+      quizSolved: false,
+      voices: [],
+      speakingTimer: null,
+      spellCancelToken: 0
+    };
+
+    // Web Audio gentle SFX
+    let audioCtx = null;
+    function getAudioCtx() {
+      if (!audioCtx) {
+        const Ctx = window.AudioContext || window.webkitAudioContext;
+        if (Ctx) audioCtx = new Ctx();
+      }
+      if (audioCtx && audioCtx.state === 'suspended') audioCtx.resume().catch(() => {});
+      return audioCtx;
+    }
+    function playTone(freq, dur = 0.11, type = 'sine', vol = 0.1, delay = 0) {
+      const ctx = getAudioCtx();
+      if (!ctx) return;
+      const now = ctx.currentTime + delay;
+      const osc = ctx.createOscillator();
+      const gain = ctx.createGain();
+      osc.type = type;
+      osc.frequency.setValueAtTime(freq, now);
+      gain.gain.setValueAtTime(0.001, now);
+      gain.gain.exponentialRampToValueAtTime(vol, now + 0.02);
+      gain.gain.exponentialRampToValueAtTime(0.001, now + dur);
+      osc.connect(gain);
+      gain.connect(ctx.destination);
+      osc.start(now);
+      osc.stop(now + dur + 0.02);
+    }
+    function playPop() { playTone(540, 0.08, 'triangle', 0.11, 0); playTone(720, 0.07, 'sine', 0.07, 0.04); }
+    function playWinChime() { [523.25, 659.25, 783.99, 1046.5].forEach((f, i) => playTone(f, 0.2, 'triangle', 0.12, i * 0.085)); }
+    function playTryAgainSound() { playTone(340, 0.13, 'sine', 0.09, 0); playTone(280, 0.16, 'sine', 0.09, 0.1); }
+
+    // Speech Synthesis
+    function loadVoices() {
+      if (!('speechSynthesis' in window)) return;
+      state.voices = window.speechSynthesis.getVoices() || [];
+      updateVoiceDiagnostics();
+    }
+    function pickVoice(prefix) {
+      const list = state.voices.length ? state.voices : (('speechSynthesis' in window) ? window.speechSynthesis.getVoices() : []);
+      const exact = list.filter(v => (v.lang || '').toLowerCase().startsWith(prefix.toLowerCase()));
+      if (!exact.length) return null;
+      return exact.find(v => /google|natural|hoaimy|namminh|linh|samantha|aria|jenny/i.test(v.name)) || exact[0];
+    }
+    function updateVoiceDiagnostics() {
+      const hasTTS = 'speechSynthesis' in window;
+      const viV = pickVoice('vi');
+      const enV = pickVoice('en');
+      const footer = document.getElementById('voice-footer-status');
+      const box = document.getElementById('voice-status-box');
+      if (!hasTTS) {
+        footer.textContent = '⚠️ Trình duyệt chưa hỗ trợ giọng nói';
+        if (box) box.textContent = 'Hãy mở bằng Chrome, Edge hoặc Safari để nghe phát âm Việt – Anh.';
+        return;
+      }
+      footer.textContent = (viV && enV) ? '🔊 Giọng đọc Việt & Anh đã sẵn sàng' : '🔊 Chạm loa để nghe phát âm Việt – Anh';
+      if (box) {
+        box.innerHTML = `
+          <div><strong>Trạng thái giọng đọc:</strong></div>
+          <div style="margin-top:4px">🇻🇳 Tiếng Việt: <strong>${viV ? viV.name : 'Mặc định vi-VN'}</strong></div>
+          <div style="margin-top:2px">🇬🇧 Tiếng Anh: <strong>${enV ? enV.name : 'Mặc định en-US'}</strong></div>
+        `;
+      }
+    }
+
+    function showSpeakToast(text, ms = 2200) {
+      const b = document.getElementById('speak-banner');
+      document.getElementById('speak-banner-text').textContent = text;
+      b.classList.add('visible');
+      clearTimeout(state.speakingTimer);
+      state.speakingTimer = setTimeout(() => b.classList.remove('visible'), ms);
+    }
+
+    function clearSpeakingHighlights() {
+      document.querySelectorAll('.dino-card.speaking').forEach(el => el.classList.remove('speaking'));
+      const f = document.getElementById('studio-frame');
+      if (f) f.classList.remove('speaking');
+    }
+
+    function speakText(text, lang = 'vi-VN', opts = {}) {
+      state.spellCancelToken++;
+      const slow = opts.forceSlow !== undefined ? opts.forceSlow : state.slowMode;
+      const rate = opts.rate || (slow ? 0.68 : 0.92);
+      const prefix = lang.startsWith('vi') ? '🇻🇳' : '🇬🇧';
+      showSpeakToast(`${prefix} ${opts.displayText || text}`, Math.max(1700, text.length * 90));
+
+      clearSpeakingHighlights();
+      if (opts.cardId) {
+        const card = document.querySelector(`.dino-card[data-id="${opts.cardId}"]`);
+        if (card) card.classList.add('speaking');
+        markLearned(opts.cardId);
+      }
+      if (opts.studioPulse) {
+        const frame = document.getElementById('studio-frame');
+        if (frame) frame.classList.add('speaking');
+      }
+
+      if (!('speechSynthesis' in window)) {
+        playPop();
+        setTimeout(() => { clearSpeakingHighlights(); if (opts.onEnd) opts.onEnd(); }, 800);
+        return;
+      }
+
+      try {
+        window.speechSynthesis.cancel();
+        const u = new SpeechSynthesisUtterance(text);
+        u.lang = lang;
+        u.rate = rate;
+        u.pitch = 1.06;
+        const v = pickVoice(lang.slice(0, 2));
+        if (v) u.voice = v;
+        u.onend = () => {
+          clearSpeakingHighlights();
+          document.getElementById('speak-banner').classList.remove('visible');
+          if (opts.onEnd) opts.onEnd();
+        };
+        u.onerror = () => { clearSpeakingHighlights(); if (opts.onEnd) opts.onEnd(); };
+        window.speechSynthesis.speak(u);
+      } catch (e) {
+        clearSpeakingHighlights();
+        if (opts.onEnd) opts.onEnd();
+      }
+    }
+
+    function speakBilingual(dino, opts = {}) {
+      markLearned(dino.id);
+      speakText(dino.vnName, 'vi-VN', {
+        ...opts,
+        displayText: dino.vnName,
+        onEnd: () => {
+          setTimeout(() => {
+            speakText(dino.enName, 'en-US', {
+              ...opts,
+              displayText: `${dino.enName} (${dino.viGuide})`
+            });
+          }, 240);
+        }
+      });
+    }
+
+    function markLearned(id) {
+      if (!state.learnedIds.has(id)) {
+        state.learnedIds.add(id);
+        const pill = document.getElementById('progress-pill');
+        if (pill) pill.textContent = `⭐ Đã nghe: ${state.learnedIds.size} / ${DINOS.length}`;
+        const card = document.querySelector(`.dino-card[data-id="${id}"]`);
+        if (card) card.classList.add('learned');
+      }
+    }
+
+    // Helpers
+    function normalizeText(s) {
+      return (s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/g, 'd');
+    }
+
+    function getFilteredDinos() {
+      let list = state.chapter === 'all' ? DINOS : DINOS.filter(d => d.chapter === state.chapter);
+      if (state.search.trim()) {
+        const q = normalizeText(state.search.trim());
+        list = list.filter(d =>
+          normalizeText(d.vnName).includes(q) ||
+          normalizeText(d.enName).includes(q) ||
+          normalizeText(d.viGuide).includes(q) ||
+          normalizeText(d.dietLabel).includes(q)
+        );
+      }
+      return list;
+    }
+
+    // Render Chapter Pills
+    function renderChapterControls() {
+      const strip = document.getElementById('chapter-strip');
+      const studioStrip = document.getElementById('studio-chapter-pills');
+      const quizSelect = document.getElementById('quiz-chapter-select');
+
+      if (SITE_CONFIG.singleChapter) {
+        strip.style.display = 'none';
+        studioStrip.style.display = 'none';
+        quizSelect.style.display = 'none';
+        return;
+      }
+
+      const pillsHtml = [
+        `<button class="filter-pill${state.chapter === 'all' ? ' active' : ''}" type="button" data-ch="all">🌍 Tất cả (${DINOS.length})</button>`,
+        ...CHAPTERS.map(c => {
+          const cnt = DINOS.filter(d => d.chapter === c.id).length;
+          return `<button class="filter-pill${state.chapter === c.id ? ' active' : ''}" type="button" data-ch="${c.id}">${c.icon} ${c.num}. ${c.titleVn} (${cnt})</button>`;
+        })
+      ].join('');
+      strip.innerHTML = pillsHtml;
+
+      const curCh = DINOS[state.studioIndex]?.chapter;
+      studioStrip.innerHTML = CHAPTERS.map(c =>
+        `<button class="filter-pill${curCh === c.id ? ' active' : ''}" type="button" data-studio-ch="${c.id}">${c.icon} ${c.titleVn}</button>`
+      ).join('');
+
+      quizSelect.innerHTML = [
+        `<option value="all"${state.quizChapter === 'all' ? ' selected' : ''}>🌍 Đố trong cả ${DINOS.length} bạn</option>`,
+        ...CHAPTERS.map(c => `<option value="${c.id}"${state.quizChapter === c.id ? ' selected' : ''}>${c.icon} Chỉ nhóm: ${c.titleVn}</option>`)
+      ].join('');
+    }
+
+    // TAB 1: RENDER EXPLORE GRID + PAGINATION
+    function renderExploreGrid() {
+      const all = getFilteredDinos();
+      const perPage = state.chapter === 'all' && !state.search.trim() ? 12 : 20;
+      const totalPages = Math.max(1, Math.ceil(all.length / perPage));
+      if (state.page > totalPages) state.page = totalPages;
+      const start = (state.page - 1) * perPage;
+      const slice = all.slice(start, start + perPage);
+
+      const meta = document.getElementById('result-meta');
+      meta.textContent = all.length
+        ? `Hiển thị ${start + 1}–${Math.min(start + slice.length, all.length)} / ${all.length} bạn khủng long`
+        : 'Không tìm thấy bạn khủng long nào khớp từ khóa.';
+
+      const grid = document.getElementById('dino-grid');
+      grid.innerHTML = slice.map((d) => {
+        const idx = DINOS.findIndex(x => x.id === d.id);
+        const learned = state.learnedIds.has(d.id) ? ' learned' : '';
+        return `
+          <article class="dino-card${learned}" data-id="${d.id}">
+            <div class="dino-media" data-action="both" data-index="${idx}" role="button" tabindex="0" aria-label="Nghe ${d.vnName} và ${d.enName}">
+              <img src="${getDinoImg(d.id)}" alt="Ảnh 3D ${d.vnName} - ${d.enName}" loading="lazy" />
+              <span class="num-tag">#${d.num}</span>
+              <span class="diet-tag">${d.dietLabel}</span>
+              <span class="learned-badge" title="Bé đã nghe!">★</span>
+              <span class="tap-hint">🔊 2 tiếng</span>
+            </div>
+            <div class="dino-body">
+              <div class="dino-names">
+                <h3 class="dino-vn">${d.vnName}</h3>
+                <p class="dino-en">${d.enName}</p>
+                <p class="dino-phonetic">${d.ipa} • <em>${d.viGuide}</em></p>
+              </div>
+              <div class="audio-row">
+                <button class="btn-speak btn-vn" type="button" data-action="vn" data-index="${idx}">🔊 Tiếng Việt</button>
+                <button class="btn-speak btn-en" type="button" data-action="en" data-index="${idx}">🔊 English</button>
+              </div>
+              <button class="btn-study-link" type="button" data-action="studio" data-index="${idx}">
+                📖 Tập đánh vần từng chữ →
+              </button>
+            </div>
+          </article>
+        `;
+      }).join('');
+
+      const pager = document.getElementById('pager');
+      if (totalPages <= 1) {
+        pager.innerHTML = '';
+      } else {
+        pager.innerHTML = `
+          <button class="pager-btn" type="button" data-page="${state.page - 1}" ${state.page <= 1 ? 'disabled' : ''}>⬅️ Trang trước</button>
+          <span class="pager-info">Trang ${state.page} / ${totalPages}</span>
+          <button class="pager-btn" type="button" data-page="${state.page + 1}" ${state.page >= totalPages ? 'disabled' : ''}>Trang sau ➡️</button>
+        `;
+      }
+    }
+
+    // TAB 2: READING STUDIO
+    function renderStudio() {
+      const dino = DINOS[state.studioIndex];
+      document.getElementById('studio-img').src = getDinoImg(dino.id);
+      document.getElementById('studio-img').alt = `Ảnh 3D ${dino.vnName} (${dino.enName})`;
+      document.getElementById('studio-num').textContent = `#${dino.num}`;
+      document.getElementById('studio-diet').textContent = dino.dietLabel;
+
+      document.getElementById('studio-vn-syllables').innerHTML = dino.vnSyllables.map((s, i) =>
+        `<button class="syllable-btn" type="button" data-vn-syl="${i}">${s}</button>`
+      ).join('');
+
+      document.getElementById('studio-en-syllables').innerHTML = dino.enSyllables.map((s, i) =>
+        `<button class="syllable-btn" type="button" data-en-syl="${i}">${s}</button>`
+      ).join('');
+
+      document.getElementById('studio-ipa').textContent = dino.ipa;
+      document.getElementById('studio-vi-guide').textContent = `Đọc dễ: ${dino.viGuide}`;
+      document.getElementById('studio-fact-vn').textContent = `💬 ${dino.factVn}`;
+      document.getElementById('studio-fact-en').textContent = `💬 ${dino.factEn}`;
+      document.getElementById('studio-counter').textContent = `Bạn số ${state.studioIndex + 1} / ${DINOS.length}`;
+
+      // Jump dropdown
+      const jump = document.getElementById('studio-jump');
+      if (!jump.options.length) {
+        jump.innerHTML = DINOS.map((d, idx) =>
+          `<option value="${idx}">#${d.num} — ${d.vnName} (${d.enName})</option>`
+        ).join('');
+      }
+      jump.value = String(state.studioIndex);
+
+      // Show current chapter's 20 thumbnails so it's fast & scrollable
+      const chDinos = DINOS.map((d, idx) => ({ d, idx })).filter(x => x.d.chapter === dino.chapter);
+      document.getElementById('studio-thumbs').innerHTML = chDinos.map(({ d, idx }) => `
+        <button class="thumb-dot${idx === state.studioIndex ? ' active' : ''}" type="button" data-thumb="${idx}" title="#${d.num} ${d.vnName} (${d.enName})">
+          <img src="${getDinoImg(d.id)}" alt="${d.vnName}" loading="lazy" />
+        </button>
+      `).join('');
+
+      if (!SITE_CONFIG.singleChapter) {
+        document.querySelectorAll('[data-studio-ch]').forEach(btn => {
+          btn.classList.toggle('active', btn.dataset.studioCh === dino.chapter);
+        });
+      }
+    }
+
+    function speakSyllableRaw(text, lang, rate, done) {
+      showSpeakToast(`${lang.startsWith('vi') ? '🇻🇳' : '🇬🇧'} ${text}`, 1400);
+      if (!('speechSynthesis' in window)) { setTimeout(done, 600); return; }
+      try {
+        window.speechSynthesis.cancel();
+        const u = new SpeechSynthesisUtterance(text);
+        u.lang = lang; u.rate = rate; u.pitch = 1.08;
+        const v = pickVoice(lang.slice(0, 2));
+        if (v) u.voice = v;
+        let finished = false;
+        const finish = () => { if (!finished) { finished = true; done(); } };
+        u.onend = finish; u.onerror = finish;
+        window.speechSynthesis.speak(u);
+        setTimeout(finish, 2400);
+      } catch (e) { setTimeout(done, 550); }
+    }
+
+    function runSyllableWalkthrough() {
+      const dino = DINOS[state.studioIndex];
+      markLearned(dino.id);
+      const token = ++state.spellCancelToken;
+      const buttons = Array.from(document.querySelectorAll('#studio-vn-syllables .syllable-btn'));
+      const step = (i) => {
+        if (token !== state.spellCancelToken) return;
+        buttons.forEach(b => b.classList.remove('lit'));
+        if (i < dino.vnSyllables.length) {
+          if (buttons[i]) buttons[i].classList.add('lit');
+          playPop();
+          speakSyllableRaw(dino.vnSyllables[i], 'vi-VN', 0.72, () => setTimeout(() => step(i + 1), 220));
+        } else {
+          buttons.forEach(b => b.classList.add('lit'));
+          speakSyllableRaw(dino.vnName, 'vi-VN', 0.86, () => {
+            setTimeout(() => buttons.forEach(b => b.classList.remove('lit')), 360);
+          });
+        }
+      };
+      step(0);
+    }
+
+    // TAB 3: QUIZ
+    function startQuizRound(autoSpeak = true) {
+      state.quizSolved = false;
+      const pool = state.quizChapter === 'all' ? DINOS : DINOS.filter(d => d.chapter === state.quizChapter);
+      const shuffled = [...pool].sort(() => Math.random() - 0.5);
+      state.quizOptions = shuffled.slice(0, 4);
+      state.quizTarget = state.quizOptions[Math.floor(Math.random() * state.quizOptions.length)];
+      renderQuiz();
+      if (autoSpeak) setTimeout(() => speakQuizPrompt(false), 180);
+    }
+
+    function renderQuiz() {
+      const t = state.quizTarget;
+      const label = document.getElementById('quiz-question-label');
+      const wordEl = document.getElementById('quiz-target-word');
+      const fb = document.getElementById('quiz-feedback');
+      fb.className = 'quiz-feedback'; fb.innerHTML = '';
+
+      if (state.quizMode === 'vi') {
+        label.textContent = 'Bé hãy nghe và chạm vào bạn khủng long đúng nhé:';
+        wordEl.textContent = state.quizShowText ? t.vnName : '🔊 Bấm loa để nghe nhé!';
+      } else if (state.quizMode === 'en') {
+        label.textContent = 'Listen and tap the right dinosaur:';
+        wordEl.textContent = state.quizShowText ? `${t.enName} (${t.viGuide})` : '🔊 Tap to listen!';
+      } else {
+        label.textContent = 'Bé nghe cả Tiếng Việt & Tiếng Anh rồi chọn đúng bạn nhé:';
+        wordEl.textContent = state.quizShowText ? `${t.vnName} • ${t.enName}` : '🔊 Bấm loa để nghe!';
+      }
+
+      document.getElementById('quiz-grid').innerHTML = state.quizOptions.map(d => `
+        <button class="quiz-option" type="button" data-qid="${d.id}">
+          <img src="${getDinoImg(d.id)}" alt="Chọn khủng long" />
+          <span class="quiz-option-name">${state.quizShowText ? (state.quizMode === 'en' ? d.enName : d.vnName) : '???'}</span>
+        </button>
+      `).join('');
+    }
+
+    function speakQuizPrompt(forceSlow) {
+      const t = state.quizTarget;
+      if (!t) return;
+      if (state.quizMode === 'vi') {
+        speakText(`Bé tìm bạn ${t.vnName} nhé!`, 'vi-VN', { forceSlow, displayText: t.vnName });
+      } else if (state.quizMode === 'en') {
+        speakText(`Find the ${t.enName}!`, 'en-US', { forceSlow, displayText: t.enName });
+      } else {
+        speakText(`Bé tìm bạn ${t.vnName}`, 'vi-VN', {
+          forceSlow,
+          displayText: `${t.vnName} • ${t.enName}`,
+          onEnd: () => setTimeout(() => speakText(t.enName, 'en-US', { forceSlow, displayText: t.enName }), 240)
+        });
+      }
+    }
+
+    function launchConfetti() {
+      const colors = ['#2E8555', '#F4A623', '#E35345', '#2A7AE4', '#EC6D98'];
+      for (let i = 0; i < 24; i++) {
+        const p = document.createElement('div');
+        p.className = 'confetti-piece';
+        const ang = (Math.PI * 2 * i) / 24 + (Math.random() - 0.5) * 0.4;
+        const dist = 90 + Math.random() * 140;
+        p.style.background = colors[i % colors.length];
+        p.style.setProperty('--dx', `${Math.cos(ang) * dist}px`);
+        p.style.setProperty('--dy', `${Math.sin(ang) * dist - 40}px`);
+        p.style.setProperty('--rot', `${Math.floor(Math.random() * 540 - 270)}deg`);
+        document.body.appendChild(p);
+        setTimeout(() => p.remove(), 1000);
+      }
+    }
+
+    function handleQuizAnswer(clickedId, btnEl) {
+      if (state.quizSolved) return;
+      const t = state.quizTarget;
+      const picked = DINOS.find(d => d.id === clickedId);
+      const fb = document.getElementById('quiz-feedback');
+      if (clickedId === t.id) {
+        state.quizSolved = true;
+        state.quizScore++;
+        markLearned(t.id);
+        document.getElementById('quiz-score').textContent = `⭐ Điểm của bé: ${state.quizScore}`;
+        btnEl.classList.add('correct');
+        playWinChime();
+        launchConfetti();
+        const praise = state.quizMode === 'en' ? `Great job! That's ${t.enName}!` : `Giỏi quá! Đúng rồi, đây là ${t.vnName}!`;
+        speakText(praise, state.quizMode === 'en' ? 'en-US' : 'vi-VN', { displayText: praise });
+        fb.className = 'quiz-feedback good';
+        fb.innerHTML = `<span>🎉 ${praise}</span><button id="quiz-next-btn" class="btn-speak btn-leaf" style="padding:10px 22px;" type="button">Câu tiếp theo ➡️</button>`;
+        document.getElementById('quiz-next-btn').addEventListener('click', () => startQuizRound(true));
+      } else {
+        btnEl.classList.add('wrong');
+        playTryAgainSound();
+        setTimeout(() => btnEl.classList.remove('wrong'), 480);
+        const hint = state.quizMode === 'en' ? `That's ${picked.enName}! Try again!` : `Ồ, đây là ${picked.vnName}! Bé thử tìm lại nhé!`;
+        speakText(hint, state.quizMode === 'en' ? 'en-US' : 'vi-VN', { displayText: hint });
+        fb.className = 'quiz-feedback try-again';
+        fb.textContent = `💡 ${hint}`;
+      }
+    }
+
+    function switchTab(tabName) {
+      state.activeTab = tabName;
+      document.querySelectorAll('.nav-tab').forEach(b => b.classList.toggle('active', b.dataset.tab === tabName));
+      document.querySelectorAll('.view-panel').forEach(p => p.classList.toggle('active', p.id === `panel-${tabName}`));
+      if (tabName === 'studio') renderStudio();
+      else if (tabName === 'quiz' && !state.quizTarget) startQuizRound(true);
+    }
+
+    function applySiteConfig() {
+      document.getElementById('brand-title').textContent = SITE_CONFIG.brandTitle;
+      document.getElementById('brand-sub').textContent = SITE_CONFIG.brandSub;
+      document.getElementById('hero-heading').textContent = SITE_CONFIG.heroHeading;
+      document.getElementById('footer-brand').textContent = SITE_CONFIG.footerBrand;
+      document.getElementById('progress-pill').textContent = `⭐ Đã nghe: 0 / ${DINOS.length}`;
+      if (SITE_CONFIG.hideGsitesButton) {
+        document.getElementById('btn-gsites').style.display = 'none';
+      }
+    }
+
+    function bindEvents() {
+      document.querySelectorAll('.nav-tab').forEach(btn => {
+        btn.addEventListener('click', () => { playPop(); switchTab(btn.dataset.tab); });
+      });
+
+      document.getElementById('btn-speed').addEventListener('click', () => {
+        state.slowMode = !state.slowMode;
+        const btn = document.getElementById('btn-speed');
+        btn.classList.toggle('slow-on', state.slowMode);
+        document.getElementById('speed-icon').textContent = state.slowMode ? '🐢' : '🐇';
+        document.getElementById('speed-label').textContent = state.slowMode ? 'Đọc chậm' : 'Đọc vừa';
+        playPop();
+        showSpeakToast(state.slowMode ? '🐢 Đã bật đọc chậm cho bé!' : '🐇 Đã chuyển sang đọc vừa!', 1500);
+      });
+
+      document.getElementById('btn-welcome-vn').addEventListener('click', () => {
+        speakText(`Chào bé yêu! Hôm nay chúng mình cùng khám phá ${DINOS.length} bạn khủng long 3D thật đáng yêu nhé!`, 'vi-VN', {
+          displayText: `Chào bé! Cùng học ${DINOS.length} bạn khủng long nhé!`
+        });
+      });
+
+      document.getElementById('btn-welcome-en').addEventListener('click', () => {
+        speakText(`Hello little friend! Let us explore ${DINOS.length} amazing dinosaurs together!`, 'en-US', {
+          displayText: `Hello! Let us explore ${DINOS.length} dinosaurs!`
+        });
+      });
+
+      document.getElementById('chapter-strip').addEventListener('click', (e) => {
+        const pill = e.target.closest('[data-ch]');
+        if (!pill) return;
+        state.chapter = pill.dataset.ch;
+        state.page = 1;
+        playPop();
+        document.querySelectorAll('#chapter-strip .filter-pill').forEach(p => p.classList.toggle('active', p === pill));
+        renderExploreGrid();
+      });
+
+      document.getElementById('search-input').addEventListener('input', (e) => {
+        state.search = e.target.value;
+        state.page = 1;
+        renderExploreGrid();
+      });
+
+      document.getElementById('pager').addEventListener('click', (e) => {
+        const btn = e.target.closest('[data-page]');
+        if (!btn || btn.disabled) return;
+        state.page = Number(btn.dataset.page);
+        playPop();
+        renderExploreGrid();
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      });
+
+      document.getElementById('dino-grid').addEventListener('click', (e) => {
+        const trigger = e.target.closest('[data-action]');
+        if (!trigger) return;
+        const idx = Number(trigger.dataset.index);
+        const d = DINOS[idx];
+        if (!d) return;
+        const act = trigger.dataset.action;
+        if (act === 'vn') speakText(d.vnName, 'vi-VN', { cardId: d.id });
+        else if (act === 'en') speakText(d.enName, 'en-US', { cardId: d.id, displayText: `${d.enName} (${d.viGuide})` });
+        else if (act === 'both') speakBilingual(d, { cardId: d.id });
+        else if (act === 'studio') {
+          playPop();
+          state.studioIndex = idx;
+          switchTab('studio');
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+      });
+
+      // Studio events
+      document.getElementById('studio-chapter-pills').addEventListener('click', (e) => {
+        const pill = e.target.closest('[data-studio-ch]');
+        if (!pill) return;
+        const firstIdx = DINOS.findIndex(d => d.chapter === pill.dataset.studioCh);
+        if (firstIdx >= 0) { playPop(); state.studioIndex = firstIdx; renderStudio(); }
+      });
+
+      document.getElementById('studio-jump').addEventListener('change', (e) => {
+        state.studioIndex = Number(e.target.value);
+        playPop();
+        renderStudio();
+      });
+
+      document.getElementById('studio-frame').addEventListener('click', () => speakBilingual(DINOS[state.studioIndex], { studioPulse: true }));
+      document.getElementById('studio-both-btn').addEventListener('click', () => speakBilingual(DINOS[state.studioIndex], { studioPulse: true }));
+      document.getElementById('studio-say-vn').addEventListener('click', () => {
+        const d = DINOS[state.studioIndex]; markLearned(d.id);
+        speakText(d.vnName, 'vi-VN', { studioPulse: true });
+      });
+      document.getElementById('studio-spell-vn').addEventListener('click', runSyllableWalkthrough);
+      document.getElementById('studio-say-fact-vn').addEventListener('click', () => {
+        const d = DINOS[state.studioIndex];
+        speakText(d.factVn, 'vi-VN', { studioPulse: true, displayText: d.factVn });
+      });
+      document.getElementById('studio-say-en').addEventListener('click', () => {
+        const d = DINOS[state.studioIndex]; markLearned(d.id);
+        speakText(d.enName, 'en-US', { studioPulse: true, displayText: `${d.enName} (${d.viGuide})` });
+      });
+      document.getElementById('studio-slow-en').addEventListener('click', () => {
+        const d = DINOS[state.studioIndex]; markLearned(d.id);
+        speakText(d.enName, 'en-US', { forceSlow: true, rate: 0.62, studioPulse: true, displayText: `🐢 ${d.enName}` });
+      });
+      document.getElementById('studio-say-fact-en').addEventListener('click', () => {
+        const d = DINOS[state.studioIndex];
+        speakText(d.factEn, 'en-US', { studioPulse: true, displayText: d.factEn });
+      });
+
+      document.getElementById('studio-vn-syllables').addEventListener('click', (e) => {
+        const b = e.target.closest('[data-vn-syl]');
+        if (!b) return;
+        playPop(); b.classList.add('lit'); setTimeout(() => b.classList.remove('lit'), 600);
+        speakText(b.textContent, 'vi-VN', { forceSlow: true, rate: 0.76, displayText: b.textContent });
+      });
+
+      document.getElementById('studio-en-syllables').addEventListener('click', (e) => {
+        const b = e.target.closest('[data-en-syl]');
+        if (!b) return;
+        const d = DINOS[state.studioIndex];
+        playPop(); b.classList.add('lit'); setTimeout(() => b.classList.remove('lit'), 600);
+        speakText(d.enName, 'en-US', { forceSlow: true, rate: 0.66, displayText: `${b.textContent} → ${d.enName}` });
+      });
+
+      document.getElementById('studio-prev').addEventListener('click', () => {
+        playPop(); state.studioIndex = (state.studioIndex - 1 + DINOS.length) % DINOS.length; renderStudio();
+      });
+      document.getElementById('studio-next').addEventListener('click', () => {
+        playPop(); state.studioIndex = (state.studioIndex + 1) % DINOS.length; renderStudio();
+      });
+      document.getElementById('studio-thumbs').addEventListener('click', (e) => {
+        const dot = e.target.closest('[data-thumb]');
+        if (!dot) return;
+        playPop(); state.studioIndex = Number(dot.dataset.thumb); renderStudio();
+      });
+
+      document.addEventListener('keydown', (e) => {
+        if (state.activeTab !== 'studio') return;
+        if (e.key === 'ArrowRight') { state.studioIndex = (state.studioIndex + 1) % DINOS.length; renderStudio(); }
+        else if (e.key === 'ArrowLeft') { state.studioIndex = (state.studioIndex - 1 + DINOS.length) % DINOS.length; renderStudio(); }
+      });
+
+      // Quiz events
+      document.querySelectorAll('[data-qmode]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.quizMode = btn.dataset.qmode;
+          document.querySelectorAll('[data-qmode]').forEach(b => b.classList.remove('active'));
+          btn.classList.add('active');
+          playPop(); startQuizRound(true);
+        });
+      });
+
+      document.getElementById('quiz-chapter-select').addEventListener('change', (e) => {
+        state.quizChapter = e.target.value;
+        playPop(); startQuizRound(true);
+      });
+
+      document.getElementById('btn-toggle-hint').addEventListener('click', () => {
+        state.quizShowText = !state.quizShowText;
+        document.getElementById('btn-toggle-hint').textContent = state.quizShowText ? '👀 Hiện chữ' : '🙈 Chỉ nghe';
+        playPop(); renderQuiz();
+      });
+
+      document.getElementById('quiz-replay').addEventListener('click', () => speakQuizPrompt(false));
+      document.getElementById('quiz-replay-slow').addEventListener('click', () => speakQuizPrompt(true));
+      document.getElementById('quiz-grid').addEventListener('click', (e) => {
+        const opt = e.target.closest('.quiz-option');
+        if (opt) handleQuizAnswer(opt.dataset.qid, opt);
+      });
+
+      // Google Sites Modal
+      const modal = document.getElementById('gsites-modal');
+      document.getElementById('btn-gsites').addEventListener('click', () => {
+        playPop(); updateVoiceDiagnostics(); modal.classList.add('open');
+      });
+      document.getElementById('modal-close').addEventListener('click', () => modal.classList.remove('open'));
+      modal.addEventListener('click', (e) => { if (e.target === modal) modal.classList.remove('open'); });
+
+      document.getElementById('btn-copy-html').addEventListener('click', async () => {
+        const btn = document.getElementById('btn-copy-html');
+        const clone = document.documentElement.cloneNode(true);
+        ['#gsites-modal', '#speak-banner'].forEach(sel => {
+          const el = clone.querySelector(sel);
+          if (el) el.classList.remove('open', 'visible');
+        });
+        const gbtn = clone.querySelector('#btn-gsites');
+        if (gbtn) gbtn.style.display = 'none';
+        ['#dino-grid', '#pager', '#quiz-grid', '#quiz-feedback', '#studio-thumbs'].forEach(sel => {
+          const el = clone.querySelector(sel);
+          if (el) el.innerHTML = '';
+        });
+        try {
+          await navigator.clipboard.writeText('<!DOCTYPE html>\n' + clone.outerHTML);
+          btn.textContent = '✅ Đã sao chép! Dán vào Google Sites nhé';
+          playWinChime();
+          setTimeout(() => { btn.textContent = '📋 Sao chép mã nhúng Google Sites'; }, 3000);
+        } catch (err) {
+          btn.textContent = 'ℹ️ Mở file google-sites-embed-100.html để sao chép';
+        }
+      });
+
+      document.getElementById('btn-test-voices').addEventListener('click', () => speakBilingual(DINOS[0]));
+    }
+
+    // Boot
+    applySiteConfig();
+    renderChapterControls();
+    renderExploreGrid();
+    renderStudio();
+    bindEvents();
+    loadVoices();
+    if ('speechSynthesis' in window) window.speechSynthesis.onvoiceschanged = loadVoices;
+  </script>
+</body>
+</html>
