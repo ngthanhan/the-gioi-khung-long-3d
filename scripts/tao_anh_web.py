@@ -11,7 +11,7 @@ Cách dùng (cần Pillow: pip install pillow):
     python3 scripts/tao_anh_web.py
 Chạy lại mỗi khi thêm hoặc thay ảnh trong images/.
 """
-import json, re
+import hashlib, json, re
 from pathlib import Path
 from PIL import Image
 
@@ -44,7 +44,8 @@ def main():
             im.thumbnail((SIZE, SIZE), Image.LANCZOS)
             im.save(dst, "WEBP", quality=QUALITY, method=6)
             made += 1
-        manifest[ids[int(m.group(1))]] = f"images/web/{dst.name}"
+        ver = hashlib.md5(dst.read_bytes()).hexdigest()[:8]  # đổi ảnh thì đổi link, tránh trình duyệt giữ ảnh cũ
+        manifest[ids[int(m.group(1))]] = f"images/web/{dst.name}?v={ver}"
     line = "const EXT_IMG_MANIFEST = " + json.dumps(manifest, separators=(",", ":")) + ";"
     for page in pages:
         html = page.read_text(encoding="utf-8")
