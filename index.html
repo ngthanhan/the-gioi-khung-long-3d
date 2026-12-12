@@ -847,12 +847,45 @@
       color: var(--ink-muted);
     }
 
+    /* Tập đọc siêu đơn giản cho bé */
+    .kid-chapters { display: flex; justify-content: center; flex-wrap: wrap; gap: 12px; margin-bottom: 16px; }
+    .kid-chapters button {
+      width: 64px; height: 64px; border-radius: 50%;
+      font-size: 2rem; line-height: 1;
+      border: 3px solid var(--border); background: var(--surface);
+      box-shadow: 0 4px 0 var(--border); cursor: pointer;
+      transition: transform 0.12s ease;
+    }
+    .kid-chapters button.active { border-color: var(--leaf); background: var(--leaf-soft); box-shadow: 0 4px 0 var(--leaf); transform: scale(1.12); }
+    .studio-card.kid-card { display: flex; flex-direction: column; align-items: stretch; gap: 18px; max-width: 780px; margin: 0 auto; padding: 18px; }
+    .kid-stage { display: flex; align-items: center; justify-content: center; gap: 14px; }
+    .kid-stage .studio-frame { flex: 1 1 auto; max-width: 460px; }
+    .nav-arrow {
+      width: 78px; height: 78px; flex-shrink: 0; border-radius: 50%;
+      border: 3px solid var(--leaf-dark); background: var(--leaf); color: #fff;
+      font-size: 2.4rem; font-weight: 900; line-height: 1;
+      display: inline-flex; align-items: center; justify-content: center;
+      box-shadow: 0 6px 0 var(--leaf-dark); cursor: pointer;
+    }
+    .nav-arrow:active { transform: translateY(4px); box-shadow: 0 2px 0 var(--leaf-dark); }
+    .kid-words { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+    .kid-words .read-big-btn { min-height: 84px; justify-content: center; text-align: center; gap: 12px; }
+    .kid-words .read-icon { font-size: 2rem; }
+
     @media (max-width: 860px) {
       .studio-card { grid-template-columns: 1fr; padding: 16px; gap: 16px; }
       .studio-visual { max-width: 330px; margin: 0 auto; width: 100%; }
     }
 
     @media (max-width: 640px) {
+      .kid-chapters { gap: 8px; margin-bottom: 12px; }
+      .kid-chapters button { width: 50px; height: 50px; font-size: 1.55rem; }
+      .studio-card.kid-card { padding: 12px; gap: 12px; }
+      .kid-stage { gap: 6px; }
+      .nav-arrow { width: 50px; height: 50px; font-size: 1.5rem; }
+      .kid-words { grid-template-columns: 1fr; gap: 10px; }
+      .kid-words .read-big-btn { min-height: 62px; padding: 10px 14px; }
+      .kid-words .read-icon { font-size: 1.6rem; }
       .header-inner { padding: 10px 14px; }
       .nav-tabs { width: 100%; justify-content: space-between; order: 3; }
       .nav-tab { flex: 1; justify-content: center; padding: 8px 8px; font-size: 0.84rem; }
@@ -938,41 +971,26 @@
 
     <!-- TAB 2: READING STUDIO -->
     <section id="panel-studio" class="view-panel" aria-labelledby="tab-studio">
-      <div class="studio-top-bar">
-        <div id="studio-chapter-pills" class="chapter-strip" style="padding-bottom:0;"></div>
-      </div>
+      <div id="studio-chapter-pills" class="kid-chapters" role="group" aria-label="Chọn chủ đề"></div>
 
-      <div class="studio-card">
-        <div class="studio-visual">
-          <div id="studio-frame" class="studio-frame" role="button" tabindex="0" title="Bấm ảnh để nghe song ngữ">
+      <div class="studio-card kid-card">
+        <div class="kid-stage">
+          <button id="studio-prev" class="nav-arrow" type="button" aria-label="Bạn trước">◀</button>
+          <div id="studio-frame" class="studio-frame" role="button" tabindex="0" title="Chạm để nghe">
             <img id="studio-img" src="" alt="" />
-            <span id="studio-num" class="num-tag"></span>
-            <span id="studio-diet" class="diet-tag"></span>
-            <span class="tap-hint">👆 Chạm ảnh để nghe</span>
           </div>
+          <button id="studio-next" class="nav-arrow" type="button" aria-label="Bạn tiếp theo">▶</button>
         </div>
 
-        <div class="studio-content">
+        <div class="kid-words">
           <button id="studio-say-vn" class="read-big-btn vn" type="button">
-            <span class="read-icon" aria-hidden="true">🔊</span>
-            <span class="read-text"><span class="read-lang">🇻🇳 Tiếng Việt</span><span id="studio-vn-name" class="read-name"></span></span>
+            <span class="read-icon" aria-hidden="true">🔊</span><span id="studio-vn-name" class="read-name"></span>
           </button>
           <button id="studio-say-en" class="read-big-btn en" type="button">
-            <span class="read-icon" aria-hidden="true">🔊</span>
-            <span class="read-text"><span class="read-lang">🇬🇧 English</span><span id="studio-en-name" class="read-name"></span></span>
+            <span class="read-icon" aria-hidden="true">🔊</span><span id="studio-en-name" class="read-name"></span>
           </button>
         </div>
       </div>
-
-      <div class="studio-nav">
-        <button id="studio-prev" class="nav-arrow" type="button" aria-label="Bạn trước" title="Bạn trước">◀</button>
-        <div class="studio-nav-mid">
-          <span id="studio-counter" class="pager-info"></span>
-          <span class="swipe-hint">👈 Vuốt để đổi bạn 👉</span>
-        </div>
-        <button id="studio-next" class="nav-arrow" type="button" aria-label="Bạn tiếp theo" title="Bạn tiếp theo">▶</button>
-      </div>
-      <div id="studio-thumbs" class="dino-thumbs" aria-label="Danh sách ảnh nhỏ trong nhóm"></div>
     </section>
 
     <!-- TAB 3: QUIZ -->
@@ -2182,7 +2200,7 @@ function renderDino3DSVG(id, spec) {
 
       const curCh = DINOS[state.studioIndex]?.chapter;
       studioStrip.innerHTML = CHAPTERS.map(c =>
-        `<button class="filter-pill${curCh === c.id ? ' active' : ''}" type="button" data-studio-ch="${c.id}">${c.icon} ${c.titleVn}</button>`
+        `<button class="${curCh === c.id ? 'active' : ''}" type="button" data-studio-ch="${c.id}" title="${c.titleVn}" aria-label="${c.titleVn}">${c.icon}</button>`
       ).join('');
 
       quizSelect.innerHTML = [
@@ -2256,21 +2274,9 @@ function renderDino3DSVG(id, spec) {
       studioImg.dataset.dinoId = dino.id;
       studioImg.src = getDinoImg(dino.id);
       studioImg.alt = `Ảnh 3D ${dino.vnName} (${dino.enName})`;
-      document.getElementById('studio-num').textContent = `#${dino.num}`;
-      document.getElementById('studio-diet').textContent = dino.dietLabel;
-
       document.getElementById('studio-vn-name').textContent = dino.vnName;
       document.getElementById('studio-en-name').textContent = dino.enName;
-      const chList = DINOS.filter(d => d.chapter === dino.chapter);
-      document.getElementById('studio-counter').textContent = `${chList.indexOf(dino) + 1} / ${chList.length}`;
-
-      // Show current chapter's 20 thumbnails so it's fast & scrollable
       const chDinos = DINOS.map((d, idx) => ({ d, idx })).filter(x => x.d.chapter === dino.chapter);
-      document.getElementById('studio-thumbs').innerHTML = chDinos.map(({ d, idx }) => `
-        <button class="thumb-dot${idx === state.studioIndex ? ' active' : ''}" type="button" data-thumb="${idx}" title="#${d.num} ${d.vnName} (${d.enName})">
-          <img data-dino-id="${d.id}" src="${getDinoImg(d.id)}" alt="${d.vnName}" loading="lazy" />
-        </button>
-      `).join('');
 
       if (!SITE_CONFIG.singleChapter) {
         document.querySelectorAll('[data-studio-ch]').forEach(btn => {
@@ -2480,7 +2486,7 @@ function renderDino3DSVG(id, spec) {
         const pill = e.target.closest('[data-studio-ch]');
         if (!pill) return;
         const firstIdx = DINOS.findIndex(d => d.chapter === pill.dataset.studioCh);
-        if (firstIdx >= 0) { playPop(); state.studioIndex = firstIdx; renderStudio(); }
+        if (firstIdx >= 0) { playPop(); state.studioIndex = firstIdx; renderStudio(); speakBilingual(DINOS[firstIdx], { studioPulse: true }); }
       });
 
       document.getElementById('studio-frame').addEventListener('click', () => speakBilingual(DINOS[state.studioIndex], { studioPulse: true }));
@@ -2504,6 +2510,7 @@ function renderDino3DSVG(id, spec) {
         card.classList.remove('slide-next', 'slide-prev');
         void card.offsetWidth;
         card.classList.add(dir > 0 ? 'slide-next' : 'slide-prev');
+        speakBilingual(DINOS[state.studioIndex], { studioPulse: true });
       };
       document.getElementById('studio-prev').addEventListener('click', () => studioStep(-1));
       document.getElementById('studio-next').addEventListener('click', () => studioStep(1));
@@ -2523,11 +2530,6 @@ function renderDino3DSVG(id, spec) {
         // vuốt xong thì không tính là bấm (không đọc nhầm)
         card.addEventListener('click', (e) => { if (swiped) { e.stopPropagation(); e.preventDefault(); swiped = false; } }, true);
       })();
-      document.getElementById('studio-thumbs').addEventListener('click', (e) => {
-        const dot = e.target.closest('[data-thumb]');
-        if (!dot) return;
-        playPop(); state.studioIndex = Number(dot.dataset.thumb); renderStudio();
-      });
 
       document.addEventListener('keydown', (e) => {
         if (state.activeTab !== 'studio') return;
