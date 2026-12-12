@@ -603,73 +603,29 @@
 
     .studio-frame img { width: 100%; height: 100%; object-fit: cover; display: block; }
     .studio-frame.speaking img { animation: dinoBounce 0.5s ease-in-out infinite alternate; }
-    .studio-bilingual-btn { width: 100%; min-height: 50px; font-size: 0.98rem; }
-
-    .studio-content { display: flex; flex-direction: column; gap: 16px; min-width: 0; }
-    .lang-box { border-radius: 20px; padding: 16px; border: 2px solid transparent; }
-    .lang-box.vn-box { background: var(--vn-soft); border-color: #F7CBC6; }
-    .lang-box.en-box { background: var(--en-soft); border-color: #C7DEFA; }
-
-    .lang-label {
-      font-size: 0.82rem;
-      font-weight: 900;
-      text-transform: uppercase;
-      letter-spacing: 0.04em;
-      display: block;
-      margin-bottom: 10px;
-    }
-    .vn-box .lang-label { color: var(--vn-dark); }
-    .en-box .lang-label { color: var(--en-dark); }
-
-    .syllable-row { display: flex; flex-wrap: wrap; gap: 9px; margin-bottom: 12px; }
-    .syllable-btn {
-      padding: 9px 16px;
-      border-radius: 15px;
-      background: #fff;
-      border: 2.5px solid var(--border);
-      font-size: clamp(1.12rem, 2vw, 1.42rem);
-      font-weight: 900;
-      box-shadow: 0 4px 0 #DFD3BC;
-      transition: transform 0.12s ease, background 0.15s ease;
-    }
-    .syllable-btn:hover { transform: translateY(-2px); border-color: var(--sun); }
-    .syllable-btn.lit {
-      background: var(--sun);
-      border-color: var(--sun-dark);
-      color: #2B1A00;
-      box-shadow: 0 4px 0 var(--sun-dark);
-      transform: scale(1.07);
-    }
-
-    .phonetic-strip { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-bottom: 12px; font-size: 0.9rem; font-weight: 800; }
-    .ipa-chip { background: #fff; padding: 4px 10px; border-radius: var(--radius-pill); border: 1.5px solid #C7DEFA; color: var(--en-dark); font-family: ui-monospace, monospace; font-size: 0.85rem; }
-    .read-aid { background: #fff; padding: 4px 10px; border-radius: var(--radius-pill); border: 1.5px solid #F2D399; color: #8A5300; }
-
-    .studio-btn-row { display: flex; flex-wrap: wrap; gap: 9px; }
-    .studio-btn-row .btn-speak { flex: 1 1 145px; }
-
-    .fact-line {
-      margin-top: 11px;
-      padding-top: 10px;
-      border-top: 1.5px dashed rgba(0,0,0,0.1);
+    .studio-content { display: flex; flex-direction: column; gap: 18px; min-width: 0; }
+    .read-big-btn {
+      width: 100%;
+      min-height: 96px;
+      padding: 16px 20px;
+      border-radius: 24px;
+      border: 3px solid transparent;
       display: flex;
       align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-      font-size: 0.92rem;
-      font-weight: 700;
+      gap: 16px;
+      text-align: left;
+      font-weight: 900;
+      cursor: pointer;
+      transition: transform 0.12s ease, filter 0.15s ease;
     }
-
-    .mini-say-btn {
-      padding: 6px 11px;
-      border-radius: var(--radius-pill);
-      background: #fff;
-      border: 1.5px solid rgba(0,0,0,0.12);
-      font-size: 0.8rem;
-      font-weight: 800;
-      white-space: nowrap;
-      flex-shrink: 0;
-    }
+    .read-big-btn.vn { background: var(--vn-soft); border-color: #F7CBC6; color: var(--vn-dark); box-shadow: 0 6px 0 #F7CBC6; }
+    .read-big-btn.en { background: var(--en-soft); border-color: #C7DEFA; color: var(--en-dark); box-shadow: 0 6px 0 #C7DEFA; }
+    .read-big-btn:hover { filter: brightness(1.03); transform: translateY(-2px); }
+    .read-big-btn:active { transform: translateY(4px); box-shadow: 0 2px 0 rgba(0,0,0,0.08); }
+    .read-icon { font-size: 2.4rem; line-height: 1; flex-shrink: 0; }
+    .read-text { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+    .read-lang { font-size: 0.82rem; text-transform: uppercase; letter-spacing: 0.05em; opacity: 0.8; }
+    .read-name { font-size: clamp(1.35rem, 3vw, 2rem); line-height: 1.2; color: var(--ink, #2B2B2B); }
 
     .studio-nav {
       margin-top: 18px;
@@ -961,7 +917,6 @@
     <section id="panel-studio" class="view-panel" aria-labelledby="tab-studio">
       <div class="studio-top-bar">
         <div id="studio-chapter-pills" class="chapter-strip" style="padding-bottom:0;"></div>
-        <select id="studio-jump" class="studio-select" aria-label="Chọn nhanh bạn khủng long"></select>
       </div>
 
       <div class="studio-card">
@@ -972,41 +927,17 @@
             <span id="studio-diet" class="diet-tag"></span>
             <span class="tap-hint">👆 Chạm ảnh để nghe</span>
           </div>
-          <button id="studio-both-btn" class="btn-speak btn-leaf studio-bilingual-btn" type="button">
-            🔊 Nghe song ngữ: Việt → Anh
-          </button>
         </div>
 
         <div class="studio-content">
-          <div class="lang-box vn-box">
-            <span class="lang-label">🇻🇳 Tập đọc Tiếng Việt (chạm từng tiếng)</span>
-            <div id="studio-vn-syllables" class="syllable-row"></div>
-            <div class="studio-btn-row">
-              <button id="studio-say-vn" class="btn-speak btn-vn" type="button">🔊 Đọc Tiếng Việt</button>
-              <button id="studio-spell-vn" class="btn-speak btn-sun" type="button">🐢 Đánh vần từng tiếng</button>
-            </div>
-            <div class="fact-line">
-              <span id="studio-fact-vn"></span>
-              <button id="studio-say-fact-vn" class="mini-say-btn" type="button">🔊 Nghe câu</button>
-            </div>
-          </div>
-
-          <div class="lang-box en-box">
-            <span class="lang-label">🇬🇧 English Pronunciation (tap parts)</span>
-            <div id="studio-en-syllables" class="syllable-row"></div>
-            <div class="phonetic-strip">
-              <span id="studio-ipa" class="ipa-chip"></span>
-              <span id="studio-vi-guide" class="read-aid"></span>
-            </div>
-            <div class="studio-btn-row">
-              <button id="studio-say-en" class="btn-speak btn-en" type="button">🔊 Listen English</button>
-              <button id="studio-slow-en" class="btn-speak btn-sun" type="button">🐢 Slow English</button>
-            </div>
-            <div class="fact-line">
-              <span id="studio-fact-en"></span>
-              <button id="studio-say-fact-en" class="mini-say-btn" type="button">🔊 Listen</button>
-            </div>
-          </div>
+          <button id="studio-say-vn" class="read-big-btn vn" type="button">
+            <span class="read-icon" aria-hidden="true">🔊</span>
+            <span class="read-text"><span class="read-lang">🇻🇳 Tiếng Việt</span><span id="studio-vn-name" class="read-name"></span></span>
+          </button>
+          <button id="studio-say-en" class="read-big-btn en" type="button">
+            <span class="read-icon" aria-hidden="true">🔊</span>
+            <span class="read-text"><span class="read-lang">🇬🇧 English</span><span id="studio-en-name" class="read-name"></span></span>
+          </button>
         </div>
       </div>
 
@@ -2294,28 +2225,9 @@ function renderDino3DSVG(id, spec) {
       document.getElementById('studio-num').textContent = `#${dino.num}`;
       document.getElementById('studio-diet').textContent = dino.dietLabel;
 
-      document.getElementById('studio-vn-syllables').innerHTML = dino.vnSyllables.map((s, i) =>
-        `<button class="syllable-btn" type="button" data-vn-syl="${i}">${s}</button>`
-      ).join('');
-
-      document.getElementById('studio-en-syllables').innerHTML = dino.enSyllables.map((s, i) =>
-        `<button class="syllable-btn" type="button" data-en-syl="${i}">${s}</button>`
-      ).join('');
-
-      document.getElementById('studio-ipa').textContent = dino.ipa;
-      document.getElementById('studio-vi-guide').textContent = `Đọc dễ: ${dino.viGuide}`;
-      document.getElementById('studio-fact-vn').textContent = `💬 ${dino.factVn}`;
-      document.getElementById('studio-fact-en').textContent = `💬 ${dino.factEn}`;
+      document.getElementById('studio-vn-name').textContent = dino.vnName;
+      document.getElementById('studio-en-name').textContent = dino.enName;
       document.getElementById('studio-counter').textContent = `Bạn số ${state.studioIndex + 1} / ${DINOS.length}`;
-
-      // Jump dropdown
-      const jump = document.getElementById('studio-jump');
-      if (!jump.options.length) {
-        jump.innerHTML = DINOS.map((d, idx) =>
-          `<option value="${idx}">#${d.num} — ${d.vnName} (${d.enName})</option>`
-        ).join('');
-      }
-      jump.value = String(state.studioIndex);
 
       // Show current chapter's 20 thumbnails so it's fast & scrollable
       const chDinos = DINOS.map((d, idx) => ({ d, idx })).filter(x => x.d.chapter === dino.chapter);
@@ -2333,45 +2245,6 @@ function renderDino3DSVG(id, spec) {
       if (state.activeTab === 'studio') {
         hydrateExternalImages([dino.id, ...chDinos.map(x => x.d.id)]);
       }
-    }
-
-    function speakSyllableRaw(text, lang, rate, done) {
-      showSpeakToast(`${lang.startsWith('vi') ? '🇻🇳' : '🇬🇧'} ${text}`, 1400);
-      if (!('speechSynthesis' in window)) { setTimeout(done, 600); return; }
-      try {
-        window.speechSynthesis.cancel();
-        const u = new SpeechSynthesisUtterance(text);
-        u.lang = lang; u.rate = rate; u.pitch = 1.08;
-        const v = pickVoice(lang.slice(0, 2));
-        if (v) u.voice = v;
-        let finished = false;
-        const finish = () => { if (!finished) { finished = true; done(); } };
-        u.onend = finish; u.onerror = finish;
-        window.speechSynthesis.speak(u);
-        setTimeout(finish, 2400);
-      } catch (e) { setTimeout(done, 550); }
-    }
-
-    function runSyllableWalkthrough() {
-      const dino = DINOS[state.studioIndex];
-      markLearned(dino.id);
-      const token = ++state.spellCancelToken;
-      const buttons = Array.from(document.querySelectorAll('#studio-vn-syllables .syllable-btn'));
-      const step = (i) => {
-        if (token !== state.spellCancelToken) return;
-        buttons.forEach(b => b.classList.remove('lit'));
-        if (i < dino.vnSyllables.length) {
-          if (buttons[i]) buttons[i].classList.add('lit');
-          playPop();
-          speakSyllableRaw(dino.vnSyllables[i], 'vi-VN', 0.72, () => setTimeout(() => step(i + 1), 220));
-        } else {
-          buttons.forEach(b => b.classList.add('lit'));
-          speakSyllableRaw(dino.vnName, 'vi-VN', 0.86, () => {
-            setTimeout(() => buttons.forEach(b => b.classList.remove('lit')), 360);
-          });
-        }
-      };
-      step(0);
     }
 
     // TAB 3: QUIZ
@@ -2575,51 +2448,15 @@ function renderDino3DSVG(id, spec) {
         if (firstIdx >= 0) { playPop(); state.studioIndex = firstIdx; renderStudio(); }
       });
 
-      document.getElementById('studio-jump').addEventListener('change', (e) => {
-        state.studioIndex = Number(e.target.value);
-        playPop();
-        renderStudio();
-      });
-
       document.getElementById('studio-frame').addEventListener('click', () => speakBilingual(DINOS[state.studioIndex], { studioPulse: true }));
-      document.getElementById('studio-both-btn').addEventListener('click', () => speakBilingual(DINOS[state.studioIndex], { studioPulse: true }));
       document.getElementById('studio-say-vn').addEventListener('click', () => {
         const d = DINOS[state.studioIndex]; markLearned(d.id);
         speakText(d.vnName, 'vi-VN', { studioPulse: true });
-      });
-      document.getElementById('studio-spell-vn').addEventListener('click', runSyllableWalkthrough);
-      document.getElementById('studio-say-fact-vn').addEventListener('click', () => {
-        const d = DINOS[state.studioIndex];
-        speakText(d.factVn, 'vi-VN', { studioPulse: true, displayText: d.factVn });
       });
       document.getElementById('studio-say-en').addEventListener('click', () => {
         const d = DINOS[state.studioIndex]; markLearned(d.id);
         speakText(d.enName, 'en-US', { studioPulse: true, displayText: `${d.enName} (${d.viGuide})` });
       });
-      document.getElementById('studio-slow-en').addEventListener('click', () => {
-        const d = DINOS[state.studioIndex]; markLearned(d.id);
-        speakText(d.enName, 'en-US', { forceSlow: true, rate: 0.62, studioPulse: true, displayText: `🐢 ${d.enName}` });
-      });
-      document.getElementById('studio-say-fact-en').addEventListener('click', () => {
-        const d = DINOS[state.studioIndex];
-        speakText(d.factEn, 'en-US', { studioPulse: true, displayText: d.factEn });
-      });
-
-      document.getElementById('studio-vn-syllables').addEventListener('click', (e) => {
-        const b = e.target.closest('[data-vn-syl]');
-        if (!b) return;
-        playPop(); b.classList.add('lit'); setTimeout(() => b.classList.remove('lit'), 600);
-        speakText(b.textContent, 'vi-VN', { forceSlow: true, rate: 0.76, displayText: b.textContent });
-      });
-
-      document.getElementById('studio-en-syllables').addEventListener('click', (e) => {
-        const b = e.target.closest('[data-en-syl]');
-        if (!b) return;
-        const d = DINOS[state.studioIndex];
-        playPop(); b.classList.add('lit'); setTimeout(() => b.classList.remove('lit'), 600);
-        speakText(d.enName, 'en-US', { forceSlow: true, rate: 0.66, displayText: `${b.textContent} → ${d.enName}` });
-      });
-
       document.getElementById('studio-prev').addEventListener('click', () => {
         playPop(); state.studioIndex = (state.studioIndex - 1 + DINOS.length) % DINOS.length; renderStudio();
       });
