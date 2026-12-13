@@ -666,3 +666,411 @@ Adorable friendly 3D Pixar-style illustration of a cute baby parrot with bright 
 ```text
 Adorable friendly 3D Pixar-style illustration of a cute baby green snake coiled up with a tiny smile, big expressive glossy eyes, sweet playful smile, smooth soft 3D clay-toy matte render with soft studio lighting, centered full-body pose on a clean soft pastel cream-ivory studio backdrop with soft contact shadow, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, no watermark
 ```
+
+## 🌳 Chủ đề 8: Thú rừng xanh (#141–#160)
+
+### #141 — Con báo hoa mai (`Leopard`) · File gợi ý: `141-leopard.png`
+```text
+Adorable friendly 3D Pixar-style illustration of a cute baby leopard cub with golden fur and black rosette spots, big expressive glossy eyes, sweet playful smile, smooth soft 3D clay-toy matte render with soft studio lighting, centered full-body pose on a clean soft pastel cream-ivory studio backdrop with soft contact shadow, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, no watermark
+```
+
+### #142 — Con báo săn (`Cheetah`) · File gợi ý: `142-cheetah.png`
+```text
+Adorable friendly 3D Pixar-style illustration of a cute baby cheetah cub with golden fur, small black spots and black tear lines on its face, big expressive glossy eyes, sweet playful smile, smooth soft 3D clay-toy matte render with soft studio lighting, centered full-body pose on a clean soft pastel cream-ivory studio backdrop with soft contact shadow, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, no watermark
+```
+
+### #143 — Con chó sói (`Wolf`) · File gợi ý: `143-wolf.png`
+```text
+Adorable friendly 3D Pixar-style illustration of a cute baby grey wolf pup with fluffy fur and pointy ears, big expressive glossy eyes, sweet playful smile, smooth soft 3D clay-toy matte render with soft studio lighting, centered full-body pose on a clean soft pastel cream-ivory studio backdrop with soft contact shadow, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, no watermark
+```
+
+### #144 — Con cáo (`Fox`) · File gợi ý: `144-fox.png`
+```text
+Adorable friendly 3D Pixar-style illustration of a cute baby red fox with orange fur, white chest and a big fluffy tail, big expressive glossy eyes, sweet playful smile, smooth soft 3D clay-toy matte render with soft studio lighting, centered full-body pose on a clean soft pastel cream-ivory studio backdrop with soft contact shadow, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, no watermark
+```
+
+### #145 — Con hươu sao (`Deer`) · File gợi ý: `145-deer.png`
+```text
+Adorable friendly 3D Pixar-style illustration of a cute baby fawn deer with soft brown fur and white spots, big expressive glossy eyes, sweet playful smile, smooth soft 3D clay-toy matte render with soft studio lighting, centered full-body pose on a clean soft pastel cream-ivory studio backdrop with soft contact shadow, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, no watermark
+```
+
+### #146 — Con sóc (`Squirrel`) · File gợi ý: `146-squirrel.png`
+```text
+Adorable friendly 3D Pixar-style illustration of a cute baby squirrel with a bushy tail holding an acorn, big expressive glossy eyes, sweet playful smile, smooth soft 3D clay-toy matte render with soft studio lighting, centered full-body pose on a clean soft pastel cream-ivory studio backdrop with soft contact shadow, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, no watermark
+```
+
+### #147 — Con nhím (`Hedgehog`) · File gợi ý: `147-hedgehog.png`
+```text
+Adorable friendly 3D Pixar-style illustration of a cute baby hedgehog with soft brown spines and a tiny pink nose, big expressive glossy eyes, sweet playful smile, smooth soft 3D clay-toy matte render with soft studio lighting, centered full-body pose on a clean soft pastel cream-ivory studio backdrop with soft contact shadow, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, no watermark
+```
+
+### #148 — Con gấu mèo (`Raccoon`) · File gợi ý: `148-raccoon.png`
+```text
+Adorable friendly 3D Pixar-style illustration of a cute baby raccoon with a black eye mask and a ringed striped tail, big expressive glossy eyes, sweet playful smile, smooth soft 3D clay-toy matte render with soft studio lighting, centered full-body pose on a clean soft pastel cream-ivory studio backdrop with soft contact shadow, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, no watermark
+```
+
+### #149 — Con lười (`Sloth`) · File gợi ý: `149-sloth.png`
+```text
+Adorable friendly 3D Pixar-style illustration of a cute baby sloth hanging happily from a small tree branch, big expressive glossy eyes, sweet playful smile, smooth soft 3D clay-toy matte render with soft studio lighting, centered full-body pose on a clean soft pastel cream-ivory studio backdrop with soft contact shadow, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, no watermark
+```
+
+### #150 — Con gấu trúc đỏ (`Red Panda`) · File gợi ý: `150-red-panda.png`
+```text
+Adorable friendly 3D Pixar-style illustration of a cute baby red panda with reddish-orange fur, white face markings and a ringed tail, big expressive glossy eyes, sweet playful smile, smooth soft 3D clay-toy matte render with soft studio lighting, centered full-body pose on a clean soft pastel cream-ivory studio backdrop with soft contact shadow, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, no watermark
+```
+
+### #151 — Con đười ươi (`Orangutan`) · File gợi ý: `151-orangutan.png`
+```text
+Adorable friendly 3D Pixar-style illustration of a cute baby orangutan with shaggy orange hair and long arms, big expressive glossy eyes, sweet playful smile, smooth soft 3D clay-toy matte render with soft studio lighting, centered full-body pose on a clean soft pastel cream-ivory studio backdrop with soft contact shadow, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, no watermark
+```
+
+### #152 — Con tinh tinh (`Chimpanzee`) · File gợi ý: `152-chimpanzee.png`
+```text
+Adorable friendly 3D Pixar-style illustration of a cute baby chimpanzee with dark fur and big ears, big expressive glossy eyes, sweet playful smile, smooth soft 3D clay-toy matte render with soft studio lighting, centered full-body pose on a clean soft pastel cream-ivory studio backdrop with soft contact shadow, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, no watermark
+```
+
+### #153 — Con vượn cáo (`Lemur`) · File gợi ý: `153-lemur.png`
+```text
+Adorable friendly 3D Pixar-style illustration of a cute baby ring-tailed lemur with grey fur, big orange eyes and a long black and white striped tail, big expressive glossy eyes, sweet playful smile, smooth soft 3D clay-toy matte render with soft studio lighting, centered full-body pose on a clean soft pastel cream-ivory studio backdrop with soft contact shadow, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, no watermark
+```
+
+### #154 — Con heo vòi (`Tapir`) · File gợi ý: `154-tapir.png`
+```text
+Adorable friendly 3D Pixar-style illustration of a cute baby tapir with a short wiggly snout and black and white body, big expressive glossy eyes, sweet playful smile, smooth soft 3D clay-toy matte render with soft studio lighting, centered full-body pose on a clean soft pastel cream-ivory studio backdrop with soft contact shadow, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, no watermark
+```
+
+### #155 — Con lợn rừng (`Wild Boar`) · File gợi ý: `155-wild-boar.png`
+```text
+Adorable friendly 3D Pixar-style illustration of a cute baby wild boar piglet with brown striped fur, big expressive glossy eyes, sweet playful smile, smooth soft 3D clay-toy matte render with soft studio lighting, centered full-body pose on a clean soft pastel cream-ivory studio backdrop with soft contact shadow, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, no watermark
+```
+
+### #156 — Con rái cá (`Otter`) · File gợi ý: `156-otter.png`
+```text
+Adorable friendly 3D Pixar-style illustration of a cute baby otter with sleek brown fur and little whiskers, big expressive glossy eyes, sweet playful smile, smooth soft 3D clay-toy matte render with soft studio lighting, centered full-body pose on a clean soft pastel cream-ivory studio backdrop with soft contact shadow, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, no watermark
+```
+
+### #157 — Con dơi (`Bat`) · File gợi ý: `157-bat.png`
+```text
+Adorable friendly 3D Pixar-style illustration of a cute baby fruit bat with soft brown fur and wings spread open, big expressive glossy eyes, sweet playful smile, smooth soft 3D clay-toy matte render with soft studio lighting, centered full-body pose on a clean soft pastel cream-ivory studio backdrop with soft contact shadow, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, no watermark
+```
+
+### #158 — Con cú mèo (`Owl`) · File gợi ý: `158-owl.png`
+```text
+Adorable friendly 3D Pixar-style illustration of a cute baby brown owl with fluffy feathers and huge round eyes, big expressive glossy eyes, sweet playful smile, smooth soft 3D clay-toy matte render with soft studio lighting, centered full-body pose on a clean soft pastel cream-ivory studio backdrop with soft contact shadow, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, no watermark
+```
+
+### #159 — Con chim gõ kiến (`Woodpecker`) · File gợi ý: `159-woodpecker.png`
+```text
+Adorable friendly 3D Pixar-style illustration of a cute baby woodpecker with a red cap, black and white feathers and a pointy beak, big expressive glossy eyes, sweet playful smile, smooth soft 3D clay-toy matte render with soft studio lighting, centered full-body pose on a clean soft pastel cream-ivory studio backdrop with soft contact shadow, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, no watermark
+```
+
+### #160 — Con lửng (`Badger`) · File gợi ý: `160-badger.png`
+```text
+Adorable friendly 3D Pixar-style illustration of a cute baby badger with grey fur and a black and white striped face, big expressive glossy eyes, sweet playful smile, smooth soft 3D clay-toy matte render with soft studio lighting, centered full-body pose on a clean soft pastel cream-ivory studio backdrop with soft contact shadow, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, no watermark
+```
+
+## 🏜️ Chủ đề 9: Đồng cỏ & sa mạc (#161–#180)
+
+### #161 — Con linh cẩu (`Hyena`) · File gợi ý: `161-hyena.png`
+```text
+Adorable friendly 3D Pixar-style illustration of a cute baby spotted hyena with sandy fur, dark spots and round ears, big expressive glossy eyes, sweet playful smile, smooth soft 3D clay-toy matte render with soft studio lighting, centered full-body pose on a clean soft pastel cream-ivory studio backdrop with soft contact shadow, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, no watermark
+```
+
+### #162 — Con lợn bướu (`Warthog`) · File gợi ý: `162-warthog.png`
+```text
+Adorable friendly 3D Pixar-style illustration of a cute baby warthog with a little mane and tiny rounded tusks, big expressive glossy eyes, sweet playful smile, smooth soft 3D clay-toy matte render with soft studio lighting, centered full-body pose on a clean soft pastel cream-ivory studio backdrop with soft contact shadow, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, no watermark
+```
+
+### #163 — Con chồn đất (`Meerkat`) · File gợi ý: `163-meerkat.png`
+```text
+Adorable friendly 3D Pixar-style illustration of a cute baby meerkat standing upright on its back legs, big expressive glossy eyes, sweet playful smile, smooth soft 3D clay-toy matte render with soft studio lighting, centered full-body pose on a clean soft pastel cream-ivory studio backdrop with soft contact shadow, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, no watermark
+```
+
+### #164 — Con đà điểu (`Ostrich`) · File gợi ý: `164-ostrich.png`
+```text
+Adorable friendly 3D Pixar-style illustration of a cute baby ostrich chick with fluffy feathers, long neck and long legs, big expressive glossy eyes, sweet playful smile, smooth soft 3D clay-toy matte render with soft studio lighting, centered full-body pose on a clean soft pastel cream-ivory studio backdrop with soft contact shadow, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, no watermark
+```
+
+### #165 — Con linh dương (`Antelope`) · File gợi ý: `165-antelope.png`
+```text
+Adorable friendly 3D Pixar-style illustration of a cute baby antelope with tan fur, white belly and small curved horns, big expressive glossy eyes, sweet playful smile, smooth soft 3D clay-toy matte render with soft studio lighting, centered full-body pose on a clean soft pastel cream-ivory studio backdrop with soft contact shadow, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, no watermark
+```
+
+### #166 — Con linh dương đầu bò (`Wildebeest`) · File gợi ý: `166-wildebeest.png`
+```text
+Adorable friendly 3D Pixar-style illustration of a cute baby wildebeest with grey fur, a dark mane and a little beard, big expressive glossy eyes, sweet playful smile, smooth soft 3D clay-toy matte render with soft studio lighting, centered full-body pose on a clean soft pastel cream-ivory studio backdrop with soft contact shadow, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, no watermark
+```
+
+### #167 — Con bò rừng (`Bison`) · File gợi ý: `167-bison.png`
+```text
+Adorable friendly 3D Pixar-style illustration of a cute baby bison calf with thick shaggy brown fur, big expressive glossy eyes, sweet playful smile, smooth soft 3D clay-toy matte render with soft studio lighting, centered full-body pose on a clean soft pastel cream-ivory studio backdrop with soft contact shadow, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, no watermark
+```
+
+### #168 — Con cáo sa mạc (`Fennec Fox`) · File gợi ý: `168-fennec.png`
+```text
+Adorable friendly 3D Pixar-style illustration of a cute baby fennec fox with cream fur and very big ears, big expressive glossy eyes, sweet playful smile, smooth soft 3D clay-toy matte render with soft studio lighting, centered full-body pose on a clean soft pastel cream-ivory studio backdrop with soft contact shadow, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, no watermark
+```
+
+### #169 — Con lạc đà không bướu (`Llama`) · File gợi ý: `169-llama.png`
+```text
+Adorable friendly 3D Pixar-style illustration of a cute baby llama with fluffy white wool and a long neck, big expressive glossy eyes, sweet playful smile, smooth soft 3D clay-toy matte render with soft studio lighting, centered full-body pose on a clean soft pastel cream-ivory studio backdrop with soft contact shadow, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, no watermark
+```
+
+### #170 — Con lạc đà alpaca (`Alpaca`) · File gợi ý: `170-alpaca.png`
+```text
+Adorable friendly 3D Pixar-style illustration of a cute baby alpaca with super fluffy cream wool and a fluffy topknot, big expressive glossy eyes, sweet playful smile, smooth soft 3D clay-toy matte render with soft studio lighting, centered full-body pose on a clean soft pastel cream-ivory studio backdrop with soft contact shadow, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, no watermark
+```
+
+### #171 — Con đà điểu Úc (`Emu`) · File gợi ý: `171-emu.png`
+```text
+Adorable friendly 3D Pixar-style illustration of a cute baby emu chick with brown and cream striped fluffy feathers, big expressive glossy eyes, sweet playful smile, smooth soft 3D clay-toy matte render with soft studio lighting, centered full-body pose on a clean soft pastel cream-ivory studio backdrop with soft contact shadow, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, no watermark
+```
+
+### #172 — Con thú mỏ vịt (`Platypus`) · File gợi ý: `172-platypus.png`
+```text
+Adorable friendly 3D Pixar-style illustration of a cute baby platypus with brown fur, a flat duck bill and webbed feet, big expressive glossy eyes, sweet playful smile, smooth soft 3D clay-toy matte render with soft studio lighting, centered full-body pose on a clean soft pastel cream-ivory studio backdrop with soft contact shadow, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, no watermark
+```
+
+### #173 — Con tatu (`Armadillo`) · File gợi ý: `173-armadillo.png`
+```text
+Adorable friendly 3D Pixar-style illustration of a cute baby armadillo with a banded grey-pink armored shell, big expressive glossy eyes, sweet playful smile, smooth soft 3D clay-toy matte render with soft studio lighting, centered full-body pose on a clean soft pastel cream-ivory studio backdrop with soft contact shadow, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, no watermark
+```
+
+### #174 — Con thú ăn kiến (`Anteater`) · File gợi ý: `174-anteater.png`
+```text
+Adorable friendly 3D Pixar-style illustration of a cute baby giant anteater with a long snout and a bushy tail, big expressive glossy eyes, sweet playful smile, smooth soft 3D clay-toy matte render with soft studio lighting, centered full-body pose on a clean soft pastel cream-ivory studio backdrop with soft contact shadow, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, no watermark
+```
+
+### #175 — Con khỉ đầu chó (`Baboon`) · File gợi ý: `175-baboon.png`
+```text
+Adorable friendly 3D Pixar-style illustration of a cute baby baboon with olive-brown fur and a long pink snout, big expressive glossy eyes, sweet playful smile, smooth soft 3D clay-toy matte render with soft studio lighting, centered full-body pose on a clean soft pastel cream-ivory studio backdrop with soft contact shadow, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, no watermark
+```
+
+### #176 — Con lừa (`Donkey`) · File gợi ý: `176-donkey.png`
+```text
+Adorable friendly 3D Pixar-style illustration of a cute baby grey donkey with long ears and a fluffy mane, big expressive glossy eyes, sweet playful smile, smooth soft 3D clay-toy matte render with soft studio lighting, centered full-body pose on a clean soft pastel cream-ivory studio backdrop with soft contact shadow, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, no watermark
+```
+
+### #177 — Con hươu đùi vằn (`Okapi`) · File gợi ý: `177-okapi.png`
+```text
+Adorable friendly 3D Pixar-style illustration of a cute baby okapi with brown body and white striped legs, big expressive glossy eyes, sweet playful smile, smooth soft 3D clay-toy matte render with soft studio lighting, centered full-body pose on a clean soft pastel cream-ivory studio backdrop with soft contact shadow, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, no watermark
+```
+
+### #178 — Con chó hoang Úc (`Dingo`) · File gợi ý: `178-dingo.png`
+```text
+Adorable friendly 3D Pixar-style illustration of a cute baby dingo puppy with golden ginger fur and pointy ears, big expressive glossy eyes, sweet playful smile, smooth soft 3D clay-toy matte render with soft studio lighting, centered full-body pose on a clean soft pastel cream-ivory studio backdrop with soft contact shadow, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, no watermark
+```
+
+### #179 — Con kền kền (`Vulture`) · File gợi ý: `179-vulture.png`
+```text
+Adorable friendly 3D Pixar-style illustration of a cute baby vulture chick with fluffy white down and a bald pink head, big expressive glossy eyes, sweet playful smile, smooth soft 3D clay-toy matte render with soft studio lighting, centered full-body pose on a clean soft pastel cream-ivory studio backdrop with soft contact shadow, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, no watermark
+```
+
+### #180 — Con báo đốm (`Jaguar`) · File gợi ý: `180-jaguar.png`
+```text
+Adorable friendly 3D Pixar-style illustration of a cute baby jaguar cub with golden fur and big black rosette spots, big expressive glossy eyes, sweet playful smile, smooth soft 3D clay-toy matte render with soft studio lighting, centered full-body pose on a clean soft pastel cream-ivory studio backdrop with soft contact shadow, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, no watermark
+```
+
+## ❄️ Chủ đề 10: Xứ lạnh & núi cao (#181–#200)
+
+### #181 — Con gấu Bắc Cực (`Polar Bear`) · File gợi ý: `181-polar-bear.png`
+```text
+Adorable friendly 3D Pixar-style illustration of a cute baby polar bear cub with fluffy white fur, big expressive glossy eyes, sweet playful smile, smooth soft 3D clay-toy matte render with soft studio lighting, centered full-body pose on a clean soft pastel cream-ivory studio backdrop with soft contact shadow, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, no watermark
+```
+
+### #182 — Con cáo tuyết (`Arctic Fox`) · File gợi ý: `182-arctic-fox.png`
+```text
+Adorable friendly 3D Pixar-style illustration of a cute baby arctic fox with fluffy pure white fur and a bushy tail, big expressive glossy eyes, sweet playful smile, smooth soft 3D clay-toy matte render with soft studio lighting, centered full-body pose on a clean soft pastel cream-ivory studio backdrop with soft contact shadow, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, no watermark
+```
+
+### #183 — Con hải cẩu (`Seal`) · File gợi ý: `183-seal.png`
+```text
+Adorable friendly 3D Pixar-style illustration of a cute baby harp seal pup with fluffy white fur and big black eyes, big expressive glossy eyes, sweet playful smile, smooth soft 3D clay-toy matte render with soft studio lighting, centered full-body pose on a clean soft pastel cream-ivory studio backdrop with soft contact shadow, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, no watermark
+```
+
+### #184 — Con hải mã (`Walrus`) · File gợi ý: `184-walrus.png`
+```text
+Adorable friendly 3D Pixar-style illustration of a cute baby walrus with pinkish-brown skin, whiskers and two small tusks, big expressive glossy eyes, sweet playful smile, smooth soft 3D clay-toy matte render with soft studio lighting, centered full-body pose on a clean soft pastel cream-ivory studio backdrop with soft contact shadow, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, no watermark
+```
+
+### #185 — Con tuần lộc (`Reindeer`) · File gợi ý: `185-reindeer.png`
+```text
+Adorable friendly 3D Pixar-style illustration of a cute baby reindeer with brown fur and small fuzzy antlers, big expressive glossy eyes, sweet playful smile, smooth soft 3D clay-toy matte render with soft studio lighting, centered full-body pose on a clean soft pastel cream-ivory studio backdrop with soft contact shadow, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, no watermark
+```
+
+### #186 — Con cú tuyết (`Snowy Owl`) · File gợi ý: `186-snowy-owl.png`
+```text
+Adorable friendly 3D Pixar-style illustration of a cute baby snowy owl with fluffy white feathers and round yellow eyes, big expressive glossy eyes, sweet playful smile, smooth soft 3D clay-toy matte render with soft studio lighting, centered full-body pose on a clean soft pastel cream-ivory studio backdrop with soft contact shadow, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, no watermark
+```
+
+### #187 — Con bò Tây Tạng (`Yak`) · File gợi ý: `187-yak.png`
+```text
+Adorable friendly 3D Pixar-style illustration of a cute baby yak with long shaggy dark brown hair and small horns, big expressive glossy eyes, sweet playful smile, smooth soft 3D clay-toy matte render with soft studio lighting, centered full-body pose on a clean soft pastel cream-ivory studio backdrop with soft contact shadow, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, no watermark
+```
+
+### #188 — Con báo tuyết (`Snow Leopard`) · File gợi ý: `188-snow-leopard.png`
+```text
+Adorable friendly 3D Pixar-style illustration of a cute baby snow leopard cub with soft grey-white spotted fur and a thick fluffy tail, big expressive glossy eyes, sweet playful smile, smooth soft 3D clay-toy matte render with soft studio lighting, centered full-body pose on a clean soft pastel cream-ivory studio backdrop with soft contact shadow, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, no watermark
+```
+
+### #189 — Con nai sừng tấm (`Moose`) · File gợi ý: `189-moose.png`
+```text
+Adorable friendly 3D Pixar-style illustration of a cute baby moose calf with brown fur, long legs and a big nose, big expressive glossy eyes, sweet playful smile, smooth soft 3D clay-toy matte render with soft studio lighting, centered full-body pose on a clean soft pastel cream-ivory studio backdrop with soft contact shadow, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, no watermark
+```
+
+### #190 — Con dê núi (`Mountain Goat`) · File gợi ý: `190-mountain-goat.png`
+```text
+Adorable friendly 3D Pixar-style illustration of a cute baby mountain goat kid with fluffy white fur and tiny black horns, big expressive glossy eyes, sweet playful smile, smooth soft 3D clay-toy matte render with soft studio lighting, centered full-body pose on a clean soft pastel cream-ivory studio backdrop with soft contact shadow, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, no watermark
+```
+
+### #191 — Con linh miêu (`Lynx`) · File gợi ý: `191-lynx.png`
+```text
+Adorable friendly 3D Pixar-style illustration of a cute baby lynx kitten with spotted beige fur and black ear tufts, big expressive glossy eyes, sweet playful smile, smooth soft 3D clay-toy matte render with soft studio lighting, centered full-body pose on a clean soft pastel cream-ivory studio backdrop with soft contact shadow, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, no watermark
+```
+
+### #192 — Con chim hải âu cổ rụt (`Puffin`) · File gợi ý: `192-puffin.png`
+```text
+Adorable friendly 3D Pixar-style illustration of a cute baby puffin with black and white feathers and a bright orange striped beak, big expressive glossy eyes, sweet playful smile, smooth soft 3D clay-toy matte render with soft studio lighting, centered full-body pose on a clean soft pastel cream-ivory studio backdrop with soft contact shadow, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, no watermark
+```
+
+### #193 — Con thỏ tuyết (`Arctic Hare`) · File gợi ý: `193-arctic-hare.png`
+```text
+Adorable friendly 3D Pixar-style illustration of a cute baby arctic hare with fluffy white fur and long ears, big expressive glossy eyes, sweet playful smile, smooth soft 3D clay-toy matte render with soft studio lighting, centered full-body pose on a clean soft pastel cream-ivory studio backdrop with soft contact shadow, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, no watermark
+```
+
+### #194 — Con bò xạ hương (`Musk Ox`) · File gợi ý: `194-musk-ox.png`
+```text
+Adorable friendly 3D Pixar-style illustration of a cute baby musk ox calf with long thick shaggy brown fur, big expressive glossy eyes, sweet playful smile, smooth soft 3D clay-toy matte render with soft studio lighting, centered full-body pose on a clean soft pastel cream-ivory studio backdrop with soft contact shadow, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, no watermark
+```
+
+### #195 — Con hải ly (`Beaver`) · File gợi ý: `195-beaver.png`
+```text
+Adorable friendly 3D Pixar-style illustration of a cute baby beaver with brown fur, big front teeth and a flat paddle tail, big expressive glossy eyes, sweet playful smile, smooth soft 3D clay-toy matte render with soft studio lighting, centered full-body pose on a clean soft pastel cream-ivory studio backdrop with soft contact shadow, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, no watermark
+```
+
+### #196 — Con sư tử biển (`Sea Lion`) · File gợi ý: `196-sea-lion.png`
+```text
+Adorable friendly 3D Pixar-style illustration of a cute baby sea lion with sleek brown fur and flippers, big expressive glossy eyes, sweet playful smile, smooth soft 3D clay-toy matte render with soft studio lighting, centered full-body pose on a clean soft pastel cream-ivory studio backdrop with soft contact shadow, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, no watermark
+```
+
+### #197 — Con đại bàng (`Eagle`) · File gợi ý: `197-eagle.png`
+```text
+Adorable friendly 3D Pixar-style illustration of a cute baby bald eagle chick with fluffy brown and white feathers and a yellow beak, big expressive glossy eyes, sweet playful smile, smooth soft 3D clay-toy matte render with soft studio lighting, centered full-body pose on a clean soft pastel cream-ivory studio backdrop with soft contact shadow, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, no watermark
+```
+
+### #198 — Con thiên nga (`Swan`) · File gợi ý: `198-swan.png`
+```text
+Adorable friendly 3D Pixar-style illustration of a cute baby white swan with a gracefully curved neck and an orange beak, big expressive glossy eyes, sweet playful smile, smooth soft 3D clay-toy matte render with soft studio lighting, centered full-body pose on a clean soft pastel cream-ivory studio backdrop with soft contact shadow, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, no watermark
+```
+
+### #199 — Con chim sếu (`Crane`) · File gợi ý: `199-crane.png`
+```text
+Adorable friendly 3D Pixar-style illustration of a cute baby red-crowned crane with white feathers, black neck and a little red cap, big expressive glossy eyes, sweet playful smile, smooth soft 3D clay-toy matte render with soft studio lighting, centered full-body pose on a clean soft pastel cream-ivory studio backdrop with soft contact shadow, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, no watermark
+```
+
+### #200 — Con khỉ tuyết (`Snow Monkey`) · File gợi ý: `200-snow-monkey.png`
+```text
+Adorable friendly 3D Pixar-style illustration of a cute baby Japanese snow monkey with fluffy grey fur and a pink face, big expressive glossy eyes, sweet playful smile, smooth soft 3D clay-toy matte render with soft studio lighting, centered full-body pose on a clean soft pastel cream-ivory studio backdrop with soft contact shadow, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, no watermark
+```
+
+## 🐬 Chủ đề 11: Thủy cung & bò sát (#201–#220)
+
+### #201 — Con cá heo (`Dolphin`) · File gợi ý: `201-dolphin.png`
+```text
+Adorable friendly 3D Pixar-style illustration of a cute baby blue-grey dolphin with a friendly smile, big expressive glossy eyes, sweet playful smile, smooth soft 3D clay-toy matte render with soft studio lighting, centered full-body pose on a clean soft pastel cream-ivory studio backdrop with soft contact shadow, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, no watermark
+```
+
+### #202 — Con cá voi (`Whale`) · File gợi ý: `202-whale.png`
+```text
+Adorable friendly 3D Pixar-style illustration of a cute baby blue whale spouting a little water fountain, big expressive glossy eyes, sweet playful smile, smooth soft 3D clay-toy matte render with soft studio lighting, centered full-body pose on a clean soft pastel cream-ivory studio backdrop with soft contact shadow, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, no watermark
+```
+
+### #203 — Con cá mập (`Shark`) · File gợi ý: `203-shark.png`
+```text
+Adorable friendly 3D Pixar-style illustration of a cute friendly baby grey shark with rounded fins and a happy smile, big expressive glossy eyes, sweet playful smile, smooth soft 3D clay-toy matte render with soft studio lighting, centered full-body pose on a clean soft pastel cream-ivory studio backdrop with soft contact shadow, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, no watermark
+```
+
+### #204 — Con bạch tuộc (`Octopus`) · File gợi ý: `204-octopus.png`
+```text
+Adorable friendly 3D Pixar-style illustration of a cute baby purple octopus with eight curly tentacles, big expressive glossy eyes, sweet playful smile, smooth soft 3D clay-toy matte render with soft studio lighting, centered full-body pose on a clean soft pastel cream-ivory studio backdrop with soft contact shadow, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, no watermark
+```
+
+### #205 — Con sứa (`Jellyfish`) · File gợi ý: `205-jellyfish.png`
+```text
+Adorable friendly 3D Pixar-style illustration of a cute baby pink translucent jellyfish with soft flowing tentacles, big expressive glossy eyes, sweet playful smile, smooth soft 3D clay-toy matte render with soft studio lighting, centered full-body pose on a clean soft pastel cream-ivory studio backdrop with soft contact shadow, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, no watermark
+```
+
+### #206 — Con sao biển (`Starfish`) · File gợi ý: `206-starfish.png`
+```text
+Adorable friendly 3D Pixar-style illustration of a cute baby orange starfish with five arms, big expressive glossy eyes, sweet playful smile, smooth soft 3D clay-toy matte render with soft studio lighting, centered full-body pose on a clean soft pastel cream-ivory studio backdrop with soft contact shadow, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, no watermark
+```
+
+### #207 — Con cá ngựa (`Seahorse`) · File gợi ý: `207-seahorse.png`
+```text
+Adorable friendly 3D Pixar-style illustration of a cute baby yellow seahorse with a curly tail, big expressive glossy eyes, sweet playful smile, smooth soft 3D clay-toy matte render with soft studio lighting, centered full-body pose on a clean soft pastel cream-ivory studio backdrop with soft contact shadow, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, no watermark
+```
+
+### #208 — Con cua (`Crab`) · File gợi ý: `208-crab.png`
+```text
+Adorable friendly 3D Pixar-style illustration of a cute baby red crab with two little claws, big expressive glossy eyes, sweet playful smile, smooth soft 3D clay-toy matte render with soft studio lighting, centered full-body pose on a clean soft pastel cream-ivory studio backdrop with soft contact shadow, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, no watermark
+```
+
+### #209 — Con tôm hùm (`Lobster`) · File gợi ý: `209-lobster.png`
+```text
+Adorable friendly 3D Pixar-style illustration of a cute baby red lobster with two big claws, big expressive glossy eyes, sweet playful smile, smooth soft 3D clay-toy matte render with soft studio lighting, centered full-body pose on a clean soft pastel cream-ivory studio backdrop with soft contact shadow, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, no watermark
+```
+
+### #210 — Con cá hề (`Clownfish`) · File gợi ý: `210-clownfish.png`
+```text
+Adorable friendly 3D Pixar-style illustration of a cute baby orange clownfish with white stripes, big expressive glossy eyes, sweet playful smile, smooth soft 3D clay-toy matte render with soft studio lighting, centered full-body pose on a clean soft pastel cream-ivory studio backdrop with soft contact shadow, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, no watermark
+```
+
+### #211 — Con rùa biển (`Sea Turtle`) · File gợi ý: `211-sea-turtle.png`
+```text
+Adorable friendly 3D Pixar-style illustration of a cute baby green sea turtle with flippers and a patterned shell, big expressive glossy eyes, sweet playful smile, smooth soft 3D clay-toy matte render with soft studio lighting, centered full-body pose on a clean soft pastel cream-ivory studio backdrop with soft contact shadow, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, no watermark
+```
+
+### #212 — Con kỳ lân biển (`Narwhal`) · File gợi ý: `212-narwhal.png`
+```text
+Adorable friendly 3D Pixar-style illustration of a cute baby narwhal with a spotted grey body and a long spiral tusk, big expressive glossy eyes, sweet playful smile, smooth soft 3D clay-toy matte render with soft studio lighting, centered full-body pose on a clean soft pastel cream-ivory studio backdrop with soft contact shadow, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, no watermark
+```
+
+### #213 — Con cá nóc (`Pufferfish`) · File gợi ý: `213-pufferfish.png`
+```text
+Adorable friendly 3D Pixar-style illustration of a cute baby yellow pufferfish puffed up round with soft little spikes, big expressive glossy eyes, sweet playful smile, smooth soft 3D clay-toy matte render with soft studio lighting, centered full-body pose on a clean soft pastel cream-ivory studio backdrop with soft contact shadow, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, no watermark
+```
+
+### #214 — Con cá đuối (`Stingray`) · File gợi ý: `214-stingray.png`
+```text
+Adorable friendly 3D Pixar-style illustration of a cute baby stingray with a flat round body and a smiling face, big expressive glossy eyes, sweet playful smile, smooth soft 3D clay-toy matte render with soft studio lighting, centered full-body pose on a clean soft pastel cream-ivory studio backdrop with soft contact shadow, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, no watermark
+```
+
+### #215 — Con bò biển (`Manatee`) · File gợi ý: `215-manatee.png`
+```text
+Adorable friendly 3D Pixar-style illustration of a cute chubby baby grey manatee with a paddle tail and whiskers, big expressive glossy eyes, sweet playful smile, smooth soft 3D clay-toy matte render with soft studio lighting, centered full-body pose on a clean soft pastel cream-ivory studio backdrop with soft contact shadow, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, no watermark
+```
+
+### #216 — Con mực (`Squid`) · File gợi ý: `216-squid.png`
+```text
+Adorable friendly 3D Pixar-style illustration of a cute baby pink squid with long tentacles, big expressive glossy eyes, sweet playful smile, smooth soft 3D clay-toy matte render with soft studio lighting, centered full-body pose on a clean soft pastel cream-ivory studio backdrop with soft contact shadow, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, no watermark
+```
+
+### #217 — Con tôm (`Shrimp`) · File gợi ý: `217-shrimp.png`
+```text
+Adorable friendly 3D Pixar-style illustration of a cute baby pink shrimp with long feelers and a curled tail, big expressive glossy eyes, sweet playful smile, smooth soft 3D clay-toy matte render with soft studio lighting, centered full-body pose on a clean soft pastel cream-ivory studio backdrop with soft contact shadow, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, no watermark
+```
+
+### #218 — Con tắc kè hoa (`Chameleon`) · File gợi ý: `218-chameleon.png`
+```text
+Adorable friendly 3D Pixar-style illustration of a cute baby green chameleon with a curly tail sitting on a little twig, big expressive glossy eyes, sweet playful smile, smooth soft 3D clay-toy matte render with soft studio lighting, centered full-body pose on a clean soft pastel cream-ivory studio backdrop with soft contact shadow, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, no watermark
+```
+
+### #219 — Con kỳ nhông (`Iguana`) · File gợi ý: `219-iguana.png`
+```text
+Adorable friendly 3D Pixar-style illustration of a cute baby green iguana with a row of soft spikes on its back, big expressive glossy eyes, sweet playful smile, smooth soft 3D clay-toy matte render with soft studio lighting, centered full-body pose on a clean soft pastel cream-ivory studio backdrop with soft contact shadow, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, no watermark
+```
+
+### #220 — Con rồng Komodo (`Komodo Dragon`) · File gợi ý: `220-komodo.png`
+```text
+Adorable friendly 3D Pixar-style illustration of a cute baby Komodo dragon lizard with grey-brown scales and a long tail, big expressive glossy eyes, sweet playful smile, smooth soft 3D clay-toy matte render with soft studio lighting, centered full-body pose on a clean soft pastel cream-ivory studio backdrop with soft contact shadow, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, no watermark
+```
