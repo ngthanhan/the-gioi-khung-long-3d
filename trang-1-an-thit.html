@@ -2281,12 +2281,49 @@ function renderDino3DSVG(id, spec) {
     }
 
     // TAB 3: QUIZ
+    // Khóa so sánh để không có 2 đáp án trông/nghe giống nhau trong cùng 1 câu
+    function quizNameKey(s) {
+      return String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/gi, 'd').toLowerCase().replace(/[^a-z0-9]+/g, '');
+    }
+    function quizImgKey(d) {
+      if (EXT_IMG_MANIFEST[d.id]) return 'url:' + EXT_IMG_MANIFEST[d.id].split('?')[0];
+      if (EXT_IMG_CACHE[d.id]) return 'url:' + String(EXT_IMG_CACHE[d.id]).split('?')[0];
+      if (d.emoji) return 'emoji:' + d.emoji.replace(/\uFE0F/g, '');
+      return 'id:' + d.id;
+    }
+    function quizKeys(d) {
+      return [quizImgKey(d), 'vn:' + quizNameKey(d.vnName), 'en:' + quizNameKey(d.enName)];
+    }
+    const QUIZ_RECENT = [];
+
     function startQuizRound(autoSpeak = true) {
       state.quizSolved = false;
       const pool = state.quizChapter === 'all' ? DINOS : DINOS.filter(d => d.chapter === state.quizChapter);
-      const shuffled = [...pool].sort(() => Math.random() - 0.5);
-      state.quizOptions = shuffled.slice(0, 4);
-      state.quizTarget = state.quizOptions[Math.floor(Math.random() * state.quizOptions.length)];
+      const shuffle = arr => {
+        const a = [...arr];
+        for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; }
+        return a;
+      };
+      // Chọn câu hỏi: tránh lặp lại các bạn vừa hỏi gần đây
+      const recentLimit = Math.min(QUIZ_RECENT.length, Math.max(0, Math.floor(pool.length / 2)), 10);
+      const recent = new Set(QUIZ_RECENT.slice(-recentLimit));
+      const freshPool = pool.filter(d => !recent.has(d.id));
+      const target = shuffle(freshPool.length ? freshPool : pool)[0];
+      // Chọn đáp án nhiễu: không trùng ảnh, không trùng tên Việt/Anh với nhau
+      const used = new Set(quizKeys(target));
+      const options = [target];
+      for (const d of shuffle(pool)) {
+        if (options.length >= 4) break;
+        if (d.id === target.id) continue;
+        const keys = quizKeys(d);
+        if (keys.some(k => used.has(k))) continue;
+        keys.forEach(k => used.add(k));
+        options.push(d);
+      }
+      state.quizTarget = target;
+      state.quizOptions = shuffle(options);
+      QUIZ_RECENT.push(target.id);
+      if (QUIZ_RECENT.length > 20) QUIZ_RECENT.shift();
       renderQuiz();
       if (autoSpeak) setTimeout(() => speakQuizPrompt(false), 180);
     }
