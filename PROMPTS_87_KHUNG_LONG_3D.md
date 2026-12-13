@@ -689,9 +689,9 @@ Adorable friendly 3D Pixar-style illustration of a cute baby grey wolf pup with 
 Adorable friendly 3D Pixar-style illustration of a cute baby red fox with orange fur, white chest and a big fluffy tail, big expressive glossy eyes, sweet playful smile, smooth soft 3D clay-toy matte render with soft studio lighting, centered full-body pose on a clean soft pastel cream-ivory studio backdrop with soft contact shadow, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, no watermark
 ```
 
-### #145 — Con hươu sao (`Deer`) · File gợi ý: `145-deer.png`
+### #145 — Con tê tê (`Pangolin`) · File gợi ý: `145-pangolin.png`
 ```text
-Adorable friendly 3D Pixar-style illustration of a cute baby fawn deer with soft brown fur and white spots, big expressive glossy eyes, sweet playful smile, smooth soft 3D clay-toy matte render with soft studio lighting, centered full-body pose on a clean soft pastel cream-ivory studio backdrop with soft contact shadow, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, no watermark
+Adorable friendly 3D Pixar-style illustration of a cute baby pangolin with overlapping warm brown scales and a curled tail, big expressive glossy eyes, sweet playful smile, smooth soft 3D clay-toy matte render with soft studio lighting, centered full-body pose on a clean soft pastel cream-ivory studio backdrop with soft contact shadow, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, no watermark
 ```
 
 ### #146 — Con sóc (`Squirrel`) · File gợi ý: `146-squirrel.png`
