@@ -872,6 +872,40 @@
     .kid-words .read-big-btn { min-height: 84px; justify-content: center; text-align: center; gap: 12px; }
     .kid-words .read-icon { font-size: 2rem; }
 
+    /* Bé học ứng xử */
+    .manners-pills button.done { border-color: var(--sun); box-shadow: 0 4px 0 var(--sun); position: relative; }
+    .manners-pills button.done::after { content: '⭐'; position: absolute; right: -6px; top: -8px; font-size: 1rem; }
+    .manners-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
+    .manners-title { margin: 0; font-size: clamp(1.3rem, 3.2vw, 1.9rem); font-weight: 900; color: var(--leaf-dark); }
+    .manners-ask {
+      display: flex; align-items: center; gap: 12px; width: 100%;
+      padding: 14px 18px; border-radius: 22px; cursor: pointer; text-align: left;
+      background: var(--sun-soft); border: 3px solid var(--sun); box-shadow: 0 5px 0 var(--sun);
+      font-size: clamp(1.1rem, 2.6vw, 1.45rem); font-weight: 900; color: var(--ink);
+    }
+    .manners-ask span:first-child { font-size: 2rem; }
+    .manners-ask:active { transform: translateY(4px); box-shadow: 0 1px 0 var(--sun); }
+    .manners-q { margin: 6px 0 0; text-align: center; font-size: 1.15rem; font-weight: 900; color: var(--ink-muted); }
+    .manners-choices { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+    .manners-choice {
+      display: flex; flex-direction: column; align-items: center; gap: 8px;
+      padding: 14px 10px; border-radius: 22px; cursor: pointer;
+      background: var(--surface); border: 3px solid var(--border); box-shadow: 0 5px 0 var(--border);
+      transition: transform 0.12s ease;
+    }
+    .manners-choice:hover { transform: translateY(-3px); border-color: var(--en); }
+    .manners-choice .mc-emoji { font-size: clamp(3rem, 9vw, 4.6rem); line-height: 1.1; }
+    .manners-choice .mc-text { font-size: 1.02rem; font-weight: 800; color: var(--ink); }
+    .manners-choice.correct { border-color: var(--leaf); background: var(--leaf-soft); transform: scale(1.03); }
+    .manners-choice.wrong { border-color: var(--vn); background: var(--vn-soft); animation: gentleShake 0.35s ease; }
+    #panel-manners .quiz-feedback:empty { display: none; }
+    @media (max-width: 640px) {
+      .manners-pills button { width: 42px; height: 42px; font-size: 1.25rem; }
+      .manners-choices { gap: 10px; }
+      .manners-choice .mc-text { font-size: 0.9rem; }
+      .nav-tab { padding: 8px 4px; font-size: 0.78rem; gap: 3px; }
+    }
+
     @media (max-width: 860px) {
       .studio-card { grid-template-columns: 1fr; padding: 16px; gap: 16px; }
       .studio-visual { max-width: 330px; margin: 0 auto; width: 100%; }
@@ -925,6 +959,7 @@
         <button id="tab-explore" class="nav-tab active" type="button" data-tab="explore">🦕 Khám phá</button>
         <button id="tab-studio" class="nav-tab" type="button" data-tab="studio">📖 Tập đọc</button>
         <button id="tab-quiz" class="nav-tab" type="button" data-tab="quiz">⭐ Đố vui</button>
+        <button id="tab-manners" class="nav-tab" type="button" data-tab="manners">🤗 Ứng xử</button>
       </nav>
 
       <div class="header-tools">
@@ -1018,6 +1053,41 @@
 
         <div id="quiz-grid" class="quiz-grid"></div>
         <div id="quiz-feedback" class="quiz-feedback" aria-live="polite"></div>
+      </div>
+    </section>
+    <!-- TAB 4: BÉ HỌC ỨNG XỬ -->
+    <section id="panel-manners" class="view-panel" aria-labelledby="tab-manners">
+      <div id="manners-pills" class="kid-chapters manners-pills" role="group" aria-label="Chọn bài học ứng xử"></div>
+
+      <div class="studio-card kid-card manners-card">
+        <div class="manners-head">
+          <h2 id="manners-title" class="manners-title"></h2>
+          <span id="manners-stars" class="progress-pill"></span>
+        </div>
+        <div class="kid-stage">
+          <button id="manners-prev" class="nav-arrow" type="button" aria-label="Bài trước">◀</button>
+          <div id="manners-frame" class="studio-frame" role="button" tabindex="0" title="Chạm để nghe">
+            <img id="manners-img" src="" alt="" />
+          </div>
+          <button id="manners-next" class="nav-arrow" type="button" aria-label="Bài tiếp theo">▶</button>
+        </div>
+
+        <button id="manners-ask-btn" class="manners-ask" type="button">
+          <span aria-hidden="true">💭</span><span id="manners-ask"></span>
+        </button>
+
+        <div class="kid-words">
+          <button id="manners-say-vn" class="read-big-btn vn" type="button">
+            <span class="read-icon" aria-hidden="true">🔊</span><span id="manners-vn" class="read-name"></span>
+          </button>
+          <button id="manners-say-en" class="read-big-btn en" type="button">
+            <span class="read-icon" aria-hidden="true">🔊</span><span id="manners-en" class="read-name"></span>
+          </button>
+        </div>
+
+        <p class="manners-q">👀 Bạn nào ngoan? Bé chạm vào nhé!</p>
+        <div id="manners-choices" class="manners-choices"></div>
+        <div id="manners-feedback" class="quiz-feedback" aria-live="polite"></div>
       </div>
     </section>
   </main>
@@ -2426,11 +2496,151 @@ function renderDino3DSVG(id, spec) {
       }
     }
 
+    // TAB 4: BÉ HỌC ỨNG XỬ
+    // Ảnh tình huống: images/ung-xu/web/NN-slug.webp (chưa có ảnh thì hiện emoji)
+    const MANNERS = [
+      { num: 1, id: 'chao-hoi', emoji: '👋', title: 'Chào hỏi', ask: 'Gặp ông bà, bé nói gì nhỉ?', vn: 'Con chào ông bà ạ!', en: 'Hello, Grandma! Hello, Grandpa!', tip: 'Gặp người lớn, bé khoanh tay và chào thật to nhé!',
+        good: { emoji: '🙇', text: 'Khoanh tay chào ông bà' }, bad: { emoji: '🙈', text: 'Chạy đi chỗ khác, không chào' } },
+      { num: 2, id: 'cam-on', emoji: '🙏', title: 'Cảm ơn', ask: 'Mẹ cho bé cái bánh, bé nói gì nhỉ?', vn: 'Con cảm ơn mẹ ạ!', en: 'Thank you, Mommy!', tip: 'Ai cho mình quà hay giúp mình, bé nói cảm ơn nhé!',
+        good: { emoji: '🥰', text: 'Cảm ơn mẹ ạ' }, bad: { emoji: '😶', text: 'Cầm lấy, không nói gì' } },
+      { num: 3, id: 'xin-loi', emoji: '🥺', title: 'Xin lỗi', ask: 'Bé lỡ làm đổ tháp của bạn, bé nói gì nhỉ?', vn: 'Tớ xin lỗi bạn nhé!', en: "I'm sorry!", tip: 'Khi làm sai, bé nói xin lỗi và giúp bạn sửa lại nhé!',
+        good: { emoji: '🤝', text: 'Xin lỗi và xếp lại cùng bạn' }, bad: { emoji: '😝', text: 'Cười rồi bỏ chạy' } },
+      { num: 4, id: 'xin-phep', emoji: '🙋', title: 'Xin phép', ask: 'Bé muốn ra sân chơi, bé nói gì với mẹ nhỉ?', vn: 'Mẹ ơi, con xin phép ra sân chơi ạ!', en: 'May I go outside, please?', tip: 'Muốn đi đâu hay lấy đồ gì, bé hỏi người lớn trước nhé!',
+        good: { emoji: '🙋', text: 'Hỏi mẹ trước khi đi' }, bad: { emoji: '🏃', text: 'Tự chạy đi không nói' } },
+      { num: 5, id: 'chia-se', emoji: '🧸', title: 'Chia sẻ', ask: 'Bạn chưa có đồ chơi, bé làm gì nhỉ?', vn: 'Mình cùng chơi nhé!', en: "Let's play together!", tip: 'Chia đồ chơi cho bạn, hai bạn cùng vui!',
+        good: { emoji: '🤗', text: 'Rủ bạn cùng chơi' }, bad: { emoji: '😤', text: 'Giữ hết, không cho bạn' } },
+      { num: 6, id: 'xep-hang', emoji: '🛝', title: 'Xếp hàng', ask: 'Các bạn đang chờ chơi cầu trượt, bé làm gì nhỉ?', vn: 'Con xếp hàng chờ đến lượt!', en: 'I will wait for my turn!', tip: 'Ai đến trước chơi trước, bé kiên nhẫn chờ nhé!',
+        good: { emoji: '🧍', text: 'Đứng chờ đến lượt' }, bad: { emoji: '💨', text: 'Chen lên trước bạn' } },
+      { num: 7, id: 'moi-com', emoji: '🍚', title: 'Mời cơm', ask: 'Cả nhà ngồi vào mâm cơm, bé nói gì nhỉ?', vn: 'Con mời ông bà, bố mẹ ăn cơm ạ!', en: "Let's eat! Enjoy your meal!", tip: 'Trước khi ăn, bé mời người lớn ăn trước nhé!',
+        good: { emoji: '🙇', text: 'Mời cả nhà ăn cơm' }, bad: { emoji: '😋', text: 'Ăn ngay, không mời ai' } },
+      { num: 8, id: 'hai-tay', emoji: '🤲', title: 'Nhận bằng hai tay', ask: 'Bà đưa quà cho bé, bé nhận thế nào nhỉ?', vn: 'Con nhận bằng hai tay ạ!', en: 'I take it with both hands. Thank you!', tip: 'Đưa và nhận đồ với người lớn, bé dùng hai tay nhé!',
+        good: { emoji: '🤲', text: 'Đưa hai tay ra nhận' }, bad: { emoji: '🫳', text: 'Giật lấy bằng một tay' } },
+      { num: 9, id: 'giup-do', emoji: '💪', title: 'Giúp đỡ', ask: 'Mẹ đang xách nhiều đồ, bé làm gì nhỉ?', vn: 'Mẹ ơi, để con giúp mẹ!', en: 'Can I help you?', tip: 'Thấy ai cần giúp, bé hỏi và giúp một tay nhé!',
+        good: { emoji: '🛍️', text: 'Xách đỡ mẹ một túi nhỏ' }, bad: { emoji: '📺', text: 'Ngồi xem ti vi tiếp' } },
+      { num: 10, id: 'don-do-choi', emoji: '🧺', title: 'Dọn đồ chơi', ask: 'Chơi xong rồi, bé làm gì nhỉ?', vn: 'Con cất đồ chơi gọn gàng!', en: 'Time to tidy up!', tip: 'Chơi xong, bé cất đồ chơi vào hộp nhé!',
+        good: { emoji: '🧺', text: 'Cất đồ chơi vào hộp' }, bad: { emoji: '🌪️', text: 'Để đồ chơi bừa bộn' } },
+      { num: 11, id: 'noi-nho', emoji: '🤫', title: 'Nói nhỏ nhẹ', ask: 'Ở thư viện, bé nói thế nào nhỉ?', vn: 'Mình nói nhỏ thôi nhé!', en: "Let's use a quiet voice!", tip: 'Ở nơi đông người, bé nói nhỏ nhẹ, không hét to nhé!',
+        good: { emoji: '🤫', text: 'Thì thầm thật nhỏ' }, bad: { emoji: '📢', text: 'Hét thật to' } },
+      { num: 12, id: 'nhe-nhang', emoji: '🫶', title: 'Nhẹ nhàng với bạn', ask: 'Bé đang giận bạn, bé làm gì nhỉ?', vn: 'Mình nói chuyện, không đánh bạn!', en: 'Gentle hands, kind words!', tip: 'Khi giận, bé hít thở sâu rồi nói cho bạn biết nhé!',
+        good: { emoji: '🗣️', text: 'Nói cho bạn biết mình buồn' }, bad: { emoji: '👊', text: 'Đánh bạn' } },
+      { num: 13, id: 'da-vang', emoji: '👂', title: 'Dạ, vâng', ask: 'Mẹ gọi bé, bé trả lời thế nào nhỉ?', vn: 'Dạ, con đây ạ!', en: "Yes, Mommy! I'm here!", tip: 'Người lớn gọi, bé dạ thật ngoan và lại gần nhé!',
+        good: { emoji: '🙋', text: 'Dạ, con đây ạ' }, bad: { emoji: '🙉', text: 'Giả vờ không nghe' } },
+      { num: 14, id: 'tam-biet', emoji: '🏫', title: 'Tạm biệt', ask: 'Tan học, bé về nhà, bé nói gì với cô nhỉ?', vn: 'Con chào cô, con về ạ!', en: 'Goodbye, teacher! See you tomorrow!', tip: 'Đi đâu về đâu, bé nhớ chào mọi người nhé!',
+        good: { emoji: '👋', text: 'Vẫy tay chào cô' }, bad: { emoji: '🚪', text: 'Đi về luôn, không chào' } }
+    ];
+    const mState = { index: 0, done: new Set(), solved: false, flip: false };
+
+    function mannerImgUrl(m) {
+      return `${IMG_BASE}images/ung-xu/web/${String(m.num).padStart(2, '0')}-${m.id}.webp`;
+    }
+    function bigEmojiImg(emoji) {
+      return emojiCardImg(emoji);
+    }
+
+    function renderMannerPills() {
+      document.getElementById('manners-pills').innerHTML = MANNERS.map((m, i) =>
+        `<button type="button" data-manner="${i}" class="${i === mState.index ? 'active' : ''}${mState.done.has(m.id) ? ' done' : ''}" aria-label="${m.title}" title="${m.title}">${m.emoji}</button>`
+      ).join('');
+    }
+
+    function renderManners() {
+      const m = MANNERS[mState.index];
+      mState.solved = false;
+      mState.flip = Math.random() < 0.5;
+      renderMannerPills();
+      document.getElementById('manners-title').textContent = `Bài ${m.num}: ${m.title}`;
+      document.getElementById('manners-stars').textContent = `⭐ ${mState.done.size} / ${MANNERS.length}`;
+      const img = document.getElementById('manners-img');
+      img.onerror = () => { img.onerror = null; img.src = bigEmojiImg(m.emoji); };
+      img.src = mannerImgUrl(m);
+      img.alt = m.title;
+      document.getElementById('manners-ask').textContent = m.ask;
+      document.getElementById('manners-vn').textContent = m.vn;
+      document.getElementById('manners-en').textContent = m.en;
+      const opts = mState.flip ? [['bad', m.bad], ['good', m.good]] : [['good', m.good], ['bad', m.bad]];
+      document.getElementById('manners-choices').innerHTML = opts.map(([kind, o]) =>
+        `<button type="button" class="manners-choice" data-kind="${kind}"><span class="mc-emoji">${o.emoji}</span><span class="mc-text">${o.text}</span></button>`
+      ).join('');
+      const fb = document.getElementById('manners-feedback');
+      fb.className = 'quiz-feedback';
+      fb.textContent = '';
+    }
+
+    function mannersStep(dir) {
+      mState.index = (mState.index + dir + MANNERS.length) % MANNERS.length;
+      playPop();
+      renderManners();
+      const card = document.querySelector('#panel-manners .kid-card');
+      card.classList.remove('slide-next', 'slide-prev');
+      void card.offsetWidth;
+      card.classList.add(dir > 0 ? 'slide-next' : 'slide-prev');
+      speakText(MANNERS[mState.index].ask, 'vi-VN');
+    }
+
+    function speakMannerPhrase(m) {
+      speakText(m.vn, 'vi-VN', { onEnd: () => setTimeout(() => speakText(m.en, 'en-US'), 240) });
+    }
+
+    function handleMannerChoice(btn) {
+      if (mState.solved) return;
+      const m = MANNERS[mState.index];
+      const fb = document.getElementById('manners-feedback');
+      if (btn.dataset.kind === 'good') {
+        mState.solved = true;
+        mState.done.add(m.id);
+        btn.classList.add('correct');
+        playWinChime();
+        launchConfetti();
+        const praise = `Giỏi quá! ${m.tip}`;
+        speakText(praise, 'vi-VN');
+        fb.className = 'quiz-feedback good';
+        fb.innerHTML = `<span>🎉 ${praise}</span><button id="manners-next-btn" class="btn-speak btn-leaf" style="padding:10px 22px;" type="button">Bài tiếp theo ➡️</button>`;
+        document.getElementById('manners-next-btn').addEventListener('click', () => mannersStep(1));
+        document.getElementById('manners-stars').textContent = `⭐ ${mState.done.size} / ${MANNERS.length}`;
+        renderMannerPills();
+      } else {
+        btn.classList.add('wrong');
+        playTryAgainSound();
+        setTimeout(() => btn.classList.remove('wrong'), 480);
+        const hint = 'Ồ, làm vậy bạn sẽ buồn đấy! Bé chọn lại nhé!';
+        speakText(hint, 'vi-VN');
+        fb.className = 'quiz-feedback try-again';
+        fb.textContent = `💡 ${hint}`;
+      }
+    }
+
+    function bindMannersEvents() {
+      document.getElementById('manners-pills').addEventListener('click', (e) => {
+        const b = e.target.closest('[data-manner]');
+        if (!b) return;
+        mState.index = Number(b.dataset.manner);
+        playPop();
+        renderManners();
+        speakText(MANNERS[mState.index].ask, 'vi-VN');
+      });
+      document.getElementById('manners-prev').addEventListener('click', () => mannersStep(-1));
+      document.getElementById('manners-next').addEventListener('click', () => mannersStep(1));
+      document.getElementById('manners-frame').addEventListener('click', () => speakText(MANNERS[mState.index].ask, 'vi-VN', { studioPulse: false }));
+      document.getElementById('manners-ask-btn').addEventListener('click', () => speakText(MANNERS[mState.index].ask, 'vi-VN'));
+      document.getElementById('manners-say-vn').addEventListener('click', () => speakText(MANNERS[mState.index].vn, 'vi-VN'));
+      document.getElementById('manners-say-en').addEventListener('click', () => speakText(MANNERS[mState.index].en, 'en-US'));
+      document.getElementById('manners-choices').addEventListener('click', (e) => {
+        const b = e.target.closest('.manners-choice');
+        if (b) handleMannerChoice(b);
+      });
+      document.addEventListener('keydown', (e) => {
+        if (state.activeTab !== 'manners') return;
+        if (e.key === 'ArrowRight') mannersStep(1);
+        else if (e.key === 'ArrowLeft') mannersStep(-1);
+      });
+    }
+
     function switchTab(tabName) {
       state.activeTab = tabName;
       document.querySelectorAll('.nav-tab').forEach(b => b.classList.toggle('active', b.dataset.tab === tabName));
       document.querySelectorAll('.view-panel').forEach(p => p.classList.toggle('active', p.id === `panel-${tabName}`));
       if (tabName === 'studio') renderStudio();
+      else if (tabName === 'manners') renderManners();
       else if (tabName === 'quiz') {
         if (!state.quizTarget) startQuizRound(true);
         else hydrateExternalImages(state.quizOptions.map(d => d.id));
@@ -2647,6 +2857,7 @@ function renderDino3DSVG(id, spec) {
     renderExploreGrid();
     renderStudio();
     bindEvents();
+    bindMannersEvents();
     loadVoices();
     if ('speechSynthesis' in window) window.speechSynthesis.onvoiceschanged = loadVoices;
   </script>
