@@ -997,6 +997,314 @@
       .quiz-grid { gap: 10px; }
       .quiz-option { padding: 8px; }
     }
+
+    /* =========================================================
+       SÁCH CHO BÉ: mỗi mục là một cuốn sách mở trên bàn gỗ
+       ========================================================= */
+    :root {
+      --paper: #FFFCF3;
+      --paper-edge: #EFE4CB;
+      --paper-line: #E9DDC2;
+      --desk: #E8D2B0;
+      --cover: #2E7D4F;
+      --cover-dark: #1F5C39;
+    }
+    html, body {
+      background-color: var(--desk);
+      background-image:
+        repeating-linear-gradient(92deg, rgba(160, 110, 60, 0.05) 0 2px, transparent 2px 38px),
+        repeating-linear-gradient(88deg, rgba(255, 255, 255, 0.10) 0 1px, transparent 1px 23px),
+        linear-gradient(180deg, #EEDCBE 0%, #E3C9A2 100%);
+      background-attachment: fixed;
+    }
+    .site-header { background: rgba(255, 250, 238, 0.96); border-bottom: 3px solid #D9BF95; }
+    .site-footer { border-top-color: #D9BF95; color: #6B5636; }
+    .main { padding-top: 22px; }
+    #panel-explore { --cover: #2E7D4F; --cover-dark: #1F5C39; }
+    #panel-studio  { --cover: #2F6DB5; --cover-dark: #22518A; }
+    #panel-quiz    { --cover: #D9822B; --cover-dark: #A85F16; }
+    #panel-manners { --cover: #C2506B; --cover-dark: #943650; }
+
+    /* --- Cuốn sách --- */
+    .book {
+      position: relative;
+      background: var(--cover);
+      background-image: linear-gradient(135deg, rgba(255,255,255,0.10), rgba(0,0,0,0.10));
+      border-radius: 22px;
+      padding: 16px 18px 18px;
+      box-shadow: 0 4px 0 var(--cover-dark), 0 22px 44px rgba(70, 45, 15, 0.30);
+      perspective: 2400px;
+      touch-action: pan-y;
+      user-select: none; -webkit-user-select: none;
+    }
+    .book img { -webkit-user-drag: none; }
+    .book-pages {
+      position: relative;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+    }
+    /* gáy sách ở giữa */
+    .book-pages::after {
+      content: "";
+      position: absolute; top: 0; bottom: 0; left: 50%;
+      width: 56px; transform: translateX(-50%);
+      background: linear-gradient(90deg, transparent 0%, rgba(90, 60, 20, 0.10) 38%, rgba(90, 60, 20, 0.28) 50%, rgba(90, 60, 20, 0.10) 62%, transparent 100%);
+      pointer-events: none; z-index: 3;
+    }
+    .book-page {
+      position: relative;
+      min-width: 0;
+      background-color: var(--paper);
+      padding: 18px 26px 78px;
+      display: flex; flex-direction: column; gap: 14px;
+    }
+    .book-page.left {
+      border-radius: 12px 3px 3px 12px;
+      background-image: linear-gradient(270deg, rgba(120, 85, 30, 0.10), transparent 70px);
+      box-shadow: -2px 2px 0 #F4EBD8, -4px 4px 0 var(--paper-edge), -6px 6px 0 #DCCBA8;
+    }
+    .book-page.right {
+      border-radius: 3px 12px 12px 3px;
+      background-image: linear-gradient(90deg, rgba(120, 85, 30, 0.10), transparent 70px);
+      box-shadow: 2px 2px 0 #F4EBD8, 4px 4px 0 var(--paper-edge), 6px 6px 0 #DCCBA8;
+    }
+    /* dòng tiêu đề nhỏ đầu trang, như sách thật */
+    .page-head {
+      text-align: center;
+      font-size: 0.86rem; font-weight: 800; letter-spacing: 0.03em;
+      color: #8B7A5C;
+      padding-bottom: 8px;
+      border-bottom: 2px dotted var(--paper-line);
+      min-height: 1.6em;
+      white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+    }
+    .book-page.right .page-head { font-style: italic; }
+    /* số trang ở chân trang */
+    .page-num {
+      position: absolute; left: 50%; bottom: 22px; transform: translateX(-50%);
+      min-width: 44px; height: 44px; padding: 0 10px;
+      display: grid; place-items: center;
+      border-radius: 999px;
+      border: 2px solid var(--paper-line);
+      background: #FFF8E6;
+      font-size: 1.15rem; font-weight: 900; color: #8B6A2E;
+    }
+    .page-hint { margin: 0; text-align: center; font-weight: 800; color: #9A8866; font-size: 0.95rem; }
+    .page-empty { margin: 30px 0; text-align: center; font-weight: 800; color: #9A8866; }
+
+    /* --- Góc trang để lật (bé chạm vào góc giấy như sách thật) --- */
+    .page-turn {
+      position: absolute; bottom: 18px; z-index: 6;
+      width: 92px; height: 92px; padding: 0;
+      background: transparent;
+      filter: drop-shadow(-3px -3px 4px rgba(80, 55, 20, 0.18));
+      transition: transform 0.15s ease;
+    }
+    .page-turn::before {
+      content: ""; position: absolute; inset: 0;
+      background: linear-gradient(315deg, var(--cover) 0 49%, #E4D3AE 50%, #F7EEDA 78%, #FFF9EA 100%);
+      border-top-left-radius: 14px;
+    }
+    .page-turn.next { right: 18px; transform-origin: 100% 100%; }
+    .page-turn.prev { left: 18px; transform-origin: 0 100%; filter: drop-shadow(3px -3px 4px rgba(80, 55, 20, 0.18)); }
+    .page-turn.prev::before {
+      background: linear-gradient(45deg, var(--cover) 0 49%, #E4D3AE 50%, #F7EEDA 78%, #FFF9EA 100%);
+      border-top-left-radius: 0; border-top-right-radius: 14px;
+    }
+    .page-turn span {
+      position: absolute; top: 8px; width: 50px; height: 50px;
+      border-radius: 50%;
+      background: var(--cover); color: #fff;
+      display: grid; place-items: center;
+      font-size: 1.45rem; line-height: 1;
+      box-shadow: 0 4px 0 var(--cover-dark);
+    }
+    .page-turn.next span { left: 8px; padding-left: 4px; }
+    .page-turn.prev span { right: 8px; padding-right: 4px; }
+    .page-turn:hover { transform: scale(1.08); }
+    .page-turn:active span { transform: translateY(3px); box-shadow: 0 1px 0 var(--cover-dark); }
+    .page-turn:disabled { visibility: hidden; }
+    .page-turn.next:not(:disabled) { animation: cornerWiggle 4s ease-in-out 1.5s infinite; }
+    @keyframes cornerWiggle {
+      0%, 86%, 100% { transform: none; }
+      90% { transform: rotate(-7deg) scale(1.06); }
+      95% { transform: rotate(3deg); }
+    }
+
+    /* --- Hiệu ứng lật giấy --- */
+    .flip-sheet, .flip-under { position: absolute; z-index: 5; pointer-events: none; }
+    .flip-under { z-index: 4; }
+    .flip-under > .book-page, .flip-face > .book-page, .flip-face > .book-pages { width: 100%; height: 100%; margin: 0; }
+    .flip-under > .book-page.left, .flip-under > .book-page.right { box-shadow: none; }
+    .flip-sheet { transform-style: preserve-3d; }
+    .flip-face {
+      position: absolute; inset: 0; overflow: hidden;
+      backface-visibility: hidden; -webkit-backface-visibility: hidden;
+    }
+    .flip-face.rear { transform: rotateY(180deg); }
+    .flip-face::after {
+      content: ""; position: absolute; inset: 0; pointer-events: none;
+      background: linear-gradient(90deg, rgba(60, 40, 10, 0.0), rgba(60, 40, 10, 0.18));
+      opacity: 0; animation: flipShade 0.7s ease-in-out forwards;
+    }
+    @keyframes flipShade { 50% { opacity: 1; } 100% { opacity: 0; } }
+    .flip-sheet.fwd { transform-origin: 0 50%; animation: flipFwd 0.7s cubic-bezier(0.45, 0.05, 0.35, 1) forwards; }
+    .flip-sheet.bwd { transform-origin: 100% 50%; animation: flipBwd 0.7s cubic-bezier(0.45, 0.05, 0.35, 1) forwards; }
+    @keyframes flipFwd { from { transform: rotateY(0deg); } to { transform: rotateY(-180deg); } }
+    @keyframes flipBwd { from { transform: rotateY(0deg); } to { transform: rotateY(180deg); } }
+    .flip-sheet.m-fwd { transform-origin: 0 50%; animation: flipMFwd 0.55s ease-in forwards; }
+    .flip-sheet.m-bwd { transform-origin: 100% 50%; animation: flipMBwd 0.55s ease-in forwards; }
+    @keyframes flipMFwd { from { transform: rotateY(0); opacity: 1; } 80% { opacity: 1; } to { transform: rotateY(-100deg); opacity: 0; } }
+    @keyframes flipMBwd { from { transform: rotateY(0); opacity: 1; } 80% { opacity: 1; } to { transform: rotateY(100deg); opacity: 0; } }
+
+    /* --- Mục lục (thanh bên) --- */
+    .sidebar { background: var(--paper); border-right: 6px solid #2E7D4F; }
+    .sidebar-head strong { font-size: 1.2rem; }
+    .nav-tab { position: relative; padding-left: 18px; background: #FFF6E2; }
+    .nav-tab::before {
+      content: ""; position: absolute; left: 0; top: 8px; bottom: 8px; width: 6px; border-radius: 0 6px 6px 0;
+      background: var(--tab-c, #2E7D4F);
+    }
+    #tab-explore { --tab-c: #2E7D4F; }
+    #tab-studio  { --tab-c: #2F6DB5; }
+    #tab-quiz    { --tab-c: #D9822B; }
+    #tab-manners { --tab-c: #C2506B; }
+    .nav-tab.active { background: var(--tab-c); box-shadow: 0 3px 0 rgba(0,0,0,0.18); }
+    .nav-tab.active::before { background: #fff; opacity: 0.7; }
+    .side-ch { position: relative; }
+    .side-ch::after {
+      content: ""; flex: 1; align-self: flex-end; margin: 0 2px 6px 6px;
+      border-bottom: 2px dotted #D8C8A6;
+    }
+
+    /* --- Khám phá: bảng tên + tab chương gắn trên sách --- */
+    .hero {
+      position: relative;
+      background: var(--paper);
+      border: 2px solid #E2D1AE;
+      box-shadow: 0 10px 22px rgba(80, 55, 20, 0.12);
+    }
+    .hero::before {
+      content: ""; position: absolute; top: -11px; left: 50%; width: 120px; height: 24px;
+      transform: translateX(-50%) rotate(-2deg);
+      background: rgba(244, 166, 35, 0.55);
+      border-radius: 3px;
+    }
+    .explore-toolbar { margin-bottom: 0; }
+    .search-row { order: -1; }
+    .chapter-strip {
+      padding: 6px 18px 0; gap: 4px; align-items: flex-end;
+      scrollbar-width: none;
+    }
+    .chapter-strip::-webkit-scrollbar { display: none; }
+    .chapter-strip .filter-pill {
+      border-radius: 14px 14px 0 0;
+      border: none;
+      background: #FFF3D9;
+      color: #6B5636;
+      padding: 9px 15px 8px;
+      box-shadow: inset 0 -3px 0 rgba(120, 85, 30, 0.08);
+    }
+    .chapter-strip .filter-pill:hover { background: #FFFBEF; color: var(--ink); }
+    .chapter-strip .filter-pill.active {
+      background: var(--cover); color: #fff;
+      padding-top: 13px; padding-bottom: 10px;
+      box-shadow: none;
+    }
+    .explore-book .page-cards {
+      display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px;
+      align-content: start;
+    }
+    .explore-book .dino-card { border-radius: 18px; box-shadow: 0 6px 14px rgba(70, 50, 20, 0.08); }
+    .explore-book .audio-row { grid-template-columns: 1fr; gap: 6px; }
+    .pager-btn { background: var(--paper); }
+    .pager-info { color: #5E4A2C; }
+
+    /* --- Tab chương / bài học dạng tab giấy gắn trên mép sách --- */
+    #panel-studio .kid-chapters, #panel-manners .kid-chapters {
+      justify-content: center; align-items: flex-end;
+      gap: 4px; margin-bottom: 0; padding: 0 18px;
+    }
+    #panel-studio .kid-chapters button, #panel-manners .kid-chapters button {
+      width: 58px; height: 52px;
+      border-radius: 16px 16px 0 0;
+      border: none; box-shadow: inset 0 -3px 0 rgba(120, 85, 30, 0.08);
+      background: #FFF3D9;
+      font-size: 1.7rem;
+      transition: height 0.15s ease;
+    }
+    #panel-studio .kid-chapters button.active, #panel-manners .kid-chapters button.active {
+      transform: none; height: 62px;
+      background: var(--cover); box-shadow: none;
+    }
+    #panel-manners .kid-chapters button.done { box-shadow: inset 0 -4px 0 var(--sun); }
+
+    /* --- Tập đọc: trái là tranh, phải là chữ --- */
+    .studio-book .studio-frame, .manners-book .studio-frame {
+      width: 100%; max-width: 470px; margin: 0 auto;
+      border-radius: 14px;
+      border: 8px solid #fff;
+      box-shadow: 0 6px 16px rgba(70, 50, 20, 0.16);
+      transform: rotate(-1deg);
+    }
+    .studio-book .book-page.right .kid-words { margin-top: auto; }
+    .studio-book .book-page.right .page-hint { margin-bottom: auto; }
+    .studio-book .kid-words, .manners-book .kid-words { grid-template-columns: 1fr; gap: 18px; }
+    .studio-book .read-big-btn { min-height: 120px; }
+    .studio-book .read-name { font-size: clamp(1.6rem, 3.4vw, 2.6rem); }
+    .studio-book .read-big-btn.vn .read-name { color: var(--vn-dark); }
+    .studio-book .read-big-btn.en .read-name { color: var(--en-dark); }
+
+    /* --- Ứng xử --- */
+    .manners-book .studio-frame { max-width: 340px; }
+    .manners-book .manners-title { color: var(--cover-dark); }
+    .manners-book .kid-words .read-big-btn { min-height: 84px; }
+
+    /* --- Đố vui: một trang giấy trong bìa cam --- */
+    .book-single {
+      background: var(--paper);
+      border: 16px solid var(--cover);
+      border-radius: 22px;
+      padding: 22px;
+      box-shadow: 0 4px 0 var(--cover-dark), 0 22px 44px rgba(70, 45, 15, 0.30);
+    }
+    .book-single .quiz-prompt-card { background: #FFF8E6; box-shadow: none; }
+
+    /* --- Điện thoại / máy tính bảng: sách gập lại, các trang xếp dọc --- */
+    @media (max-width: 860px) {
+      .book { padding: 10px 10px 12px; border-radius: 18px; }
+      .book-pages { grid-template-columns: 1fr; gap: 10px; }
+      .book-pages::after { display: none; }
+      .book-page { padding: 12px 14px 20px; gap: 12px; }
+      .book-page.left, .book-page.right {
+        border-radius: 10px; background-image: none;
+        box-shadow: 3px 3px 0 var(--paper-edge), 5px 5px 0 #DCCBA8;
+      }
+      .book-page.right { padding-bottom: 96px; }
+      .book-page.left .page-num { display: none; }
+      .page-num { bottom: 30px; height: 40px; min-width: 40px; font-size: 1.05rem; }
+      .page-turn { width: 84px; height: 84px; bottom: 12px; }
+      .page-turn.next { right: 10px; }
+      .page-turn.prev { left: 10px; }
+      .book-single { border-width: 10px; padding: 14px; }
+      .studio-book .read-big-btn { min-height: 74px; }
+      .studio-book .studio-frame { max-width: 360px; }
+      .studio-book .book-page.right { gap: 10px; }
+      #panel-studio .kid-chapters, #panel-manners .kid-chapters {
+        flex-wrap: nowrap; justify-content: flex-start; overflow-x: auto;
+        padding: 6px 10px 0; scrollbar-width: none;
+      }
+      #panel-studio .kid-chapters::-webkit-scrollbar, #panel-manners .kid-chapters::-webkit-scrollbar { display: none; }
+      #panel-studio .kid-chapters button, #panel-manners .kid-chapters button { flex: 0 0 auto; width: 50px; height: 46px; font-size: 1.4rem; }
+      #panel-studio .kid-chapters button.active, #panel-manners .kid-chapters button.active { height: 54px; }
+    }
+    @media (max-width: 640px) {
+      .explore-book .page-cards { gap: 10px; }
+      .page-head { font-size: 0.78rem; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .page-turn.next:not(:disabled) { animation: none; }
+    }
   </style>
 </head>
 <body>
@@ -1033,7 +1341,7 @@
   <div id="sidebar-backdrop" class="sidebar-backdrop" aria-hidden="true"></div>
   <aside id="sidebar" class="sidebar" aria-label="Menu">
     <div class="sidebar-head">
-      <strong>📚 Menu của bé</strong>
+      <strong>📚 Mục lục</strong>
       <button id="sidebar-close" class="sidebar-close" type="button" aria-label="Đóng menu">✕</button>
     </div>
     <nav class="nav-tabs" aria-label="Chế độ học">
@@ -1072,7 +1380,7 @@
         </div>
       </div>
 
-      <div id="dino-grid" class="dino-grid"></div>
+      <div id="dino-grid" class="book explore-book"></div>
       <div id="pager" class="pager"></div>
     </section>
 
@@ -1080,29 +1388,37 @@
     <section id="panel-studio" class="view-panel" aria-labelledby="tab-studio">
       <div id="studio-chapter-pills" class="kid-chapters" role="group" aria-label="Chọn chủ đề"></div>
 
-      <div class="studio-card kid-card">
-        <div class="kid-stage">
-          <button id="studio-prev" class="nav-arrow" type="button" aria-label="Bạn trước">◀</button>
-          <div id="studio-frame" class="studio-frame" role="button" tabindex="0" title="Chạm để nghe">
-            <img id="studio-img" src="" alt="" />
+      <div class="book studio-book">
+        <div class="book-pages">
+          <div class="book-page left">
+            <div class="page-head" id="studio-head-l"></div>
+            <div id="studio-frame" class="studio-frame" role="button" tabindex="0" title="Chạm để nghe">
+              <img id="studio-img" src="" alt="" />
+            </div>
+            <div class="page-num" id="studio-num-l"></div>
           </div>
-          <button id="studio-next" class="nav-arrow" type="button" aria-label="Bạn tiếp theo">▶</button>
+          <div class="book-page right">
+            <div class="page-head" id="studio-head-r"></div>
+            <div class="kid-words">
+              <button id="studio-say-vn" class="read-big-btn vn" type="button">
+                <span class="read-icon" aria-hidden="true">🔊</span><span id="studio-vn-name" class="read-name"></span>
+              </button>
+              <button id="studio-say-en" class="read-big-btn en" type="button">
+                <span class="read-icon" aria-hidden="true">🔊</span><span id="studio-en-name" class="read-name"></span>
+              </button>
+            </div>
+            <p class="page-hint">👆 Bé chạm vào chữ để nghe đọc nhé!</p>
+            <div class="page-num" id="studio-num-r"></div>
+          </div>
         </div>
-
-        <div class="kid-words">
-          <button id="studio-say-vn" class="read-big-btn vn" type="button">
-            <span class="read-icon" aria-hidden="true">🔊</span><span id="studio-vn-name" class="read-name"></span>
-          </button>
-          <button id="studio-say-en" class="read-big-btn en" type="button">
-            <span class="read-icon" aria-hidden="true">🔊</span><span id="studio-en-name" class="read-name"></span>
-          </button>
-        </div>
+        <button id="studio-prev" class="page-turn prev" type="button" aria-label="Lật về trang trước"><span aria-hidden="true">◀</span></button>
+        <button id="studio-next" class="page-turn next" type="button" aria-label="Lật sang trang sau"><span aria-hidden="true">▶</span></button>
       </div>
     </section>
 
     <!-- TAB 3: QUIZ -->
     <section id="panel-quiz" class="view-panel" aria-labelledby="tab-quiz">
-      <div class="quiz-shell">
+      <div class="quiz-shell book-single">
         <div class="quiz-controls">
           <div class="quiz-mode-pills">
             <button class="filter-pill active" type="button" data-qmode="vi">🇻🇳 Tiếng Việt</button>
@@ -1131,35 +1447,40 @@
     <section id="panel-manners" class="view-panel" aria-labelledby="tab-manners">
       <div id="manners-pills" class="kid-chapters manners-pills" role="group" aria-label="Chọn bài học ứng xử"></div>
 
-      <div class="studio-card kid-card manners-card">
-        <div class="manners-head">
-          <h2 id="manners-title" class="manners-title"></h2>
-          <span id="manners-stars" class="progress-pill"></span>
-        </div>
-        <div class="kid-stage">
-          <button id="manners-prev" class="nav-arrow" type="button" aria-label="Bài trước">◀</button>
-          <div id="manners-frame" class="studio-frame" role="button" tabindex="0" title="Chạm để nghe">
-            <img id="manners-img" src="" alt="" />
+      <div class="book manners-book">
+        <div class="book-pages">
+          <div class="book-page left">
+            <div class="page-head">🤗 Bé học ứng xử</div>
+            <div class="manners-head">
+              <h2 id="manners-title" class="manners-title"></h2>
+              <span id="manners-stars" class="progress-pill"></span>
+            </div>
+            <div id="manners-frame" class="studio-frame" role="button" tabindex="0" title="Chạm để nghe">
+              <img id="manners-img" src="" alt="" />
+            </div>
+            <button id="manners-ask-btn" class="manners-ask" type="button">
+              <span aria-hidden="true">💭</span><span id="manners-ask"></span>
+            </button>
+            <div class="page-num" id="manners-num-l"></div>
           </div>
-          <button id="manners-next" class="nav-arrow" type="button" aria-label="Bài tiếp theo">▶</button>
+          <div class="book-page right">
+            <div class="page-head">Good manners</div>
+            <div class="kid-words">
+              <button id="manners-say-vn" class="read-big-btn vn" type="button">
+                <span class="read-icon" aria-hidden="true">🔊</span><span id="manners-vn" class="read-name"></span>
+              </button>
+              <button id="manners-say-en" class="read-big-btn en" type="button">
+                <span class="read-icon" aria-hidden="true">🔊</span><span id="manners-en" class="read-name"></span>
+              </button>
+            </div>
+            <p class="manners-q">👀 Bạn nào ngoan? Bé chạm vào nhé!</p>
+            <div id="manners-choices" class="manners-choices"></div>
+            <div id="manners-feedback" class="quiz-feedback" aria-live="polite"></div>
+            <div class="page-num" id="manners-num-r"></div>
+          </div>
         </div>
-
-        <button id="manners-ask-btn" class="manners-ask" type="button">
-          <span aria-hidden="true">💭</span><span id="manners-ask"></span>
-        </button>
-
-        <div class="kid-words">
-          <button id="manners-say-vn" class="read-big-btn vn" type="button">
-            <span class="read-icon" aria-hidden="true">🔊</span><span id="manners-vn" class="read-name"></span>
-          </button>
-          <button id="manners-say-en" class="read-big-btn en" type="button">
-            <span class="read-icon" aria-hidden="true">🔊</span><span id="manners-en" class="read-name"></span>
-          </button>
-        </div>
-
-        <p class="manners-q">👀 Bạn nào ngoan? Bé chạm vào nhé!</p>
-        <div id="manners-choices" class="manners-choices"></div>
-        <div id="manners-feedback" class="quiz-feedback" aria-live="polite"></div>
+        <button id="manners-prev" class="page-turn prev" type="button" aria-label="Lật về bài trước"><span aria-hidden="true">◀</span></button>
+        <button id="manners-next" class="page-turn next" type="button" aria-label="Lật sang bài sau"><span aria-hidden="true">▶</span></button>
       </div>
     </section>
   </main>
@@ -2352,10 +2673,128 @@ function renderDino3DSVG(id, spec) {
       ].join('');
     }
 
+    // ===== SÁCH: lật trang, vuốt, tiếng giấy =====
+    function escapeHtmlText(t) {
+      return String(t).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+    }
+
+    function playPageTurn() {
+      const ctx = getAudioCtx();
+      if (!ctx) return;
+      try {
+        const dur = 0.32;
+        const buf = ctx.createBuffer(1, Math.floor(ctx.sampleRate * dur), ctx.sampleRate);
+        const data = buf.getChannelData(0);
+        for (let i = 0; i < data.length; i++) {
+          const t = i / data.length;
+          data[i] = (Math.random() * 2 - 1) * Math.pow(Math.sin(Math.PI * t), 1.6) * (0.6 + 0.4 * Math.sin(t * 40));
+        }
+        const src = ctx.createBufferSource();
+        src.buffer = buf;
+        const filter = ctx.createBiquadFilter();
+        filter.type = 'bandpass';
+        filter.Q.value = 0.7;
+        filter.frequency.setValueAtTime(2600, ctx.currentTime);
+        filter.frequency.exponentialRampToValueAtTime(900, ctx.currentTime + dur);
+        const gain = ctx.createGain();
+        gain.gain.value = 0.22;
+        src.connect(filter); filter.connect(gain); gain.connect(ctx.destination);
+        src.start();
+      } catch (err) { playPop(); }
+    }
+
+    // Lật trang: chụp trang cũ, vẽ nội dung mới, rồi cho tờ giấy cũ lật qua gáy sách
+    function turnPage(book, dir, render) {
+      if (!book) { render(); return; }
+      book.querySelectorAll('.flip-sheet, .flip-under').forEach(n => n.remove());
+      const pages = book.querySelector('.book-pages');
+      const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (reduce || !pages || !book.offsetParent) { render(); return; }
+      const inertClone = (el) => {
+        const c = el.cloneNode(true);
+        c.removeAttribute('id');
+        c.querySelectorAll('[id]').forEach(n => n.removeAttribute('id'));
+        return c;
+      };
+      const place = (node, el) => {
+        node.style.left = el.offsetLeft + 'px';
+        node.style.top = el.offsetTop + 'px';
+        node.style.width = el.offsetWidth + 'px';
+        node.style.height = el.offsetHeight + 'px';
+        node.setAttribute('aria-hidden', 'true');
+        node.inert = true;
+        return node;
+      };
+      const face = (content, rear) => {
+        const f = document.createElement('div');
+        f.className = 'flip-face' + (rear ? ' rear' : '');
+        f.appendChild(content);
+        return f;
+      };
+      const finish = (...nodes) => {
+        const done = () => nodes.forEach(n => n.remove());
+        nodes[0].addEventListener('animationend', done, { once: true });
+        setTimeout(done, 1200);
+      };
+      const spread = window.matchMedia('(min-width: 861px)').matches;
+      if (spread) {
+        const L = pages.querySelector('.book-page.left');
+        const R = pages.querySelector('.book-page.right');
+        const from = dir > 0 ? R : L;
+        const covered = dir > 0 ? L : R;
+        const sheet = place(document.createElement('div'), from);
+        const under = place(document.createElement('div'), covered);
+        sheet.className = 'flip-sheet ' + (dir > 0 ? 'fwd' : 'bwd');
+        under.className = 'flip-under';
+        sheet.appendChild(face(inertClone(from), false));
+        under.appendChild(inertClone(covered));
+        render();
+        const newPages = book.querySelector('.book-pages');
+        const landing = newPages.querySelector(dir > 0 ? '.book-page.left' : '.book-page.right');
+        sheet.appendChild(face(inertClone(landing), true));
+        book.append(under, sheet);
+        finish(sheet, under);
+      } else {
+        const sheet = place(document.createElement('div'), pages);
+        sheet.className = 'flip-sheet ' + (dir > 0 ? 'm-fwd' : 'm-bwd');
+        sheet.appendChild(face(inertClone(pages), false));
+        render();
+        book.append(sheet);
+        finish(sheet);
+      }
+    }
+
+    // Vuốt ngang trên sách để lật trang (không tính là bấm)
+    function addSwipe(el, step) {
+      if (!el) return;
+      let sx = 0, sy = 0, tracking = false, swiped = false;
+      el.addEventListener('pointerdown', (e) => { sx = e.clientX; sy = e.clientY; tracking = true; swiped = false; });
+      el.addEventListener('pointerup', (e) => {
+        if (!tracking) return;
+        tracking = false;
+        const dx = e.clientX - sx, dy = e.clientY - sy;
+        if (Math.abs(dx) > 60 && Math.abs(dx) > Math.abs(dy) * 1.4) { swiped = true; step(dx < 0 ? 1 : -1); }
+      });
+      el.addEventListener('pointercancel', () => { tracking = false; });
+      el.addEventListener('click', (e) => { if (swiped) { e.stopPropagation(); e.preventDefault(); swiped = false; } }, true);
+    }
+
+    function goExplorePage(page) {
+      if (!page || page === state.page) return;
+      const dir = page > state.page ? 1 : -1;
+      const book = document.getElementById('dino-grid');
+      playPageTurn();
+      turnPage(book, dir, () => { state.page = page; renderExploreGrid(); });
+      const top = book.getBoundingClientRect().top;
+      if (top < 0 || top > window.innerHeight * 0.6) {
+        window.scrollTo({ top: Math.max(0, window.scrollY + top - 140), behavior: 'smooth' });
+      }
+    }
+
     // TAB 1: RENDER EXPLORE GRID + PAGINATION
     function renderExploreGrid() {
       const all = getFilteredDinos();
-      const perPage = state.chapter === 'all' && !state.search.trim() ? 12 : 20;
+      const perPage = 8; // 1 lần mở sách = 2 trang × 4 bạn
       const totalPages = Math.max(1, Math.ceil(all.length / perPage));
       if (state.page > totalPages) state.page = totalPages;
       const start = (state.page - 1) * perPage;
@@ -2367,7 +2806,7 @@ function renderDino3DSVG(id, spec) {
         : 'Không tìm thấy bạn nào khớp từ khóa.';
 
       const grid = document.getElementById('dino-grid');
-      grid.innerHTML = slice.map((d) => {
+      const cardHtml = (d) => {
         const idx = DINOS.findIndex(x => x.id === d.id);
         const learned = state.learnedIds.has(d.id) ? ' learned' : '';
         return `
@@ -2395,7 +2834,23 @@ function renderDino3DSVG(id, spec) {
             </div>
           </article>
         `;
-      }).join('');
+      };
+      const half = Math.ceil(perPage / 2);
+      const ch = CHAPTERS.find(c => c.id === state.chapter);
+      const q = state.search.trim();
+      const headL = q ? `🔍 Bé tìm: “${escapeHtmlText(q)}”` : ch ? `${ch.icon} Chương ${ch.num}: ${ch.titleVn}` : '🌍 Tất cả các bạn';
+      const headR = q ? 'Search' : ch ? ch.titleEn : 'All friends';
+      const pL = state.page * 2 - 1, pR = state.page * 2;
+      const pageHtml = (side, items, head, num) => `
+          <div class="book-page ${side}">
+            <div class="page-head">${head}</div>
+            <div class="page-cards">${items.map(cardHtml).join('') || (side === 'left' ? '<p class="page-empty">🙈 Không có bạn nào ở trang này</p>' : '')}</div>
+            <div class="page-num">${num}</div>
+          </div>`;
+      grid.innerHTML = `
+        <div class="book-pages">${pageHtml('left', slice.slice(0, half), headL, pL)}${pageHtml('right', slice.slice(half), headR, pR)}</div>
+        <button class="page-turn prev" type="button" data-page="${state.page - 1}" ${state.page <= 1 ? 'disabled' : ''} aria-label="Lật về trang trước"><span aria-hidden="true">◀</span></button>
+        <button class="page-turn next" type="button" data-page="${state.page + 1}" ${state.page >= totalPages ? 'disabled' : ''} aria-label="Lật sang trang sau"><span aria-hidden="true">▶</span></button>`;
 
       const pager = document.getElementById('pager');
       if (totalPages <= 1) {
@@ -2403,7 +2858,7 @@ function renderDino3DSVG(id, spec) {
       } else {
         pager.innerHTML = `
           <button class="pager-btn" type="button" data-page="${state.page - 1}" ${state.page <= 1 ? 'disabled' : ''}>⬅️ Trang trước</button>
-          <span class="pager-info">Trang ${state.page} / ${totalPages}</span>
+          <span class="pager-info">📖 Trang ${pL}–${pR} / ${totalPages * 2}</span>
           <button class="pager-btn" type="button" data-page="${state.page + 1}" ${state.page >= totalPages ? 'disabled' : ''}>Trang sau ➡️</button>
         `;
       }
@@ -2420,6 +2875,12 @@ function renderDino3DSVG(id, spec) {
       document.getElementById('studio-vn-name').textContent = dino.vnName;
       document.getElementById('studio-en-name').textContent = dino.enName;
       const chDinos = DINOS.map((d, idx) => ({ d, idx })).filter(x => x.d.chapter === dino.chapter);
+      const ch = CHAPTERS.find(c => c.id === dino.chapter);
+      const pos = chDinos.findIndex(x => x.idx === state.studioIndex);
+      document.getElementById('studio-head-l').textContent = ch ? `${ch.icon} Chương ${ch.num}: ${ch.titleVn}` : '';
+      document.getElementById('studio-head-r').textContent = ch ? ch.titleEn : '';
+      document.getElementById('studio-num-l').textContent = pos * 2 + 1;
+      document.getElementById('studio-num-r').textContent = pos * 2 + 2;
 
       if (!SITE_CONFIG.singleChapter) {
         document.querySelectorAll('[data-studio-ch]').forEach(btn => {
@@ -2623,6 +3084,8 @@ function renderDino3DSVG(id, spec) {
       renderMannerPills();
       document.getElementById('manners-title').textContent = `Bài ${m.num}: ${m.title}`;
       document.getElementById('manners-stars').textContent = `⭐ ${mState.done.size} / ${MANNERS.length}`;
+      document.getElementById('manners-num-l').textContent = mState.index * 2 + 1;
+      document.getElementById('manners-num-r').textContent = mState.index * 2 + 2;
       const img = document.getElementById('manners-img');
       img.onerror = () => { img.onerror = null; img.src = bigEmojiImg(m.emoji); };
       img.src = mannerImgUrl(m);
@@ -2641,12 +3104,8 @@ function renderDino3DSVG(id, spec) {
 
     function mannersStep(dir) {
       mState.index = (mState.index + dir + MANNERS.length) % MANNERS.length;
-      playPop();
-      renderManners();
-      const card = document.querySelector('#panel-manners .kid-card');
-      card.classList.remove('slide-next', 'slide-prev');
-      void card.offsetWidth;
-      card.classList.add(dir > 0 ? 'slide-next' : 'slide-prev');
+      playPageTurn();
+      turnPage(document.querySelector('#panel-manners .book'), dir, renderManners);
       speakText(MANNERS[mState.index].ask, 'vi-VN');
     }
 
@@ -2691,6 +3150,7 @@ function renderDino3DSVG(id, spec) {
         renderManners();
         speakText(MANNERS[mState.index].ask, 'vi-VN');
       });
+      addSwipe(document.querySelector('#panel-manners .book'), mannersStep);
       document.getElementById('manners-prev').addEventListener('click', () => mannersStep(-1));
       document.getElementById('manners-next').addEventListener('click', () => mannersStep(1));
       document.getElementById('manners-frame').addEventListener('click', () => speakText(MANNERS[mState.index].ask, 'vi-VN', { studioPulse: false }));
@@ -2838,13 +3298,16 @@ function renderDino3DSVG(id, spec) {
       document.getElementById('pager').addEventListener('click', (e) => {
         const btn = e.target.closest('[data-page]');
         if (!btn || btn.disabled) return;
-        state.page = Number(btn.dataset.page);
-        playPop();
-        renderExploreGrid();
-        window.scrollTo({ top: 0, behavior: 'smooth' });
+        goExplorePage(Number(btn.dataset.page));
+      });
+      addSwipe(document.getElementById('dino-grid'), (dir) => {
+        const btn = document.querySelector(`#dino-grid > .page-turn.${dir > 0 ? 'next' : 'prev'}`);
+        if (btn && !btn.disabled) goExplorePage(Number(btn.dataset.page));
       });
 
       document.getElementById('dino-grid').addEventListener('click', (e) => {
+        const turnBtn = e.target.closest('[data-page]');
+        if (turnBtn) { if (!turnBtn.disabled) goExplorePage(Number(turnBtn.dataset.page)); return; }
         const trigger = e.target.closest('[data-action]');
         if (!trigger) return;
         const idx = Number(trigger.dataset.index);
@@ -2885,32 +3348,15 @@ function renderDino3DSVG(id, spec) {
         const list = DINOS.map((d, idx) => ({ d, idx })).filter(x => x.d.chapter === cur.chapter);
         const pos = list.findIndex(x => x.idx === state.studioIndex);
         state.studioIndex = list[(pos + dir + list.length) % list.length].idx;
-        playPop();
-        renderStudio();
-        const card = document.querySelector('#panel-studio .studio-card');
-        card.classList.remove('slide-next', 'slide-prev');
-        void card.offsetWidth;
-        card.classList.add(dir > 0 ? 'slide-next' : 'slide-prev');
+        playPageTurn();
+        turnPage(document.querySelector('#panel-studio .book'), dir, renderStudio);
         speakBilingual(DINOS[state.studioIndex], { studioPulse: true });
       };
       document.getElementById('studio-prev').addEventListener('click', () => studioStep(-1));
       document.getElementById('studio-next').addEventListener('click', () => studioStep(1));
 
-      // Vuốt trái / phải trên thẻ để sang bạn khác
-      (() => {
-        const card = document.querySelector('#panel-studio .studio-card');
-        let sx = 0, sy = 0, tracking = false, swiped = false;
-        card.addEventListener('pointerdown', (e) => { sx = e.clientX; sy = e.clientY; tracking = true; swiped = false; });
-        card.addEventListener('pointerup', (e) => {
-          if (!tracking) return;
-          tracking = false;
-          const dx = e.clientX - sx, dy = e.clientY - sy;
-          if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy) * 1.3) { swiped = true; studioStep(dx < 0 ? 1 : -1); }
-        });
-        card.addEventListener('pointercancel', () => { tracking = false; });
-        // vuốt xong thì không tính là bấm (không đọc nhầm)
-        card.addEventListener('click', (e) => { if (swiped) { e.stopPropagation(); e.preventDefault(); swiped = false; } }, true);
-      })();
+      // Vuốt trái / phải như lật trang sách
+      addSwipe(document.querySelector('#panel-studio .book'), studioStep);
 
       document.addEventListener('keydown', (e) => {
         if (state.activeTab !== 'studio') return;
