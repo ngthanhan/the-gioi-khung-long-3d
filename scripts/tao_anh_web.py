@@ -29,9 +29,9 @@ def dino_ids(html):
     return {d["num"]: d["id"] for d in dinos}
 
 
-def lam_anh_ung_xu():
-    """Ảnh bài học Ứng xử: images/ung-xu/NN-slug.png -> images/ung-xu/web/NN-slug.webp (trang tự tìm theo tên)."""
-    src_dir = SRC / "ung-xu"
+def lam_anh_thu_muc(ten):
+    """Ảnh Ứng xử / Truyện bé ngủ: images/<ten>/NN-slug.png -> images/<ten>/web/NN-slug.webp (trang tự tìm theo tên)."""
+    src_dir = SRC / ten
     out_dir = src_dir / "web"
     if not src_dir.is_dir():
         return 0
@@ -72,7 +72,7 @@ def main():
         if not MARK.search(html):
             raise SystemExit(f"{page.name}: không thấy EXT_IMG_MANIFEST")
         page.write_text(MARK.sub(lambda _: line, html, count=1), encoding="utf-8")
-    made += lam_anh_ung_xu()
+    made += sum(lam_anh_thu_muc(ten) for ten in ("ung-xu", "truyen"))
     print(f"Tạo mới {made} ảnh web, danh sách có {len(manifest)} loài, cập nhật {len(pages)} trang.")
 
 

@@ -1,0 +1,523 @@
+# Prompt tranh minh hoạ Truyện kể bé ngủ (Gemini)
+
+Lưu tranh vào `images/truyen/` đúng tên file, rồi chạy `python3 scripts/tao_anh_web.py`.
+
+## 🏯 Cổ tích Việt Nam
+
+### #1 Con Rồng cháu Tiên · File: `001-con-rong-chau-tien.png`
+```text
+Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a bedtime story: a kind dragon king and a gentle fairy mother in traditional Vietnamese clothes smiling over a big glowing nest of a hundred eggs, mountains and sea in the background, big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+### #2 Thánh Gióng · File: `002-thanh-giong.png`
+```text
+Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a bedtime story: a brave young Vietnamese hero riding a shiny iron horse holding a bamboo stalk, happy villagers waving, green bamboo village, big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+### #3 Sự tích cây vú sữa · File: `003-cay-vu-sua.png`
+```text
+Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a bedtime story: a little Vietnamese boy hugging a big green star apple tree full of round purple fruits in a cozy garden, warm sunset light, big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+### #4 Cây khế · File: `004-cay-khe.png`
+```text
+Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a bedtime story: a big friendly golden bird carrying a kind young Vietnamese farmer over the sea toward a sparkling island, star fruit tree below, big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+### #5 Sự tích dưa hấu · File: `005-dua-hau.png`
+```text
+Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a bedtime story: a cheerful Vietnamese family on a small tropical island beach holding big green watermelons cut open showing red flesh, birds flying, blue sea, big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+### #6 Bánh chưng, bánh giầy · File: `006-banh-chung-banh-giay.png`
+```text
+Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a bedtime story: a kind young Vietnamese prince wrapping square green banh chung rice cakes in dong leaves next to round white banh giay cakes, cozy traditional kitchen, big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+### #7 Sơn Tinh, Thủy Tinh · File: `007-son-tinh-thuy-tinh.png`
+```text
+Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a bedtime story: a strong mountain god in green robes raising tall mountains while a blue water god makes big waves, a princess watching from a palace, epic but cute, big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+### #8 Chú Cuội cung trăng · File: `008-chu-cuoi.png`
+```text
+Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a bedtime story: a smiling Vietnamese boy sitting under a big banyan tree on a glowing full moon, stars around, children with lanterns looking up from below, big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+### #9 Sự tích Hồ Gươm · File: `009-su-tich-ho-guom.png`
+```text
+Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a bedtime story: a friendly golden turtle rising from a calm green lake holding a shining sword, a kind king on a small wooden boat, small tower on an island, Hanoi lake, big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+### #10 Cậu bé thông minh · File: `010-cau-be-thong-minh.png`
+```text
+Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a bedtime story: a clever smiling little Vietnamese boy in simple clothes talking to a laughing king on a throne, a buffalo and rice fields seen through the palace window, big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+## 🦊 Truyện ngụ ngôn
+
+### #11 Rùa và Thỏ · File: `011-rua-va-tho.png`
+```text
+Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a bedtime story: a happy little turtle crossing a flower finish line while a surprised bunny wakes up under a tree in the distance, sunny meadow, big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+### #12 Kiến và Ve Sầu · File: `012-kien-va-ve-sau.png`
+```text
+Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a bedtime story: a hardworking little ant welcoming a shivering cicada into a warm cozy underground home with stored grains, snowy winter outside, big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+### #13 Cáo và Quạ · File: `013-cao-va-qua.png`
+```text
+Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a bedtime story: a sly but cute orange fox looking up at a black crow on a tree branch holding a piece of cheese in its beak, forest, big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+### #14 Sư Tử và Chuột Nhắt · File: `014-su-tu-va-chuot.png`
+```text
+Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a bedtime story: a tiny brave mouse nibbling a rope net to free a big friendly lion in the savanna grass, both smiling, big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+### #15 Đeo nhạc cho mèo · File: `015-deo-nhac-cho-meo.png`
+```text
+Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a bedtime story: a group of cute little mice sitting in a circle around a small golden bell, looking at each other nervously, a sleepy cat peeking in the background, big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+### #16 Ếch ngồi đáy giếng · File: `016-ech-ngoi-day-gieng.png`
+```text
+Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a bedtime story: a curious little green frog climbing out of an old stone well and staring in wonder at a huge blue sky and wide rice fields, big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+### #17 Chú bé chăn cừu · File: `017-chu-be-chan-cuu.png`
+```text
+Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a bedtime story: a little shepherd boy on a green grassy hill with fluffy white sheep, cupping his hands to shout, small village below, big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+### #18 Năm ông thầy bói xem voi · File: `018-thay-boi-xem-voi.png`
+```text
+Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a bedtime story: five funny old men with long beards each touching a different part of a friendly smiling baby elephant, its trunk, ear, leg, tail, warm village scene, big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+### #19 Cáo và chùm nho · File: `019-cao-va-chum-nho.png`
+```text
+Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a bedtime story: a cute orange fox jumping toward a bunch of purple grapes hanging high on a vine, a squirrel giggling on a branch, sunny vineyard, big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+### #20 Gió và Mặt Trời · File: `020-gio-va-mat-troi.png`
+```text
+Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a bedtime story: a smiling warm sun and a puffy-cheeked cloud wind looking down at a farmer taking off his coat on a country road, bright sky, big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+## 🙇 Bé ngoan lễ phép
+
+### #21 Thỏ con biết chào · File: `021-tho-con-biet-chao.png`
+```text
+Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a bedtime story: a shy little bunny with arms crossed politely bowing to a big kind smiling bear in a forest path, mother rabbit proudly watching, big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+### #22 Hai tiếng cảm ơn · File: `022-hai-tieng-cam-on.png`
+```text
+Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a bedtime story: a happy baby elephant thanking a monkey holding bananas, a little bird and a turtle in a sunny jungle clearing, big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+### #23 Gấu con biết xin lỗi · File: `023-gau-con-xin-loi.png`
+```text
+Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a bedtime story: a sorry little bear cub and a squirrel rebuilding a colorful wooden block tower together in a cozy kindergarten classroom, big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+### #24 Mèo con xin phép mẹ · File: `024-meo-con-xin-phep.png`
+```text
+Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a bedtime story: a cute little kitten standing politely at a kitchen door asking mother cat, a red yarn ball in the sunny yard outside, big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+### #25 Chiếc ghế cho bà · File: `025-chiec-ghe-cho-ba.png`
+```text
+Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a bedtime story: a kind little puppy standing up from a bus seat offering it to a sweet elderly grandma dog with a cane, cheerful city bus interior, big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+### #26 Đàn vịt xếp hàng · File: `026-dan-vit-xep-hang.png`
+```text
+Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a bedtime story: a mother duck leading a neat line of five fluffy yellow ducklings toward a pond with lotus leaves, sunny countryside, big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+### #27 Khỉ con ở thư viện · File: `027-khi-con-o-thu-vien.png`
+```text
+Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a bedtime story: a cute baby monkey whispering with a finger on lips next to its grandma in a cozy colorful library full of picture books, big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+### #28 Heo con mời cơm · File: `028-heo-con-moi-com.png`
+```text
+Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a bedtime story: a little piglet with arms crossed politely inviting grandparents and parents to eat at a round Vietnamese family dinner tray with rice and dishes, big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+### #29 Chiếc ví đánh rơi · File: `029-chiec-vi-roi.png`
+```text
+Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a bedtime story: a honest little squirrel handing a brown wallet to a friendly police dog officer, a grateful goat waiting, sunny street, big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+### #30 Gà con dạ vâng · File: `030-ga-con-da-vang.png`
+```text
+Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a bedtime story: a fluffy little yellow chick running happily toward a mother hen standing at a farmhouse door, garden with flowers, big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+## 🏡 Yêu thương gia đình
+
+### #31 Món quà cho mẹ · File: `031-mon-qua-cho-me.png`
+```text
+Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a bedtime story: a little Vietnamese girl giving a handmade paper flower card to her smiling mother at home, colorful paper flowers on the table, big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+### #32 Bố là siêu nhân · File: `032-bo-la-sieu-nhan.png`
+```text
+Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a bedtime story: a happy Vietnamese dad carrying his little son on his back pretending to fly like an airplane in a cozy living room, the boy wearing a small red cape, big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+### #33 Đấm lưng cho bà · File: `033-ba-ke-chuyen.png`
+```text
+Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a bedtime story: a little Vietnamese child gently massaging the back of a smiling grandma sitting on a bed with a storybook, warm lamp light at night, big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+### #34 Bin làm anh · File: `034-em-be-moi.png`
+```text
+Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a bedtime story: a proud little Vietnamese boy holding the tiny hand of a newborn baby sibling in a crib, mother smiling beside them, soft nursery, big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+### #35 Tết đoàn viên · File: `035-tet-doan-vien.png`
+```text
+Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a bedtime story: a Vietnamese family wrapping square banh chung cakes together at Tet, pink peach blossoms, red envelopes and lanterns, little girl in red ao dai, big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+### #36 Đêm Trung thu · File: `036-dem-trung-thu.png`
+```text
+Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a bedtime story: Vietnamese children walking happily under a big full moon holding glowing red star lanterns, mooncakes and pomelo on a table, festive village street, big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+### #37 Bữa cơm cả nhà · File: `037-bua-com-ca-nha.png`
+```text
+Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a bedtime story: a little Vietnamese girl setting bowls and chopsticks on a family dinner table while her mother cooks in a warm cozy kitchen, big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+### #38 Khi mẹ bị ốm · File: `038-khi-me-om.png`
+```text
+Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a bedtime story: a caring little Vietnamese boy bringing a cup of water to his mother resting in bed, a cool towel on her forehead, soft morning light, big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+### #39 Về quê thăm ông · File: `039-ve-que-tham-ong.png`
+```text
+Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a bedtime story: a little Vietnamese child riding a gentle water buffalo led by a smiling grandpa along green rice paddies, countryside village, big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+### #40 Chiếc áo len của bà · File: `040-chiec-ao-len.png`
+```text
+Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a bedtime story: a smiling Vietnamese grandma giving a pink hand-knitted sweater with a white bunny pattern to a happy little girl, yarn balls and knitting needles, cozy winter room, big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+## 🤝 Tình bạn và chia sẻ
+
+### #41 Chiếc ô lá sen · File: `041-chiec-o-la-sen.png`
+```text
+Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a bedtime story: a friendly green frog sharing a big lotus leaf umbrella with a little ant, a ladybug and a dragonfly in the rain on a pond, big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+### #42 Quả táo chia đôi · File: `042-qua-tao-chia-doi.png`
+```text
+Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a bedtime story: a cute squirrel and a baby hedgehog each happily eating half of a red apple under a tree, a wise owl watching from a branch, big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+### #43 Bạn mới đến lớp · File: `043-ban-moi-den-lop.png`
+```text
+Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a bedtime story: a friendly little bunny welcoming a shy baby giraffe with a backpack into a colorful kindergarten classroom, other animal kids playing, big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+### #44 Bạn khác mình · File: `044-rua-va-huou.png`
+```text
+Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a bedtime story: a tall baby giraffe bending down to share green leaves with a tiny smiling turtle, both best friends in a sunny savanna, big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+### #45 Hai chú dê qua cầu · File: `045-hai-chu-de.png`
+```text
+Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a bedtime story: a white goat lying down on a narrow wooden bridge so a black goat can gently step over, a sparkling stream below, both smiling, big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+### #46 Nhím con có gai · File: `046-nhim-con-co-gai.png`
+```text
+Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a bedtime story: a brave little hedgehog puffing up its spines protecting a group of small forest animal friends, a bunny hugging it gently afterward, big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+### #47 Chim Sẻ bị thương · File: `047-chim-se-bi-thuong.png`
+```text
+Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a bedtime story: little forest animal friends, a bunny, a hen and a squirrel, caring for a small sparrow with a bandaged wing in a straw nest, big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+### #48 Lâu đài cát chung · File: `048-lau-dai-cat.png`
+```text
+Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a bedtime story: two happy Vietnamese toddlers building a big sandcastle together on a sunny beach with a bucket and a shovel, little flag on top, big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+### #49 Khi bạn bị ngã · File: `049-khi-ban-bi-nga.png`
+```text
+Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a bedtime story: a kind little Vietnamese girl helping a boy who fell get up in a kindergarten playground, a teacher coming with a star bandage, big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+### #50 Giận nhau rồi làm lành · File: `050-lam-lanh.png`
+```text
+Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a bedtime story: a brown bear cub and a white bunny hooking pinky fingers to make up, a toy car between them, rainbow in the sky behind, big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+## 🪥 Thói quen tốt
+
+### #51 Cá Sấu đánh răng · File: `051-ca-sau-danh-rang.png`
+```text
+Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a bedtime story: a cute baby crocodile brushing its big white teeth with a toothbrush and foam in a bright bathroom, smiling at the mirror, big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+### #52 Vi khuẩn sợ xà phòng · File: `052-rua-tay-xa-phong.png`
+```text
+Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a bedtime story: a happy little Vietnamese boy washing his hands with lots of soap bubbles at a sink, tiny cartoon germs running away scared, big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+### #53 Rau xanh làm bé khoẻ · File: `053-tho-an-rau.png`
+```text
+Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a bedtime story: a happy little Vietnamese girl eating colorful vegetables, broccoli and carrots, at a dinner table next to a cheerful bunny friend, big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+### #54 Bé tự mặc áo · File: `054-tu-mac-ao.png`
+```text
+Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a bedtime story: a proud little Vietnamese boy putting on his t-shirt by himself in front of a mirror, mother clapping happily, bright bedroom, big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+### #55 Cú con và Sóc con · File: `055-cu-con-thuc-khuya.png`
+```text
+Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a bedtime story: a sleepy little squirrel tucked in a cozy tree hole bed under the moon, a friendly wise owl on a branch saying goodnight, big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+### #56 Cây con khát nước · File: `056-uong-nuoc.png`
+```text
+Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a bedtime story: a little Vietnamese girl watering a small green plant in a pot while holding her own water bottle, sunny windowsill, big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+### #57 Đồ chơi cũng đi ngủ · File: `057-do-choi-di-ngu.png`
+```text
+Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a bedtime story: a little Vietnamese boy putting colorful toys into a big toy box, teddy bear and toy cars with sleepy happy faces, tidy bedroom, big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+### #58 Gấu con tự xúc cơm · File: `058-gau-tu-xuc-com.png`
+```text
+Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a bedtime story: a proud little bear cub eating rice by itself with a spoon at a small kindergarten table, a kind teacher smiling, big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+### #59 Chiếc bô xinh xắn · File: `059-chiec-bo-xinh.png`
+```text
+Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a bedtime story: a cheerful little Vietnamese toddler girl getting a gold star sticker from her mother next to a cute yellow duck potty, clean bright bathroom, big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+### #60 Đôi mắt mỏi của Thỏ · File: `060-mat-tho-moi.png`
+```text
+Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a bedtime story: a happy little bunny playing outside chasing butterflies in a green garden, a phone resting turned off on a bench nearby, big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+## 🛡️ An toàn cho bé
+
+### #61 Thỏ con và viên kẹo · File: `061-vien-keo-nguoi-la.png`
+```text
+Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a bedtime story: a brave little bunny shaking its head and running to its mother at the front door of a cozy house, colorful candies left behind on the path, big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+### #62 Heo con và cái ao · File: `062-heo-con-va-cai-ao.png`
+```text
+Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a bedtime story: a little piglet stepping back safely from the edge of a pond with water lilies, a duck in the water waving warning, father pig coming with a long pole, big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+### #63 Ổ điện không phải đồ chơi · File: `063-o-dien.png`
+```text
+Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a bedtime story: a mother cat gently holding her kitten's paw away from a wall socket and putting a safety cover on it, cozy living room, big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+### #64 Bếp nóng, bé tránh xa · File: `064-bep-nong.png`
+```text
+Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a bedtime story: a little Vietnamese boy standing safely behind a chalk line on the kitchen floor handing vegetables to his mother cooking at the stove, big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+### #65 Đèn xanh, đèn đỏ · File: `065-den-xanh-den-do.png`
+```text
+Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a bedtime story: a little Vietnamese girl holding her father's hand crossing a zebra crosswalk, a traffic light showing green, friendly city street with motorbikes stopped, big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+### #66 Chiếc mũ bảo hiểm · File: `066-mu-bao-hiem.png`
+```text
+Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a bedtime story: a cheerful little Vietnamese boy wearing a cute green dinosaur helmet sitting behind his mother on a scooter, city street, big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+### #67 Bé lạc mẹ ở siêu thị · File: `067-lac-me.png`
+```text
+Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a bedtime story: a little Vietnamese girl talking calmly to a kind shop assistant in uniform in a bright supermarket aisle, her mother running toward her with open arms, big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+### #68 Thuốc không phải kẹo · File: `068-thuoc-khong-phai-keo.png`
+```text
+Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a bedtime story: a kind Vietnamese grandpa placing a medicine bottle on a high shelf and giving a banana to his smiling grandson, big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+### #69 Chú chim ngoài cửa sổ · File: `069-cua-so-ban-cong.png`
+```text
+Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a bedtime story: a father holding his little Vietnamese daughter safely away from a balcony railing as a small bird eats seeds from a flower pot, apartment balcony, big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+### #70 Cơ thể của bé · File: `070-co-the-cua-be.png`
+```text
+Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a bedtime story: a kind kindergarten teacher with happy Vietnamese children raising their hands confidently in a bright classroom, a big heart drawing on the board, big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+## 🌳 Yêu thiên nhiên
+
+### #71 Hạt giống nhỏ · File: `071-hat-giong-nho.png`
+```text
+Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a bedtime story: a little Vietnamese boy looking up in amazement at a tall bright sunflower he grew, grandpa smiling beside him with a watering can, garden, big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+### #72 Giọt Nước đi du lịch · File: `072-giot-nuoc-du-lich.png`
+```text
+Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a bedtime story: a cute smiling water droplet character traveling from the sea up into a fluffy cloud then raining over green rice fields and a river, bright sky, big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+### #73 Rùa Biển và túi ni lông · File: `073-rua-bien-tui-ni-long.png`
+```text
+Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a bedtime story: a cute sea turtle and a dolphin waving happily at little Vietnamese children picking up litter into bags on a clean sunny beach, big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+### #74 Vòi nước khóc · File: `074-voi-nuoc-khoc.png`
+```text
+Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a bedtime story: a little Vietnamese boy turning off a smiling cartoon water faucet in a bathroom, brushing teeth with a cup of water, big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+### #75 Chị Ong Nâu chăm chỉ · File: `075-ong-mat-cham-chi.png`
+```text
+Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a bedtime story: a cute hardworking honeybee collecting nectar from white pomelo flowers, a yellow butterfly flying beside, morning garden with dew, big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+### #76 Sâu bé thành bướm · File: `076-sau-thanh-buom.png`
+```text
+Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a bedtime story: a beautiful colorful butterfly emerging from a cocoon on a green leaf, a cute caterpillar version shown nearby, flower garden, big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+### #77 Cây đa và các bạn chim · File: `077-cay-co-thu.png`
+```text
+Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a bedtime story: a huge old banyan tree full of happy birds at a Vietnamese village entrance, a grandpa and a child sitting in its shade listening to birds, big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+### #78 Bóng đèn mệt · File: `078-bong-den-met.png`
+```text
+Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a bedtime story: a little Vietnamese girl switching off a light switch decorated with a star sticker, a cute smiling light bulb character resting, cozy home at evening, big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+### #79 Bốn nàng tiên mùa · File: `079-bon-mua.png`
+```text
+Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a bedtime story: four cute fairy sisters representing spring flowers, summer sun, autumn leaves and winter snow holding hands in a circle over a Vietnamese landscape, big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+### #80 Chú cún bị lạc · File: `080-chu-cun-bi-lac.png`
+```text
+Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a bedtime story: a kind little Vietnamese boy and his mother drying a small wet yellow puppy with a towel under a porch, rain outside, puppy wagging tail, big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+## 💖 Cảm xúc và dũng cảm
+
+### #81 Na không sợ bóng tối · File: `081-na-khong-so-toi.png`
+```text
+Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a bedtime story: a father shining a small flashlight into a child's bedroom corner revealing just a coat on a hook, little Vietnamese girl hugging a teddy bear in bed with a moon night light, big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+### #82 Ngày đầu đi học · File: `082-ngay-dau-di-hoc.png`
+```text
+Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a bedtime story: a little Vietnamese boy with a small backpack waving goodbye to his mother at a colorful kindergarten gate, a smiling teacher holding his hand, big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+### #83 Ngọn núi lửa trong bụng · File: `083-nui-lua-gian-du.png`
+```text
+Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a bedtime story: a little Vietnamese boy taking a deep calming breath with his mother, a cute small cartoon volcano cooling down above, toy blocks on the floor, younger sister nearby, big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+### #84 Chiếc bình vỡ · File: `084-chiec-binh-vo.png`
+```text
+Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a bedtime story: a little Vietnamese boy with arms crossed apologizing honestly to his understanding mother next to a broken flower vase, a sleeping cat on the sofa, big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+### #85 Ốc Sên lên đỉnh đồi · File: `085-oc-sen-kien-nhan.png`
+```text
+Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a bedtime story: a determined cute little snail reaching a beautiful red flower on top of a grassy hill at sunset, a surprised grasshopper nearby, big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+### #86 Đi khám bác sĩ Gấu · File: `086-bac-si-gau.png`
+```text
+Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a bedtime story: a gentle bear doctor with a stethoscope listening to a brave little Vietnamese girl's heartbeat in a bright friendly clinic, mother holding her hand, big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+### #87 Bé tập đi xe đạp · File: `087-tap-di-xe-dap.png`
+```text
+Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a bedtime story: a joyful little Vietnamese boy riding a blue bicycle by himself in a park, his father cheering behind with open arms, big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+### #88 Đám Mây Nhỏ hay khóc · File: `088-may-nho-hay-khoc.png`
+```text
+Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a bedtime story: a cute little gray cloud crying soft rain beside a kind smiling sun, then a beautiful rainbow appearing, pastel sky, big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+### #89 Thua cũng không sao · File: `089-thua-cung-khong-sao.png`
+```text
+Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a bedtime story: a little Vietnamese girl shaking hands and congratulating a smiling boy holding a gold medal at a kindergarten sports day, flags and balloons, big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+### #90 Vịt con xấu xí · File: `090-vit-con-xau-xi.png`
+```text
+Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a bedtime story: a beautiful young white swan looking at its reflection in a calm spring lake, other swans swimming toward it in welcome, flowers around, big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+## 🌙 Giấc ngủ ngon
+
+### #91 Ông Trăng gác giấc ngủ · File: `091-ong-trang-ngu.png`
+```text
+Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a bedtime story: a gentle smiling crescent moon character glowing over a peaceful Vietnamese village at night, a child sleeping by an open window, bamboo and rice fields, big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+### #92 Ngôi sao nhỏ nhất · File: `092-ngoi-sao-nho.png`
+```text
+Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a bedtime story: a tiny cute smiling twinkling star in a deep blue night sky waving at a little Vietnamese girl at her bedroom window, other big stars around, big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+### #93 Gấu Bông canh giấc · File: `093-gau-bong-canh-giac.png`
+```text
+Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a bedtime story: a cute brown teddy bear gently pulling a blanket over a sleeping little Vietnamese boy, dreamy bubbles showing dinosaurs and dolphins, moonlit bedroom, big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+### #94 Đếm cừu đi ngủ · File: `094-dem-cuu.png`
+```text
+Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a bedtime story: fluffy cute white sheep with sleepy faces jumping over a little wooden fence in a moonlit meadow, one wearing a tiny red hat, stars above, big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+### #95 Chúc ngủ ngon cả nhà · File: `095-chuc-ngu-ngon-ca-nha.png`
+```text
+Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a bedtime story: a little Vietnamese girl in star pajamas hugging her grandparents goodnight in a cozy home at night, a sleepy cat and a moon night light, big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+### #96 Giấc mơ bóng bay · File: `096-giac-mo-bong-bay.png`
+```text
+Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a bedtime story: a happy little Vietnamese boy floating in the sky holding a bunch of colorful balloons, sitting with a fluffy smiling cloud at sunset, birds flying, big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+### #97 Bác Cú gác đêm · File: `097-bac-cu-gac-dem.png`
+```text
+Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a bedtime story: a kind wise owl with big round eyes tucking a blanket over a sleeping baby bunny in a cozy forest burrow under a starry sky, big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+### #98 Con thuyền giấy · File: `098-thuyen-giay.png`
+```text
+Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a bedtime story: a little Vietnamese girl sailing a big white paper boat on a calm moonlit river, fireflies glowing like lanterns, a carp jumping, dreamy night, big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+### #99 Lời ru của mẹ · File: `099-loi-ru-cua-me.png`
+```text
+Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a bedtime story: a Vietnamese mother gently rocking a baby in a traditional hammock singing a lullaby, a white stork flying over rice fields seen through the window, warm night lamp, big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+### #100 Đàn đom đóm đưa đường · File: `100-dan-dom-dom.png`
+```text
+Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a bedtime story: a trail of glowing fireflies lighting a path through a dark magical forest for a little bunny, its mother waiting at a cozy burrow door, big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
