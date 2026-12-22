@@ -76,7 +76,17 @@ def silences(path):
 ALIGN_MODEL = "gemini-3.5-flash-lite"
 
 
-def align(s, path):
+def to_seconds(x):
+    """Gemini có lúc trả "00:17" thay vì 17.0."""
+    if isinstance(x, str) and ":" in x:
+        sec = 0.0
+        for part in x.split(":"):
+            sec = sec * 60 + float(part)
+        return sec
+    return float(x)
+
+
+def align(s, path, total):
     """Hỏi Gemini mỗi đoạn 2..n bắt đầu ở giây thứ mấy trong file audio."""
     starts = [" ".join(p.split()[:7]) for p in s["parts"][1:]]
     prompt = ("Đây là audio đọc một truyện tiếng Việt. Với mỗi câu mở đầu dưới đây, cho biết thời điểm (giây, số thập phân) "
@@ -93,8 +103,8 @@ def align(s, path):
             req = urllib.request.Request(url, data=json.dumps(body).encode(), headers={
                 "Content-Type": "application/json", "x-goog-api-key": os.environ["GEMINI_API_KEY"]})
             r = json.load(urllib.request.urlopen(req, timeout=180))
-            times = [float(x) for x in json.loads(r["candidates"][0]["content"]["parts"][0]["text"])]
-            if len(times) == len(starts) and times == sorted(times):
+            times = [to_seconds(x) for x in json.loads(r["candidates"][0]["content"]["parts"][0]["text"])]
+            if len(times) == len(starts) and times == sorted(times) and all(1.0 < t < total - 1.0 for t in times):
                 return times
             print("align: kết quả lạ", times, flush=True)
         except Exception as e:
@@ -106,7 +116,7 @@ def align(s, path):
 def cut_points(s, path, total):
     """Mốc bắt đầu trang 2..n: thời điểm Gemini nghe được, chỉnh về khoảng lặng gần nhất."""
     sil = silences(path)
-    times = align(s, path)
+    times = align(s, path, total)
     if times is None:                           # dự phòng: chia theo độ dài chữ
         segs = [s["title"]] + s["parts"] + ["Bài học: " + s["lesson"]]
         w = [len(x) + 20 for x in segs]
