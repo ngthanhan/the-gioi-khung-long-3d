@@ -474,7 +474,15 @@
       "Từ đó, gặp ai Thỏ con cũng chào thật to. Cả khu rừng ai cũng khen Thỏ con ngoan."
      ],
      "lesson": "Gặp người lớn, bé khoanh tay chào thật to nhé.",
-     "scene": "a shy little bunny with arms crossed politely bowing to a big kind smiling bear in a forest path, mother rabbit proudly watching"
+     "scene": "a shy little bunny with arms crossed politely bowing to a big kind smiling bear in a forest path, mother rabbit proudly watching",
+     "cast": "a shy little white bunny in a light blue shirt, a big kind brown bear with a straw hat, and mother rabbit in a pink apron",
+     "pageScenes": [
+      "the shy bunny looking down and running past the big kind bear on a forest path",
+      "the bear looking a little sad talking to mother rabbit, who hugs the bunny",
+      "mother rabbit gently teaching the bunny to cross its arms and bow, at home",
+      "the bunny bowing with crossed arms to the bear, the bear laughing and giving the bunny a carrot",
+      "the happy bunny greeting many forest friends, everyone smiling and praising it"
+     ]
     },
     {
      "id": "hai-tieng-cam-on",
@@ -488,7 +496,15 @@
       "Các bạn vui lắm, lại rủ Voi con đi chơi. Voi con nhận ra hai tiếng cảm ơn làm ai cũng thấy ấm lòng."
      ],
      "lesson": "Ai giúp mình, cho mình quà, bé nhớ nói “Cảm ơn” nhé.",
-     "scene": "a happy baby elephant thanking a monkey holding bananas, a little bird and a turtle in a sunny jungle clearing"
+     "scene": "a happy baby elephant thanking a monkey holding bananas, a little bird and a turtle in a sunny jungle clearing",
+     "cast": "a little grey baby elephant with a yellow bow, a cheeky brown monkey, a little blue bird, a green turtle, and a kind old grandma elephant",
+     "pageScenes": [
+      "the monkey giving bananas, the bird singing, and the turtle pointing the way for the baby elephant in a jungle",
+      "the baby elephant walking away silently, the friends looking a bit disappointed",
+      "grandma elephant smiling and talking to the sad baby elephant under a big tree",
+      "the baby elephant happily thanking the monkey, the bird and the turtle one by one",
+      "all the friends playing together happily with the baby elephant by a jungle pond"
+     ]
     },
     {
      "id": "gau-con-xin-loi",
@@ -502,7 +518,15 @@
       "Sóc lau nước mắt, gật đầu. Hai bạn xếp được tháp còn cao hơn lúc trước. Gấu con thấy lòng nhẹ tênh."
      ],
      "lesson": "Làm sai thì nói “Xin lỗi” và giúp sửa lại, bé sẽ thấy vui hơn.",
-     "scene": "a sorry little bear cub and a squirrel rebuilding a colorful wooden block tower together in a cozy kindergarten classroom"
+     "scene": "a sorry little bear cub and a squirrel rebuilding a colorful wooden block tower together in a cozy kindergarten classroom",
+     "cast": "a little brown bear cub in red overalls and a small squirrel with a green bow in a kindergarten",
+     "pageScenes": [
+      "the bear cub running and bumping into a tall colorful block tower, blocks falling, the squirrel surprised",
+      "the squirrel crying, the bear cub turning away pretending not to know",
+      "the bear cub sitting alone in a corner looking sad and heavy-hearted",
+      "the bear cub walking over and saying sorry to the squirrel, offering to help",
+      "the bear cub and the squirrel smiling beside a new, even taller block tower"
+     ]
     },
     {
      "id": "meo-con-xin-phep",
@@ -516,7 +540,15 @@
       "Mẹ ôm Mèo con: “Con xin phép mẹ, nên mẹ luôn biết con ở đâu, mẹ yên tâm lắm.”"
      ],
      "lesson": "Muốn đi đâu, lấy gì, bé xin phép người lớn trước nhé.",
-     "scene": "a cute little kitten standing politely at a kitchen door asking mother cat, a red yarn ball in the sunny yard outside"
+     "scene": "a cute little kitten standing politely at a kitchen door asking mother cat, a red yarn ball in the sunny yard outside",
+     "cast": "a cute little orange kitten with a blue collar and a gentle mother cat in a yellow apron",
+     "pageScenes": [
+      "the kitten looking out the window at a red ball of yarn in the sunny yard",
+      "the kitten standing politely at the kitchen door asking mother cat who is cooking",
+      "mother cat smiling and nodding, pointing to the garden fence",
+      "the kitten playing happily with the red yarn ball in the yard inside the fence",
+      "mother cat hugging the kitten at the door at sunset"
+     ]
     },
     {
      "id": "chiec-ghe-cho-ba",
@@ -530,7 +562,15 @@
       "Bố bế Cún con lên, thì thầm: “Bố tự hào về con lắm.” Cún con đứng cạnh bố mà thấy vui hơn cả ngồi ghế."
      ],
      "lesson": "Bé nhường chỗ cho ông bà, cụ già và em nhỏ nhé.",
-     "scene": "a kind little puppy standing up from a bus seat offering it to a sweet elderly grandma dog with a cane, cheerful city bus interior"
+     "scene": "a kind little puppy standing up from a bus seat offering it to a sweet elderly grandma dog with a cane, cheerful city bus interior",
+     "cast": "a little white puppy with a red scarf, his dad dog in a blue shirt, and a sweet old grandma dog with glasses and a cane",
+     "pageScenes": [
+      "the puppy sitting by the window of a city bus with his dad, looking at the street happily",
+      "the grandma dog with a cane stepping onto the crowded bus, holding the rail",
+      "the puppy standing up and offering his seat to the grandma dog",
+      "the grandma dog sitting and thanking the puppy, other passengers smiling",
+      "the dad dog hugging the proud puppy as they stand together on the bus"
+     ]
     },
     {
      "id": "dan-vit-xep-hang",
@@ -544,7 +584,15 @@
       "Đến lượt bơi, các anh còn nhường Vịt Út xuống nước trước. Vịt Út vui ơi là vui."
      ],
      "lesson": "Bé xếp hàng và chờ đến lượt mình nhé.",
-     "scene": "a mother duck leading a neat line of five fluffy yellow ducklings toward a pond with lotus leaves, sunny countryside"
+     "scene": "a mother duck leading a neat line of five fluffy yellow ducklings toward a pond with lotus leaves, sunny countryside",
+     "cast": "a mother duck with a white bonnet and five fluffy yellow ducklings, the smallest one with a tiny red bow",
+     "pageScenes": [
+      "mother duck leading five ducklings in a line toward a pond on a country path",
+      "the smallest duckling pushing to the front, the ducklings tumbling over each other",
+      "mother duck gently talking to the ducklings, the smallest one listening",
+      "the ducklings walking in a neat straight line, the smallest one at the end, quacking happily",
+      "the older ducklings letting the smallest one jump into the lotus pond first, splashing happily"
+     ]
     },
     {
      "id": "khi-con-o-thu-vien",
@@ -558,7 +606,15 @@
       "Cô thủ thư đi qua, mỉm cười, tặng Khỉ con một chiếc nhãn sao vàng vì đã biết giữ trật tự."
      ],
      "lesson": "Ở nơi đông người, bé nói nhỏ nhẹ, không la hét nhé.",
-     "scene": "a cute baby monkey whispering with a finger on lips next to its grandma in a cozy colorful library full of picture books"
+     "scene": "a cute baby monkey whispering with a finger on lips next to its grandma in a cozy colorful library full of picture books",
+     "cast": "a cute little brown baby monkey in a yellow t-shirt, its kind grandma monkey with glasses, and a friendly librarian rabbit",
+     "pageScenes": [
+      "the baby monkey and grandma walking into a big colorful library full of books",
+      "the baby monkey pointing and shouting at a dinosaur book, readers turning around surprised",
+      "grandma putting a finger to her lips, gently shushing the baby monkey",
+      "the baby monkey quietly reading a dinosaur picture book next to grandma",
+      "the librarian rabbit giving the baby monkey a golden star sticker, the monkey smiling proudly"
+     ]
     },
     {
      "id": "heo-con-moi-com",
@@ -572,7 +628,15 @@
       "Bữa cơm hôm ấy ngon hơn mọi ngày. Ăn xong, Heo con còn giúp mẹ mang bát ra chậu rửa."
      ],
      "lesson": "Trước khi ăn, bé mời ông bà, bố mẹ ăn cơm nhé.",
-     "scene": "a little piglet with arms crossed politely inviting grandparents and parents to eat at a round Vietnamese family dinner tray with rice and dishes"
+     "scene": "a little piglet with arms crossed politely inviting grandparents and parents to eat at a round Vietnamese family dinner tray with rice and dishes",
+     "cast": "a little pink piglet in a striped shirt, grandpa pig with glasses, grandma pig, father pig and mother pig, a Vietnamese family",
+     "pageScenes": [
+      "the pig family sitting around a round Vietnamese dinner tray with rice and dishes, the hungry piglet grabbing chopsticks",
+      "grandpa pig clearing his throat and smiling, the piglet thinking",
+      "the piglet crossing its arms politely and inviting everyone to eat",
+      "the whole family smiling, grandma pig putting a piece of egg into the piglet's bowl",
+      "the piglet carrying bowls to the sink helping mother pig after dinner"
+     ]
     },
     {
      "id": "chiec-vi-roi",
@@ -586,7 +650,15 @@
       "Sóc con về kể cho mẹ nghe. Mẹ ôm Sóc con thật chặt: “Con ngoan, thật thà là đức tính quý nhất đấy.”"
      ],
      "lesson": "Nhặt được của rơi, bé trả lại người mất hoặc đưa người lớn nhé.",
-     "scene": "a honest little squirrel handing a brown wallet to a friendly police dog officer, a grateful goat waiting, sunny street"
+     "scene": "a honest little squirrel handing a brown wallet to a friendly police dog officer, a grateful goat waiting, sunny street",
+     "cast": "an honest little brown squirrel with a school backpack, a friendly German shepherd police dog officer, and a kind goat in a vest",
+     "pageScenes": [
+      "the squirrel walking home from school finding a brown wallet on the sidewalk",
+      "the squirrel thinking, imagining many acorns in a thought bubble, then shaking its head",
+      "the squirrel handing the wallet to the friendly police dog officer at a small police box",
+      "the goat receiving the wallet and thanking the squirrel warmly",
+      "mother squirrel hugging the proud little squirrel at home"
+     ]
     },
     {
      "id": "ga-con-da-vang",
@@ -600,7 +672,15 @@
       "Mẹ Gà mừng rỡ: “Con dạ vâng ngoan quá, mẹ không phải lo nữa.” Hai mẹ con cùng ăn cơm nóng thơm."
      ],
      "lesson": "Người lớn gọi, bé “dạ” thật ngoan và lại gần nhé.",
-     "scene": "a fluffy little yellow chick running happily toward a mother hen standing at a farmhouse door, garden with flowers"
+     "scene": "a fluffy little yellow chick running happily toward a mother hen standing at a farmhouse door, garden with flowers",
+     "cast": "a fluffy little yellow chick and a caring mother hen in a blue apron",
+     "pageScenes": [
+      "the chick digging for worms happily in a garden while mother hen calls from the farmhouse door",
+      "the chick ignoring the call and keeping on playing, mother hen calling again",
+      "mother hen searching the garden worried, the chick in the kitchen looking guilty at cold rice",
+      "the chick answering right away and running toward mother hen at the door",
+      "the chick and mother hen eating a warm meal together happily"
+     ]
     }
    ]
   },

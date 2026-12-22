@@ -613,9 +613,59 @@ Generate a square 1:1 image: page 5 of the same bedtime story, same art style an
 Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a bedtime story: a shy little bunny with arms crossed politely bowing to a big kind smiling bear in a forest path, mother rabbit proudly watching, big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
 ```
 
+#### #21 trang 1 · File: `021-tho-con-biet-chao-1.png`
+```text
+Generate a square 1:1 image: Adorable friendly 3D Pixar-style picture book illustration, page 1 of a 5-page bedtime story. Characters (keep them exactly the same on every page of this story): a shy little white bunny in a light blue shirt, a big kind brown bear with a straw hat, and mother rabbit in a pink apron. Scene: the shy bunny looking down and running past the big kind bear on a forest path. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+#### #21 trang 2 · File: `021-tho-con-biet-chao-2.png`
+```text
+Generate a square 1:1 image: page 2 of the same bedtime story, same art style and the same characters looking exactly the same as before (a shy little white bunny in a light blue shirt, a big kind brown bear with a straw hat, and mother rabbit in a pink apron). Scene: the bear looking a little sad talking to mother rabbit, who hugs the bunny. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+#### #21 trang 3 · File: `021-tho-con-biet-chao-3.png`
+```text
+Generate a square 1:1 image: page 3 of the same bedtime story, same art style and the same characters looking exactly the same as before (a shy little white bunny in a light blue shirt, a big kind brown bear with a straw hat, and mother rabbit in a pink apron). Scene: mother rabbit gently teaching the bunny to cross its arms and bow, at home. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+#### #21 trang 4 · File: `021-tho-con-biet-chao-4.png`
+```text
+Generate a square 1:1 image: page 4 of the same bedtime story, same art style and the same characters looking exactly the same as before (a shy little white bunny in a light blue shirt, a big kind brown bear with a straw hat, and mother rabbit in a pink apron). Scene: the bunny bowing with crossed arms to the bear, the bear laughing and giving the bunny a carrot. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+#### #21 trang 5 · File: `021-tho-con-biet-chao-5.png`
+```text
+Generate a square 1:1 image: page 5 of the same bedtime story, same art style and the same characters looking exactly the same as before (a shy little white bunny in a light blue shirt, a big kind brown bear with a straw hat, and mother rabbit in a pink apron). Scene: the happy bunny greeting many forest friends, everyone smiling and praising it. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
 ### #22 Hai tiếng cảm ơn · File: `022-hai-tieng-cam-on.png`
 ```text
 Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a bedtime story: a happy baby elephant thanking a monkey holding bananas, a little bird and a turtle in a sunny jungle clearing, big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+#### #22 trang 1 · File: `022-hai-tieng-cam-on-1.png`
+```text
+Generate a square 1:1 image: Adorable friendly 3D Pixar-style picture book illustration, page 1 of a 5-page bedtime story. Characters (keep them exactly the same on every page of this story): a little grey baby elephant with a yellow bow, a cheeky brown monkey, a little blue bird, a green turtle, and a kind old grandma elephant. Scene: the monkey giving bananas, the bird singing, and the turtle pointing the way for the baby elephant in a jungle. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+#### #22 trang 2 · File: `022-hai-tieng-cam-on-2.png`
+```text
+Generate a square 1:1 image: page 2 of the same bedtime story, same art style and the same characters looking exactly the same as before (a little grey baby elephant with a yellow bow, a cheeky brown monkey, a little blue bird, a green turtle, and a kind old grandma elephant). Scene: the baby elephant walking away silently, the friends looking a bit disappointed. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+#### #22 trang 3 · File: `022-hai-tieng-cam-on-3.png`
+```text
+Generate a square 1:1 image: page 3 of the same bedtime story, same art style and the same characters looking exactly the same as before (a little grey baby elephant with a yellow bow, a cheeky brown monkey, a little blue bird, a green turtle, and a kind old grandma elephant). Scene: grandma elephant smiling and talking to the sad baby elephant under a big tree. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+#### #22 trang 4 · File: `022-hai-tieng-cam-on-4.png`
+```text
+Generate a square 1:1 image: page 4 of the same bedtime story, same art style and the same characters looking exactly the same as before (a little grey baby elephant with a yellow bow, a cheeky brown monkey, a little blue bird, a green turtle, and a kind old grandma elephant). Scene: the baby elephant happily thanking the monkey, the bird and the turtle one by one. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+#### #22 trang 5 · File: `022-hai-tieng-cam-on-5.png`
+```text
+Generate a square 1:1 image: page 5 of the same bedtime story, same art style and the same characters looking exactly the same as before (a little grey baby elephant with a yellow bow, a cheeky brown monkey, a little blue bird, a green turtle, and a kind old grandma elephant). Scene: all the friends playing together happily with the baby elephant by a jungle pond. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
 ```
 
 ### #23 Gấu con biết xin lỗi · File: `023-gau-con-xin-loi.png`
@@ -623,9 +673,59 @@ Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a
 Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a bedtime story: a sorry little bear cub and a squirrel rebuilding a colorful wooden block tower together in a cozy kindergarten classroom, big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
 ```
 
+#### #23 trang 1 · File: `023-gau-con-xin-loi-1.png`
+```text
+Generate a square 1:1 image: Adorable friendly 3D Pixar-style picture book illustration, page 1 of a 5-page bedtime story. Characters (keep them exactly the same on every page of this story): a little brown bear cub in red overalls and a small squirrel with a green bow in a kindergarten. Scene: the bear cub running and bumping into a tall colorful block tower, blocks falling, the squirrel surprised. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+#### #23 trang 2 · File: `023-gau-con-xin-loi-2.png`
+```text
+Generate a square 1:1 image: page 2 of the same bedtime story, same art style and the same characters looking exactly the same as before (a little brown bear cub in red overalls and a small squirrel with a green bow in a kindergarten). Scene: the squirrel crying, the bear cub turning away pretending not to know. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+#### #23 trang 3 · File: `023-gau-con-xin-loi-3.png`
+```text
+Generate a square 1:1 image: page 3 of the same bedtime story, same art style and the same characters looking exactly the same as before (a little brown bear cub in red overalls and a small squirrel with a green bow in a kindergarten). Scene: the bear cub sitting alone in a corner looking sad and heavy-hearted. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+#### #23 trang 4 · File: `023-gau-con-xin-loi-4.png`
+```text
+Generate a square 1:1 image: page 4 of the same bedtime story, same art style and the same characters looking exactly the same as before (a little brown bear cub in red overalls and a small squirrel with a green bow in a kindergarten). Scene: the bear cub walking over and saying sorry to the squirrel, offering to help. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+#### #23 trang 5 · File: `023-gau-con-xin-loi-5.png`
+```text
+Generate a square 1:1 image: page 5 of the same bedtime story, same art style and the same characters looking exactly the same as before (a little brown bear cub in red overalls and a small squirrel with a green bow in a kindergarten). Scene: the bear cub and the squirrel smiling beside a new, even taller block tower. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
 ### #24 Mèo con xin phép mẹ · File: `024-meo-con-xin-phep.png`
 ```text
 Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a bedtime story: a cute little kitten standing politely at a kitchen door asking mother cat, a red yarn ball in the sunny yard outside, big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+#### #24 trang 1 · File: `024-meo-con-xin-phep-1.png`
+```text
+Generate a square 1:1 image: Adorable friendly 3D Pixar-style picture book illustration, page 1 of a 5-page bedtime story. Characters (keep them exactly the same on every page of this story): a cute little orange kitten with a blue collar and a gentle mother cat in a yellow apron. Scene: the kitten looking out the window at a red ball of yarn in the sunny yard. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+#### #24 trang 2 · File: `024-meo-con-xin-phep-2.png`
+```text
+Generate a square 1:1 image: page 2 of the same bedtime story, same art style and the same characters looking exactly the same as before (a cute little orange kitten with a blue collar and a gentle mother cat in a yellow apron). Scene: the kitten standing politely at the kitchen door asking mother cat who is cooking. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+#### #24 trang 3 · File: `024-meo-con-xin-phep-3.png`
+```text
+Generate a square 1:1 image: page 3 of the same bedtime story, same art style and the same characters looking exactly the same as before (a cute little orange kitten with a blue collar and a gentle mother cat in a yellow apron). Scene: mother cat smiling and nodding, pointing to the garden fence. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+#### #24 trang 4 · File: `024-meo-con-xin-phep-4.png`
+```text
+Generate a square 1:1 image: page 4 of the same bedtime story, same art style and the same characters looking exactly the same as before (a cute little orange kitten with a blue collar and a gentle mother cat in a yellow apron). Scene: the kitten playing happily with the red yarn ball in the yard inside the fence. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+#### #24 trang 5 · File: `024-meo-con-xin-phep-5.png`
+```text
+Generate a square 1:1 image: page 5 of the same bedtime story, same art style and the same characters looking exactly the same as before (a cute little orange kitten with a blue collar and a gentle mother cat in a yellow apron). Scene: mother cat hugging the kitten at the door at sunset. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
 ```
 
 ### #25 Chiếc ghế cho bà · File: `025-chiec-ghe-cho-ba.png`
@@ -633,9 +733,59 @@ Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a
 Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a bedtime story: a kind little puppy standing up from a bus seat offering it to a sweet elderly grandma dog with a cane, cheerful city bus interior, big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
 ```
 
+#### #25 trang 1 · File: `025-chiec-ghe-cho-ba-1.png`
+```text
+Generate a square 1:1 image: Adorable friendly 3D Pixar-style picture book illustration, page 1 of a 5-page bedtime story. Characters (keep them exactly the same on every page of this story): a little white puppy with a red scarf, his dad dog in a blue shirt, and a sweet old grandma dog with glasses and a cane. Scene: the puppy sitting by the window of a city bus with his dad, looking at the street happily. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+#### #25 trang 2 · File: `025-chiec-ghe-cho-ba-2.png`
+```text
+Generate a square 1:1 image: page 2 of the same bedtime story, same art style and the same characters looking exactly the same as before (a little white puppy with a red scarf, his dad dog in a blue shirt, and a sweet old grandma dog with glasses and a cane). Scene: the grandma dog with a cane stepping onto the crowded bus, holding the rail. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+#### #25 trang 3 · File: `025-chiec-ghe-cho-ba-3.png`
+```text
+Generate a square 1:1 image: page 3 of the same bedtime story, same art style and the same characters looking exactly the same as before (a little white puppy with a red scarf, his dad dog in a blue shirt, and a sweet old grandma dog with glasses and a cane). Scene: the puppy standing up and offering his seat to the grandma dog. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+#### #25 trang 4 · File: `025-chiec-ghe-cho-ba-4.png`
+```text
+Generate a square 1:1 image: page 4 of the same bedtime story, same art style and the same characters looking exactly the same as before (a little white puppy with a red scarf, his dad dog in a blue shirt, and a sweet old grandma dog with glasses and a cane). Scene: the grandma dog sitting and thanking the puppy, other passengers smiling. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+#### #25 trang 5 · File: `025-chiec-ghe-cho-ba-5.png`
+```text
+Generate a square 1:1 image: page 5 of the same bedtime story, same art style and the same characters looking exactly the same as before (a little white puppy with a red scarf, his dad dog in a blue shirt, and a sweet old grandma dog with glasses and a cane). Scene: the dad dog hugging the proud puppy as they stand together on the bus. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
 ### #26 Đàn vịt xếp hàng · File: `026-dan-vit-xep-hang.png`
 ```text
 Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a bedtime story: a mother duck leading a neat line of five fluffy yellow ducklings toward a pond with lotus leaves, sunny countryside, big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+#### #26 trang 1 · File: `026-dan-vit-xep-hang-1.png`
+```text
+Generate a square 1:1 image: Adorable friendly 3D Pixar-style picture book illustration, page 1 of a 5-page bedtime story. Characters (keep them exactly the same on every page of this story): a mother duck with a white bonnet and five fluffy yellow ducklings, the smallest one with a tiny red bow. Scene: mother duck leading five ducklings in a line toward a pond on a country path. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+#### #26 trang 2 · File: `026-dan-vit-xep-hang-2.png`
+```text
+Generate a square 1:1 image: page 2 of the same bedtime story, same art style and the same characters looking exactly the same as before (a mother duck with a white bonnet and five fluffy yellow ducklings, the smallest one with a tiny red bow). Scene: the smallest duckling pushing to the front, the ducklings tumbling over each other. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+#### #26 trang 3 · File: `026-dan-vit-xep-hang-3.png`
+```text
+Generate a square 1:1 image: page 3 of the same bedtime story, same art style and the same characters looking exactly the same as before (a mother duck with a white bonnet and five fluffy yellow ducklings, the smallest one with a tiny red bow). Scene: mother duck gently talking to the ducklings, the smallest one listening. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+#### #26 trang 4 · File: `026-dan-vit-xep-hang-4.png`
+```text
+Generate a square 1:1 image: page 4 of the same bedtime story, same art style and the same characters looking exactly the same as before (a mother duck with a white bonnet and five fluffy yellow ducklings, the smallest one with a tiny red bow). Scene: the ducklings walking in a neat straight line, the smallest one at the end, quacking happily. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+#### #26 trang 5 · File: `026-dan-vit-xep-hang-5.png`
+```text
+Generate a square 1:1 image: page 5 of the same bedtime story, same art style and the same characters looking exactly the same as before (a mother duck with a white bonnet and five fluffy yellow ducklings, the smallest one with a tiny red bow). Scene: the older ducklings letting the smallest one jump into the lotus pond first, splashing happily. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
 ```
 
 ### #27 Khỉ con ở thư viện · File: `027-khi-con-o-thu-vien.png`
@@ -643,9 +793,59 @@ Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a
 Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a bedtime story: a cute baby monkey whispering with a finger on lips next to its grandma in a cozy colorful library full of picture books, big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
 ```
 
+#### #27 trang 1 · File: `027-khi-con-o-thu-vien-1.png`
+```text
+Generate a square 1:1 image: Adorable friendly 3D Pixar-style picture book illustration, page 1 of a 5-page bedtime story. Characters (keep them exactly the same on every page of this story): a cute little brown baby monkey in a yellow t-shirt, its kind grandma monkey with glasses, and a friendly librarian rabbit. Scene: the baby monkey and grandma walking into a big colorful library full of books. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+#### #27 trang 2 · File: `027-khi-con-o-thu-vien-2.png`
+```text
+Generate a square 1:1 image: page 2 of the same bedtime story, same art style and the same characters looking exactly the same as before (a cute little brown baby monkey in a yellow t-shirt, its kind grandma monkey with glasses, and a friendly librarian rabbit). Scene: the baby monkey pointing and shouting at a dinosaur book, readers turning around surprised. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+#### #27 trang 3 · File: `027-khi-con-o-thu-vien-3.png`
+```text
+Generate a square 1:1 image: page 3 of the same bedtime story, same art style and the same characters looking exactly the same as before (a cute little brown baby monkey in a yellow t-shirt, its kind grandma monkey with glasses, and a friendly librarian rabbit). Scene: grandma putting a finger to her lips, gently shushing the baby monkey. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+#### #27 trang 4 · File: `027-khi-con-o-thu-vien-4.png`
+```text
+Generate a square 1:1 image: page 4 of the same bedtime story, same art style and the same characters looking exactly the same as before (a cute little brown baby monkey in a yellow t-shirt, its kind grandma monkey with glasses, and a friendly librarian rabbit). Scene: the baby monkey quietly reading a dinosaur picture book next to grandma. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+#### #27 trang 5 · File: `027-khi-con-o-thu-vien-5.png`
+```text
+Generate a square 1:1 image: page 5 of the same bedtime story, same art style and the same characters looking exactly the same as before (a cute little brown baby monkey in a yellow t-shirt, its kind grandma monkey with glasses, and a friendly librarian rabbit). Scene: the librarian rabbit giving the baby monkey a golden star sticker, the monkey smiling proudly. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
 ### #28 Heo con mời cơm · File: `028-heo-con-moi-com.png`
 ```text
 Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a bedtime story: a little piglet with arms crossed politely inviting grandparents and parents to eat at a round Vietnamese family dinner tray with rice and dishes, big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+#### #28 trang 1 · File: `028-heo-con-moi-com-1.png`
+```text
+Generate a square 1:1 image: Adorable friendly 3D Pixar-style picture book illustration, page 1 of a 5-page bedtime story. Characters (keep them exactly the same on every page of this story): a little pink piglet in a striped shirt, grandpa pig with glasses, grandma pig, father pig and mother pig, a Vietnamese family. Scene: the pig family sitting around a round Vietnamese dinner tray with rice and dishes, the hungry piglet grabbing chopsticks. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+#### #28 trang 2 · File: `028-heo-con-moi-com-2.png`
+```text
+Generate a square 1:1 image: page 2 of the same bedtime story, same art style and the same characters looking exactly the same as before (a little pink piglet in a striped shirt, grandpa pig with glasses, grandma pig, father pig and mother pig, a Vietnamese family). Scene: grandpa pig clearing his throat and smiling, the piglet thinking. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+#### #28 trang 3 · File: `028-heo-con-moi-com-3.png`
+```text
+Generate a square 1:1 image: page 3 of the same bedtime story, same art style and the same characters looking exactly the same as before (a little pink piglet in a striped shirt, grandpa pig with glasses, grandma pig, father pig and mother pig, a Vietnamese family). Scene: the piglet crossing its arms politely and inviting everyone to eat. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+#### #28 trang 4 · File: `028-heo-con-moi-com-4.png`
+```text
+Generate a square 1:1 image: page 4 of the same bedtime story, same art style and the same characters looking exactly the same as before (a little pink piglet in a striped shirt, grandpa pig with glasses, grandma pig, father pig and mother pig, a Vietnamese family). Scene: the whole family smiling, grandma pig putting a piece of egg into the piglet's bowl. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+#### #28 trang 5 · File: `028-heo-con-moi-com-5.png`
+```text
+Generate a square 1:1 image: page 5 of the same bedtime story, same art style and the same characters looking exactly the same as before (a little pink piglet in a striped shirt, grandpa pig with glasses, grandma pig, father pig and mother pig, a Vietnamese family). Scene: the piglet carrying bowls to the sink helping mother pig after dinner. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
 ```
 
 ### #29 Chiếc ví đánh rơi · File: `029-chiec-vi-roi.png`
@@ -653,9 +853,59 @@ Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a
 Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a bedtime story: a honest little squirrel handing a brown wallet to a friendly police dog officer, a grateful goat waiting, sunny street, big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
 ```
 
+#### #29 trang 1 · File: `029-chiec-vi-roi-1.png`
+```text
+Generate a square 1:1 image: Adorable friendly 3D Pixar-style picture book illustration, page 1 of a 5-page bedtime story. Characters (keep them exactly the same on every page of this story): an honest little brown squirrel with a school backpack, a friendly German shepherd police dog officer, and a kind goat in a vest. Scene: the squirrel walking home from school finding a brown wallet on the sidewalk. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+#### #29 trang 2 · File: `029-chiec-vi-roi-2.png`
+```text
+Generate a square 1:1 image: page 2 of the same bedtime story, same art style and the same characters looking exactly the same as before (an honest little brown squirrel with a school backpack, a friendly German shepherd police dog officer, and a kind goat in a vest). Scene: the squirrel thinking, imagining many acorns in a thought bubble, then shaking its head. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+#### #29 trang 3 · File: `029-chiec-vi-roi-3.png`
+```text
+Generate a square 1:1 image: page 3 of the same bedtime story, same art style and the same characters looking exactly the same as before (an honest little brown squirrel with a school backpack, a friendly German shepherd police dog officer, and a kind goat in a vest). Scene: the squirrel handing the wallet to the friendly police dog officer at a small police box. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+#### #29 trang 4 · File: `029-chiec-vi-roi-4.png`
+```text
+Generate a square 1:1 image: page 4 of the same bedtime story, same art style and the same characters looking exactly the same as before (an honest little brown squirrel with a school backpack, a friendly German shepherd police dog officer, and a kind goat in a vest). Scene: the goat receiving the wallet and thanking the squirrel warmly. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+#### #29 trang 5 · File: `029-chiec-vi-roi-5.png`
+```text
+Generate a square 1:1 image: page 5 of the same bedtime story, same art style and the same characters looking exactly the same as before (an honest little brown squirrel with a school backpack, a friendly German shepherd police dog officer, and a kind goat in a vest). Scene: mother squirrel hugging the proud little squirrel at home. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
 ### #30 Gà con dạ vâng · File: `030-ga-con-da-vang.png`
 ```text
 Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a bedtime story: a fluffy little yellow chick running happily toward a mother hen standing at a farmhouse door, garden with flowers, big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+#### #30 trang 1 · File: `030-ga-con-da-vang-1.png`
+```text
+Generate a square 1:1 image: Adorable friendly 3D Pixar-style picture book illustration, page 1 of a 5-page bedtime story. Characters (keep them exactly the same on every page of this story): a fluffy little yellow chick and a caring mother hen in a blue apron. Scene: the chick digging for worms happily in a garden while mother hen calls from the farmhouse door. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+#### #30 trang 2 · File: `030-ga-con-da-vang-2.png`
+```text
+Generate a square 1:1 image: page 2 of the same bedtime story, same art style and the same characters looking exactly the same as before (a fluffy little yellow chick and a caring mother hen in a blue apron). Scene: the chick ignoring the call and keeping on playing, mother hen calling again. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+#### #30 trang 3 · File: `030-ga-con-da-vang-3.png`
+```text
+Generate a square 1:1 image: page 3 of the same bedtime story, same art style and the same characters looking exactly the same as before (a fluffy little yellow chick and a caring mother hen in a blue apron). Scene: mother hen searching the garden worried, the chick in the kitchen looking guilty at cold rice. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+#### #30 trang 4 · File: `030-ga-con-da-vang-4.png`
+```text
+Generate a square 1:1 image: page 4 of the same bedtime story, same art style and the same characters looking exactly the same as before (a fluffy little yellow chick and a caring mother hen in a blue apron). Scene: the chick answering right away and running toward mother hen at the door. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+#### #30 trang 5 · File: `030-ga-con-da-vang-5.png`
+```text
+Generate a square 1:1 image: page 5 of the same bedtime story, same art style and the same characters looking exactly the same as before (a fluffy little yellow chick and a caring mother hen in a blue apron). Scene: the chick and mother hen eating a warm meal together happily. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
 ```
 
 ## 🏡 Yêu thương gia đình
