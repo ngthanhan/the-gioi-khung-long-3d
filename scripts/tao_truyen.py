@@ -26,7 +26,8 @@ PAGE_STYLE = ("Big expressive glossy eyes, sweet warm smiles, smooth soft 3D cla
               "gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1")
 PAGE1 = ("Generate a square 1:1 image: Adorable friendly 3D Pixar-style picture book illustration, page 1 of a {n}-page bedtime story. "
          "Characters (keep them exactly the same on every page of this story): {cast}. Scene: {scene}. " + PAGE_STYLE)
-PAGEK = ("Generate a square 1:1 image: page {k} of the same bedtime story, same art style and the same characters looking exactly "
+PAGEK = ("Generate a square 1:1 image: page {k} of the same bedtime story. Draw a NEW picture with a clearly different "
+         "composition, camera angle and action for this scene (not a small edit of the previous picture), same art style and the same characters looking exactly "
          "the same as before ({cast}). Scene: {scene}. " + PAGE_STYLE)
 AUDIO = ROOT / "audio" / "truyen"
 
