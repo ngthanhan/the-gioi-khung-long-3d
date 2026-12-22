@@ -1332,6 +1332,7 @@
       font-weight: 800; color: var(--cover-dark); line-height: 1.5;
     }
     .story-end { margin: 0; text-align: center; font-weight: 800; color: #9A8866; }
+    .story-mtitle { display: none; }
     @media (min-width: 861px) { .stories-book .book-page { padding-bottom: 118px; } }
     @media (max-width: 860px) {
       .story-item img { width: 48px; height: 48px; }
@@ -1340,7 +1341,12 @@
       .stories-book .story-frame { max-width: none; }
       .story-icon { width: 50px; height: 50px; font-size: 1.45rem; }
       .story-tools { gap: 8px; flex-wrap: nowrap; }
-      .stories-book .book-page.left:has(.story-frame) { padding: 10px 8px 12px; }
+      /* Điện thoại: tranh tràn hết bề ngang màn hình */
+      .stories-book:has(.story-frame) { margin: 0 -14px; padding: 4px 4px 8px; border-radius: 12px; }
+      .stories-book .book-page.left:has(.story-frame) { padding: 0; overflow: hidden; }
+      .stories-book .book-page.left:has(.story-frame) .page-head { display: none; }
+      .stories-book .story-frame { border: 0; border-radius: 10px; box-shadow: none; }
+      .story-mtitle { display: inline; }
     }
 
   
@@ -3359,7 +3365,7 @@ function renderDino3DSVG(id, spec) {
         `<div class="studio-frame story-frame" data-act="read-part" role="button" tabindex="0" aria-label="Nghe trang này" title="Chạm để nghe"><img id="story-img" alt="" /></div>` +
         `<div class="page-num">${sState.part * 2 + 1}</div>`;
       document.getElementById('story-page-r').innerHTML =
-        `<div class="page-head">Truyện ${s.num} · Trang ${sState.part + 1} / ${n}</div>` +
+        `<div class="page-head"><span class="story-mtitle">${t.emoji} ${escHtml(s.title)} · </span>Truyện ${s.num} · Trang ${sState.part + 1} / ${n}</div>` +
         `<div class="story-dots" aria-hidden="true">${s.parts.map((_, i) => `<span class="${i <= sState.part ? 'on' : ''}"></span>`).join('')}</div>` +
         `<p class="story-text">${sentences.map((x, i) => `<span data-s="${i}">${escHtml(x)}</span>`).join(' ')}</p>` +
         (last ? `<div class="story-lesson" data-s="${sentences.length}">🌟 <b>Bài học:</b> ${escHtml(s.lesson)}</div><p class="story-end">💤 Chúc bé ngủ ngon!</p>` : '') +
