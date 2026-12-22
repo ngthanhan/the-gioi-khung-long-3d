@@ -702,7 +702,15 @@
       "Mẹ dán tấm thiệp ngay đầu giường. Mẹ bảo đó là món quà đẹp nhất mẹ từng có."
      ],
      "lesson": "Quà tự tay làm và một lời yêu thương là món quà quý nhất.",
-     "scene": "a little Vietnamese girl giving a handmade paper flower card to her smiling mother at home, colorful paper flowers on the table"
+     "scene": "a little Vietnamese girl giving a handmade paper flower card to her smiling mother at home, colorful paper flowers on the table",
+     "cast": "a little Vietnamese girl Na with two short pigtails in a yellow dress, her young mother with long black hair in a light blue blouse, and a kind female kindergarten teacher in a white ao dai",
+     "pageScenes": [
+      "kindergarten classroom, children chatting about gifts for mothers, Na sitting alone at her small desk looking sad",
+      "the kind teacher kneeling beside Na, gently speaking with a hand on her heart, Na listening with hopeful eyes",
+      "Na at a low table at home cutting colorful paper flowers with child scissors and gluing them onto a card, drawing of mom and Na on the card",
+      "evening at home, Na holding out the handmade flower card with both hands, mother kneeling and hugging her with teary happy eyes",
+      "bedroom at night, mother pinning the paper flower card above the bed headboard while Na watches proudly in pajamas"
+     ]
     },
     {
      "id": "bo-la-sieu-nhan",
@@ -716,7 +724,15 @@
       "Bố ôm Bin thật chặt. Bin thì thầm: “Lớn lên, con cũng sẽ làm siêu nhân giúp bố mẹ.”"
      ],
      "lesson": "Bố mẹ làm bao nhiêu việc vì con. Bé hãy yêu thương và giúp đỡ bố mẹ nhé.",
-     "scene": "a happy Vietnamese dad carrying his little son on his back pretending to fly like an airplane in a cozy living room, the boy wearing a small red cape"
+     "scene": "a happy Vietnamese dad carrying his little son on his back pretending to fly like an airplane in a cozy living room, the boy wearing a small red cape",
+     "cast": "a little Vietnamese boy Bin with short black hair wearing a small red cape and a green t-shirt, and his tall kind dad with glasses in a gray shirt",
+     "pageScenes": [
+      "living room, Bin in his red cape holding a superhero toy and asking his dad, dad smiling on the sofa",
+      "rainy street, dad riding a motorbike in a big green raincoat that covers Bin sitting behind him, raindrops everywhere",
+      "evening living room, dad fixing a broken toy car with a small screwdriver, then carrying Bin on his back with arms spread like an airplane",
+      "Bin standing on the sofa pointing proudly at his dad with a big excited smile, cape flying",
+      "bedtime, dad hugging Bin tightly on the bed, Bin whispering in his ear, warm lamp light"
+     ]
     },
     {
      "id": "ba-ke-chuyen",
@@ -730,7 +746,15 @@
       "Bà cười móm mém: “Đỡ rồi, cháu bà ngoan quá!” Rồi bà kể tiếp chuyện cho Mít nghe, đến khi Mít ngủ say."
      ],
      "lesson": "Ông bà đã già, bé hãy quan tâm, chăm sóc ông bà nhé.",
-     "scene": "a little Vietnamese child gently massaging the back of a smiling grandma sitting on a bed with a storybook, warm lamp light at night"
+     "scene": "a little Vietnamese child gently massaging the back of a smiling grandma sitting on a bed with a storybook, warm lamp light at night",
+     "cast": "a little Vietnamese boy Mit with a round face in striped pajamas, and his gentle grandma with gray hair in a bun wearing a brown ao ba ba",
+     "pageScenes": [
+      "night bedroom, grandma sitting on the bed telling a story with a storybook, Mit lying under a blanket listening with wide eyes",
+      "grandma rubbing her own back with a tired face, Mit sitting up looking worried",
+      "grandma smiling softly while remembering, a small dreamy picture above her of young grandma carrying a baby",
+      "Mit kneeling behind grandma on the bed, gently tapping her back with his small fists, grandma closing her eyes happily",
+      "Mit fast asleep under the blanket, grandma tucking him in and smiling, moonlight from the window"
+     ]
     },
     {
      "id": "em-be-moi",
@@ -744,7 +768,15 @@
       "Mẹ ôm cả hai anh em: “Mẹ thương Bin và em như nhau. Bin là anh cả tuyệt vời nhất!”"
      ],
      "lesson": "Anh chị em trong nhà phải thương yêu, nhường nhịn nhau.",
-     "scene": "a proud little Vietnamese boy holding the tiny hand of a newborn baby sibling in a crib, mother smiling beside them, soft nursery"
+     "scene": "a proud little Vietnamese boy holding the tiny hand of a newborn baby sibling in a crib, mother smiling beside them, soft nursery",
+     "cast": "a little Vietnamese boy Bin with short black hair in a blue t-shirt, his mother in a soft pink home dress, and a tiny newborn baby in a white swaddle",
+     "pageScenes": [
+      "living room full of relatives crowding around the newborn baby, Bin standing alone in the corner looking sad",
+      "evening, mother sitting on the bed calling Bin closer with open arms, the baby asleep in a crib beside her",
+      "Bin leaning over the crib, the tiny baby holding Bin's finger and smiling, Bin laughing with delight",
+      "Bin helping: carrying a diaper to mother, then singing softly beside the crib with a finger on his lips",
+      "mother hugging Bin and the baby together on the bed, everyone smiling, warm evening light"
+     ]
     },
     {
      "id": "tet-doan-vien",
@@ -758,7 +790,15 @@
       "Na nghĩ: Tết vui nhất là được ở bên cả gia đình."
      ],
      "lesson": "Tết là dịp đoàn tụ. Bé chúc Tết ông bà thật ngoan và nhận lì xì bằng hai tay nhé.",
-     "scene": "a Vietnamese family wrapping square banh chung cakes together at Tet, pink peach blossoms, red envelopes and lanterns, little girl in red ao dai"
+     "scene": "a Vietnamese family wrapping square banh chung cakes together at Tet, pink peach blossoms, red envelopes and lanterns, little girl in red ao dai",
+     "cast": "a little Vietnamese girl Na in a red ao dai, her grandpa with a white beard in a dark blue ao dai, her grandma in a purple ao dai, her mother and father",
+     "pageScenes": [
+      "the family arriving at a countryside house with a yard, a pink peach blossom tree in full bloom, Na running ahead excitedly",
+      "family sitting on a mat wrapping square banh chung cakes with green dong leaves, Na holding a slightly crooked cake, everyone laughing",
+      "New Year's Eve night, family sitting around a big pot of boiling banh chung over a wood fire, fireworks bursting in the sky",
+      "morning, Na with arms crossed bowing politely to grandpa and grandma sitting on wooden chairs, grandma handing her a red lucky envelope",
+      "the whole family sitting together at a festive Tet table with red lanterns and peach blossoms, Na hugging grandma"
+     ]
     },
     {
      "id": "dem-trung-thu",
@@ -772,7 +812,15 @@
       "Bin nhìn lên trăng thấy chú Cuội đang cười. Trung thu năm nay vui nhất vì có bạn cùng chơi."
      ],
      "lesson": "Biết chia sẻ niềm vui với bạn thì niềm vui càng lớn hơn.",
-     "scene": "Vietnamese children walking happily under a big full moon holding glowing red star lanterns, mooncakes and pomelo on a table, festive village street"
+     "scene": "Vietnamese children walking happily under a big full moon holding glowing red star lanterns, mooncakes and pomelo on a table, festive village street",
+     "cast": "a little Vietnamese boy Bin in a white shirt and red shorts, his friend Ty a slightly smaller boy in a faded brown shirt, and Bin's dad",
+     "pageScenes": [
+      "evening yard under a huge full moon, dad handing Bin a glowing red five-pointed star lantern he made",
+      "village children marching in a line with colorful glowing lanterns, singing happily under the moon",
+      "Ty standing alone by a fence without a lantern, Bin running to him offering to share, both boys holding one star lantern together",
+      "a mid-autumn feast table with mooncakes, a pomelo, and green com rice, Bin giving Ty a big piece of mooncake",
+      "Bin and Ty sitting on the steps looking up at the giant full moon, the faint shape of a man under a banyan tree on the moon"
+     ]
     },
     {
      "id": "bua-com-ca-nha",
@@ -786,7 +834,15 @@
       "Ăn xong, Na giúp mẹ cất đũa, còn bố thì rửa bát. Cả nhà cùng làm nên xong việc thật nhanh."
      ],
      "lesson": "Bé giúp bố mẹ những việc nhỏ trong nhà, cả nhà sẽ vui hơn.",
-     "scene": "a little Vietnamese girl setting bowls and chopsticks on a family dinner table while her mother cooks in a warm cozy kitchen"
+     "scene": "a little Vietnamese girl setting bowls and chopsticks on a family dinner table while her mother cooks in a warm cozy kitchen",
+     "cast": "a little Vietnamese girl Na with a short bob haircut in a small orange apron, her mother in a green blouse, grandpa, grandma and father",
+     "pageScenes": [
+      "cozy kitchen, mother cooking a pot of sour fish soup with steam rising, Na sniffing the delicious smell at the doorway",
+      "Na running into the kitchen offering help, mother handing her a stack of bowls and chopsticks",
+      "Na carefully placing bowls and chopsticks around a round tray on a floor mat, one tiny bowl for herself",
+      "the whole family sitting around the dinner tray on the mat, everyone praising Na, Na smiling with closed happy eyes",
+      "after dinner, Na putting chopsticks into a holder while father washes the dishes at the sink, mother smiling"
+     ]
     },
     {
      "id": "khi-me-om",
@@ -800,7 +856,15 @@
       "Bin hôn mẹ một cái thật kêu: “Mẹ phải khoẻ để còn chơi với con nhé!”"
      ],
      "lesson": "Khi người thân ốm, bé chơi ngoan và chăm sóc người thân nhé.",
-     "scene": "a caring little Vietnamese boy bringing a cup of water to his mother resting in bed, a cool towel on her forehead, soft morning light"
+     "scene": "a caring little Vietnamese boy bringing a cup of water to his mother resting in bed, a cool towel on her forehead, soft morning light",
+     "cast": "a little Vietnamese boy Bin with short black hair in a yellow t-shirt, and his mother with long black hair resting in bed in pale blue pajamas",
+     "pageScenes": [
+      "morning bedroom, mother lying in bed looking tired and feverish, Bin standing by the bed looking worried",
+      "Bin carefully carrying a cup of warm water with both hands, then placing a cool wet towel on mother's forehead",
+      "Bin quietly playing with blocks on the floor of the next room, singing softly with a finger on his lips",
+      "evening, mother sitting up in bed feeling better, hugging Bin who wears a toy doctor stethoscope",
+      "Bin kissing mother's cheek, both smiling, a glass of water and a small towel on the bedside table"
+     ]
     },
     {
      "id": "ve-que-tham-ong",
@@ -814,7 +878,15 @@
       "Ngày về thành phố, Mít ôm ông thật lâu: “Hè sau cháu lại về với ông nhé!”"
      ],
      "lesson": "Quê hương là nơi có ông bà. Bé nhớ thăm hỏi, yêu thương ông bà nhé.",
-     "scene": "a little Vietnamese child riding a gentle water buffalo led by a smiling grandpa along green rice paddies, countryside village"
+     "scene": "a little Vietnamese child riding a gentle water buffalo led by a smiling grandpa along green rice paddies, countryside village",
+     "cast": "a little Vietnamese boy Mit in a white t-shirt and a small conical non la hat, his grandpa with white hair in a brown ao ba ba, grandma, and a gentle gray water buffalo",
+     "pageScenes": [
+      "green rice paddies and a dike path, a water buffalo grazing, Mit arriving with a backpack waving happily",
+      "grandpa and Mit in a garden under a big longan tree heavy with fruit, grandpa pointing up proudly",
+      "Mit watering vegetables with a small watering can and feeding chickens, then sitting on the buffalo's back while grandpa leads it",
+      "night on the porch of a countryside house, grandpa, grandma and Mit sitting on a bamboo bed watching fireflies",
+      "morning goodbye at the gate, Mit hugging grandpa tightly, grandma waving, parents waiting by a car"
+     ]
     },
     {
      "id": "chiec-ao-len",
@@ -828,7 +900,15 @@
       "Mùa đông ấy, mỗi lần mặc áo, Na lại thấy ấm như được bà ôm vào lòng."
      ],
      "lesson": "Trân trọng đồ người thân làm tặng mình, và nói lời cảm ơn thật lòng.",
-     "scene": "a smiling Vietnamese grandma giving a pink hand-knitted sweater with a white bunny pattern to a happy little girl, yarn balls and knitting needles, cozy winter room"
+     "scene": "a smiling Vietnamese grandma giving a pink hand-knitted sweater with a white bunny pattern to a happy little girl, yarn balls and knitting needles, cozy winter room",
+     "cast": "a little Vietnamese girl Na with two long braids, and her grandma with gray hair and round glasses in a warm maroon cardigan",
+     "pageScenes": [
+      "night living room, grandma sitting in a wooden armchair knitting with pink yarn, Na sitting on a little stool watching",
+      "Na looking curiously at the knitting, grandma smiling and putting a finger on her lips playfully hiding the knitting",
+      "cold morning, grandma holding up a pink hand-knitted sweater with a white bunny pattern, Na gasping with delight",
+      "Na wearing the pink sweater and hugging grandma, looking at grandma's wrinkled hands",
+      "winter outdoors, Na in the pink bunny sweater walking happily among falling leaves, smiling warmly"
+     ]
     }
    ]
   },
