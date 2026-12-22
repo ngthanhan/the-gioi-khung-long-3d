@@ -1301,22 +1301,25 @@
       box-shadow: 0 6px 16px rgba(70, 50, 20, 0.16);
       transform: rotate(-1deg);
     }
-    .story-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
-    .story-btn {
-      min-height: 62px; padding: 8px 12px; border-radius: 18px; border: none;
-      font: inherit; font-weight: 900; font-size: 1.05rem; cursor: pointer;
-      display: flex; align-items: center; justify-content: center; gap: 8px;
+    /* Trang đọc: tranh chiếm hết bề ngang trang */
+    .stories-book .story-frame {
+      max-width: none; flex: 1 1 auto; transform: none;
+      border-width: 6px; border-radius: 16px;
     }
-    .story-btn.auto { background: var(--cover); color: #fff; box-shadow: 0 5px 0 var(--cover-dark); }
-    .story-btn.auto.on { background: #E0A21B; box-shadow: 0 5px 0 #A9760C; }
-    .story-btn.toc { background: #FFF3D9; color: #6B5636; box-shadow: 0 5px 0 #E2CFA6; }
-    .story-voices { display: flex; justify-content: center; gap: 8px; margin-top: 10px; }
-    .story-voices button {
-      border: 2px solid #E2CFA6; background: #FFFBF2; color: #6B5636; border-radius: 999px;
-      padding: 6px 14px; font: inherit; font-weight: 700; font-size: 0.92rem; cursor: pointer;
+    .stories-book .book-page.left:has(.story-frame) { padding-left: 12px; padding-right: 12px; }
+    .story-tools { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: auto; }
+    .story-icon {
+      width: 64px; height: 64px; border-radius: 50%; border: none; cursor: pointer;
+      display: grid; place-items: center; font-size: 1.9rem; line-height: 1;
+      background: #FFF3D9; box-shadow: 0 5px 0 #E2CFA6;
+      transition: transform 0.12s ease;
     }
-    .story-voices button.on { background: var(--cover); border-color: var(--cover); color: #fff; }
-    .story-btn:active { transform: translateY(4px); box-shadow: 0 1px 0 rgba(0,0,0,0.15); }
+    .story-icon.auto { background: var(--cover); box-shadow: 0 5px 0 var(--cover-dark); }
+    .story-icon.auto.on { background: #E0A21B; box-shadow: 0 5px 0 #A9760C; }
+    .story-icon.voice { opacity: 0.55; }
+    .story-icon.voice.on { opacity: 1; background: #EEF0FF; box-shadow: 0 0 0 3px var(--cover), 0 5px 0 var(--cover-dark); }
+    .story-icon:hover { transform: translateY(-2px); }
+    .story-icon:active { transform: translateY(4px); box-shadow: 0 1px 0 rgba(0,0,0,0.15); }
     .story-dots { display: flex; justify-content: center; gap: 7px; }
     .story-dots span { width: 11px; height: 11px; border-radius: 50%; background: var(--paper-line); }
     .story-dots span.on { background: var(--cover); transform: scale(1.2); }
@@ -1329,16 +1332,18 @@
       font-weight: 800; color: var(--cover-dark); line-height: 1.5;
     }
     .story-end { margin: 0; text-align: center; font-weight: 800; color: #9A8866; }
-    .stories-book .story-read { min-height: 66px; justify-content: center; margin-top: auto; }
     @media (min-width: 861px) { .stories-book .book-page { padding-bottom: 118px; } }
-    .stories-book .story-read .read-name { font-size: 1.3rem; }
     @media (max-width: 860px) {
       .story-item img { width: 48px; height: 48px; }
       .story-item .si-title { font-size: 1rem; }
       .stories-book .studio-frame { max-width: 240px; }
-      .story-btn { min-height: 56px; font-size: 0.98rem; }
+      .stories-book .story-frame { max-width: none; }
+      .story-icon { width: 50px; height: 50px; font-size: 1.45rem; }
+      .story-tools { gap: 8px; flex-wrap: nowrap; }
+      .stories-book .book-page.left:has(.story-frame) { padding: 10px 8px 12px; }
     }
 
+  
     /* --- Đố vui: một trang giấy trong bìa cam --- */
     .book-single {
       background: var(--paper);
@@ -3344,23 +3349,25 @@ function renderDino3DSVG(id, spec) {
       const n = s.parts.length;
       const last = sState.part === n - 1;
       const sentences = splitSentences(s.parts[sState.part]);
+      const voices = s.audio && s.audio.length > 1
+        ? `<button type="button" class="story-icon voice${sState.voice === 'nu' ? ' on' : ''}" data-voice="nu" aria-label="Giọng mẹ" title="Giọng mẹ">👩</button>` +
+          `<button type="button" class="story-icon voice${sState.voice === 'nam' ? ' on' : ''}" data-voice="nam" aria-label="Giọng bố" title="Giọng bố">👨</button>`
+        : '';
+      // Trang trái: chỉ có tranh, to hết cỡ trang. Nút chức năng chỉ là biểu tượng.
       document.getElementById('story-page-l').innerHTML =
-        `<div class="page-head">${t.emoji} ${escHtml(t.title)}</div>` +
-        `<h2 class="story-title">${escHtml(s.title)}</h2>` +
-        `<div class="studio-frame story-frame" data-act="read-part" role="button" tabindex="0" title="Chạm để nghe"><img id="story-img" alt="" /></div>` +
-        `<div class="story-actions">` +
-        `<button type="button" class="story-btn auto${sState.auto ? ' on' : ''}" data-act="auto">${sState.auto ? '⏸️ Dừng đọc' : '▶️ Nghe cả truyện'}</button>` +
-        `<button type="button" class="story-btn toc" data-act="toc">📚 Mục lục</button></div>` +
-        (s.audio && s.audio.length > 1 ? `<div class="story-voices" role="group" aria-label="Chọn giọng đọc">` +
-          `<button type="button" data-voice="nu" class="${sState.voice === 'nu' ? 'on' : ''}">👩 Giọng mẹ</button>` +
-          `<button type="button" data-voice="nam" class="${sState.voice === 'nam' ? 'on' : ''}">👨 Giọng bố</button></div>` : '') +
+        `<div class="page-head">${t.emoji} ${escHtml(s.title)}</div>` +
+        `<div class="studio-frame story-frame" data-act="read-part" role="button" tabindex="0" aria-label="Nghe trang này" title="Chạm để nghe"><img id="story-img" alt="" /></div>` +
         `<div class="page-num">${sState.part * 2 + 1}</div>`;
       document.getElementById('story-page-r').innerHTML =
         `<div class="page-head">Truyện ${s.num} · Trang ${sState.part + 1} / ${n}</div>` +
         `<div class="story-dots" aria-hidden="true">${s.parts.map((_, i) => `<span class="${i <= sState.part ? 'on' : ''}"></span>`).join('')}</div>` +
         `<p class="story-text">${sentences.map((x, i) => `<span data-s="${i}">${escHtml(x)}</span>`).join(' ')}</p>` +
-        (last ? `<div class="story-lesson" data-s="${sentences.length}">🌟 <b>Bài học:</b> ${escHtml(s.lesson)}</div><p class="story-end">💤 Hết truyện. Chúc bé ngủ ngon!</p>` : '') +
-        `<button type="button" class="read-big-btn vn story-read" data-act="read-part"><span class="read-icon" aria-hidden="true">🔊</span><span class="read-name">Đọc trang này</span></button>` +
+        (last ? `<div class="story-lesson" data-s="${sentences.length}">🌟 <b>Bài học:</b> ${escHtml(s.lesson)}</div><p class="story-end">💤 Chúc bé ngủ ngon!</p>` : '') +
+        `<div class="story-tools" role="toolbar" aria-label="Điều khiển truyện">` +
+        `<button type="button" class="story-icon auto${sState.auto ? ' on' : ''}" data-act="auto" aria-label="${sState.auto ? 'Dừng đọc' : 'Nghe cả truyện'}" title="${sState.auto ? 'Dừng đọc' : 'Nghe cả truyện'}">${sState.auto ? '⏸️' : '▶️'}</button>` +
+        `<button type="button" class="story-icon" data-act="read-part" aria-label="Đọc trang này" title="Đọc trang này">🔊</button>` +
+        voices +
+        `<button type="button" class="story-icon" data-act="toc" aria-label="Mục lục" title="Mục lục">📚</button></div>` +
         `<div class="page-num">${sState.part * 2 + 2}</div>`;
       setStoryImg(document.getElementById('story-img'), s, sState.part);
       if (last && !sState.read.has(s.id)) {
@@ -3439,7 +3446,10 @@ function renderDino3DSVG(id, spec) {
       const b = document.querySelector('#panel-stories [data-act="auto"]');
       if (!b) return;
       b.classList.toggle('on', sState.auto);
-      b.textContent = sState.auto ? '⏸️ Dừng đọc' : '▶️ Nghe cả truyện';
+      b.textContent = sState.auto ? '⏸️' : '▶️';
+      const label = sState.auto ? 'Dừng đọc' : 'Nghe cả truyện';
+      b.setAttribute('aria-label', label);
+      b.title = label;
     }
 
     function stopStoryAuto() {
