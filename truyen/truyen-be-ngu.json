@@ -18,7 +18,15 @@
       "Vì thế, người Việt Nam mình gọi nhau là “đồng bào”, nghĩa là cùng sinh ra từ một bọc. Chúng mình đều là con Rồng cháu Tiên đấy bé ạ!"
      ],
      "lesson": "Người Việt Nam mình là anh em một nhà, phải thương yêu nhau.",
-     "scene": "a kind dragon king and a gentle fairy mother in traditional Vietnamese clothes smiling over a big glowing nest of a hundred eggs, mountains and sea in the background"
+     "scene": "a kind dragon king and a gentle fairy mother in traditional Vietnamese clothes smiling over a big glowing nest of a hundred eggs, mountains and sea in the background",
+     "cast": "Lac Long Quan, a kind young dragon king with green scales, golden crown and teal ancient Vietnamese robe; Au Co, a gentle fairy woman with long black hair, pink ancient Vietnamese dress and translucent wings",
+     "pageScenes": [
+      "Lac Long Quan the kind dragon king rising from the deep blue sea, waves sparkling, villagers on the shore waving thankfully",
+      "Lac Long Quan meeting Au Co the fairy on a misty flowery mountain, both smiling shyly, holding hands",
+      "Au Co and Lac Long Quan amazed by a glowing nest of a hundred eggs hatching into a hundred cute babies",
+      "fifty cute children following the dragon king toward the sea and fifty children following the fairy mother up green mountains, waving goodbye happily",
+      "a big happy crowd of Vietnamese children of all regions holding hands in a circle on a map-like landscape of mountains, rice fields and sea"
+     ]
     },
     {
      "id": "thanh-giong",
@@ -32,7 +40,15 @@
       "Đánh tan giặc xong, Gióng cưỡi ngựa bay về trời. Người dân nhớ ơn, gọi chàng là Thánh Gióng."
      ],
      "lesson": "Yêu quê hương, dũng cảm bảo vệ mọi người, và biết ơn bà con đã giúp đỡ mình.",
-     "scene": "a brave young Vietnamese hero riding a shiny iron horse holding a bamboo stalk, happy villagers waving, green bamboo village"
+     "scene": "a brave young Vietnamese hero riding a shiny iron horse holding a bamboo stalk, happy villagers waving, green bamboo village",
+     "cast": "Giong, a little Vietnamese boy with a topknot in a simple brown shirt who later grows into a tall cheerful young hero in shiny iron armor",
+     "pageScenes": [
+      "a quiet little Vietnamese boy with a topknot lying on a bamboo mat while his worried parents look at him in a thatched hut",
+      "the little boy suddenly sitting up and speaking to a royal messenger with a scroll, his parents surprised",
+      "villagers bringing baskets of rice and pots of food to the boy who is eating happily and growing bigger and bigger",
+      "the boy now a tall young hero in iron armor riding a shiny iron horse, swinging a long bamboo stalk, brave but gentle, no violence shown, enemies running away in the distance",
+      "the hero on his iron horse flying up into the sunset sky over a bamboo village, villagers waving and bowing thankfully"
+     ]
     },
     {
      "id": "cay-vu-sua",
@@ -46,7 +62,15 @@
       "Cậu bé hiểu ra mẹ thương mình biết bao. Người ta gọi đó là cây vú sữa. Cậu ở lại chăm cây và không bao giờ bỏ đi nữa."
      ],
      "lesson": "Mẹ luôn thương con. Bé ngoan, nghe lời và yêu mẹ thật nhiều nhé.",
-     "scene": "a little Vietnamese boy hugging a big green star apple tree full of round purple fruits in a cozy garden, warm sunset light"
+     "scene": "a little Vietnamese boy hugging a big green star apple tree full of round purple fruits in a cozy garden, warm sunset light",
+     "cast": "a little Vietnamese boy with short black hair in a yellow shirt and dark shorts, and his loving mother in a brown ao ba ba",
+     "pageScenes": [
+      "the little boy pouting and running away out of the garden gate while his mother calls after him",
+      "the mother standing alone at the wooden gate at sunset, waiting and looking down the road sadly",
+      "the boy coming home hungry and cold, finding only a strange green tree in the empty garden",
+      "the boy hugging the tree trunk while round purple star apples fall into his hands, white milky juice, magical sparkles",
+      "the boy smiling and watering the big star apple tree full of fruits, warm golden light"
+     ]
     },
     {
      "id": "cay-khe",
@@ -60,7 +84,15 @@
       "Từ đó người anh hiểu ra lỗi của mình. Người em vẫn chăm chỉ làm ăn, đem vàng giúp đỡ bà con nghèo trong làng."
      ],
      "lesson": "Hiền lành, biết đủ thì được yêu quý. Tham lam thì sẽ mất hết.",
-     "scene": "a big friendly golden bird carrying a kind young Vietnamese farmer over the sea toward a sparkling island, star fruit tree below"
+     "scene": "a big friendly golden bird carrying a kind young Vietnamese farmer over the sea toward a sparkling island, star fruit tree below",
+     "cast": "a kind thin younger brother in a simple brown shirt and conical hat, and a chubby greedy older brother in fancy blue clothes",
+     "pageScenes": [
+      "the greedy older brother carrying away bags of treasure while the kind younger brother is left with a small hut and a star fruit tree",
+      "the younger brother caring for a star fruit tree heavy with yellow fruits, a huge friendly golden bird landing on a branch eating fruit",
+      "the younger brother riding on the back of the golden bird over the sea, holding a small bag, toward a sparkling island of gold",
+      "the older brother struggling with a huge overstuffed bag of gold on the bird's back, the bird straining, gold coins dropping into the sea",
+      "the younger brother sharing rice and gifts with happy poor villagers, the older brother looking ashamed and apologizing"
+     ]
     },
     {
      "id": "dua-hau",
@@ -74,7 +106,15 @@
       "Chàng khắc tên lên quả dưa, thả xuống biển cho thuyền bè nhặt được. Người ta tìm đến đổi gạo, đổi vải. Hòn đảo hoang trở nên vui vẻ, đông đúc."
      ],
      "lesson": "Chăm chỉ, không nản lòng thì việc khó mấy cũng làm được.",
-     "scene": "a cheerful Vietnamese family on a small tropical island beach holding big green watermelons cut open showing red flesh, birds flying, blue sea"
+     "scene": "a cheerful Vietnamese family on a small tropical island beach holding big green watermelons cut open showing red flesh, birds flying, blue sea",
+     "cast": "Mai An Tiem, a strong kind young Vietnamese man in a white shirt, his gentle wife in a light blue ao ba ba and their little daughter",
+     "pageScenes": [
+      "a small wooden boat leaving the family on a deserted sandy island in the middle of the sea",
+      "Mai An Tiem encouraging his family with a smile, rolling up his sleeves on the empty beach",
+      "the family building a little hut of leaves and catching fish, a flock of birds flying over dropping small black seeds",
+      "the family discovering big green watermelons in a sandy field, cutting one open showing bright red flesh, everyone delighted",
+      "Mai An Tiem floating a watermelon with carved letters into the sea, boats coming to the island to trade, lively happy island"
+     ]
     },
     {
      "id": "banh-chung-banh-giay",
@@ -88,7 +128,15 @@
       "Từ đó, mỗi dịp Tết, nhà nhà ở Việt Nam lại gói bánh chưng để nhớ ơn trời đất và ông bà tổ tiên."
      ],
      "lesson": "Những thứ giản dị như hạt gạo cũng rất quý. Bé biết ơn ông bà và người làm ra hạt gạo nhé.",
-     "scene": "a kind young Vietnamese prince wrapping square green banh chung rice cakes in dong leaves next to round white banh giay cakes, cozy traditional kitchen"
+     "scene": "a kind young Vietnamese prince wrapping square green banh chung rice cakes in dong leaves next to round white banh giay cakes, cozy traditional kitchen",
+     "cast": "Lang Lieu, a kind young prince in a simple light green ancient Vietnamese robe, and the old Hung King with a long white beard and golden robe",
+     "pageScenes": [
+      "the Hung King on his throne announcing a contest to his many princes in a grand palace hall",
+      "the other princes rushing off with fancy expensive dishes while Lang Lieu sits worried in his simple house",
+      "Lang Lieu asleep dreaming of a glowing kind deity holding a grain of rice, golden rice fields around",
+      "Lang Lieu wrapping square green banh chung in dong leaves and pounding sticky rice for round white banh giay",
+      "the Hung King tasting the square and round cakes and smiling proudly at Lang Lieu, a family wrapping banh chung at Tet in the corner"
+     ]
     },
     {
      "id": "son-tinh-thuy-tinh",
@@ -102,7 +150,15 @@
       "Người xưa kể rằng mỗi năm mùa mưa lũ, đó là Thủy Tinh lại dâng nước. Vì thế mọi người cùng nhau đắp đê, trồng cây để giữ an toàn."
      ],
      "lesson": "Bình tĩnh và kiên trì thì vượt qua được khó khăn. Giận dữ chỉ làm hại mọi người.",
-     "scene": "a strong mountain god in green robes raising tall mountains while a blue water god makes big waves, a princess watching from a palace, epic but cute"
+     "scene": "a strong mountain god in green robes raising tall mountains while a blue water god makes big waves, a princess watching from a palace, epic but cute",
+     "cast": "Son Tinh, a strong friendly mountain god in green robes with leaf patterns; Thuy Tinh, a blue water god with wavy hair; princess My Nuong in a pink ancient dress",
+     "pageScenes": [
+      "princess My Nuong in a palace garden while two suitors, a green mountain god and a blue water god, bow politely",
+      "Son Tinh arriving at dawn with wedding gifts: an elephant with nine tusks, a rooster and a horse, the king smiling",
+      "Thuy Tinh arriving late and making big rain and waves, cute but stormy, water rising over rice fields",
+      "Son Tinh calmly raising mountains higher and higher above the rising water, villagers safe on the hills",
+      "the water going down, villagers working together building a dike and planting trees in the sunshine"
+     ]
     },
     {
      "id": "chu-cuoi",
@@ -116,7 +172,15 @@
       "Đêm rằm, bé nhìn lên mặt trăng sẽ thấy bóng chú Cuội ngồi dưới gốc cây đa đấy. Chú vẫn mỉm cười nhìn xuống các bạn nhỏ."
      ],
      "lesson": "Giúp người ốm là việc tốt. Bé nhớ giữ nước sạch và làm việc cẩn thận nhé.",
-     "scene": "a smiling Vietnamese boy sitting under a big banyan tree on a glowing full moon, stars around, children with lanterns looking up from below"
+     "scene": "a smiling Vietnamese boy sitting under a big banyan tree on a glowing full moon, stars around, children with lanterns looking up from below",
+     "cast": "Cuoi, a cheerful kind young Vietnamese woodcutter in a brown shirt and conical hat",
+     "pageScenes": [
+      "Cuoi carrying firewood in a forest discovering a magical glowing banyan tree",
+      "Cuoi planting the magic banyan tree in his garden and giving leaves to sick villagers who smile gratefully",
+      "the banyan tree trembling and lifting out of the ground with its roots while dirty water spills from a bucket",
+      "Cuoi holding onto the roots as the tree flies up into the starry night sky toward the full moon",
+      "Cuoi sitting happily under the banyan tree on the full moon waving down at children with star lanterns"
+     ]
     },
     {
      "id": "su-tich-ho-guom",
@@ -130,7 +194,15 @@
       "Từ đó hồ được gọi là Hồ Hoàn Kiếm, hay Hồ Gươm, ở giữa thủ đô Hà Nội. Bé có muốn đến Hồ Gươm xem tháp Rùa không?"
      ],
      "lesson": "Đoàn kết thì mạnh. Mượn đồ của ai thì nhớ trả lại nhé.",
-     "scene": "a friendly golden turtle rising from a calm green lake holding a shining sword, a kind king on a small wooden boat, small tower on an island, Hanoi lake"
+     "scene": "a friendly golden turtle rising from a calm green lake holding a shining sword, a kind king on a small wooden boat, small tower on an island, Hanoi lake",
+     "cast": "Le Loi, a kind brave Vietnamese leader in a brown ancient robe who later wears a golden king robe; a friendly golden turtle",
+     "pageScenes": [
+      "villagers gathering around Le Loi under a big tree, determined to protect their land",
+      "a fisherman pulling up a net with a shining sword blade, and Le Loi finding a jeweled hilt in a banyan tree",
+      "Le Loi holding the glowing magic sword high, his people cheering, peaceful victory, no fighting shown",
+      "King Le Loi on a small dragon boat on a green lake as a golden turtle rises and gently takes the sword",
+      "the peaceful Hoan Kiem lake in Hanoi with the little turtle tower on an island and families walking around"
+     ]
     },
     {
      "id": "cau-be-thong-minh",
@@ -144,7 +216,15 @@
       "Nhà vua cho cậu vào học, lớn lên cậu trở thành người tài giỏi, giúp nước giúp dân."
      ],
      "lesson": "Bình tĩnh suy nghĩ, chăm học hỏi thì sẽ thông minh và tự tin.",
-     "scene": "a clever smiling little Vietnamese boy in simple clothes talking to a laughing king on a throne, a buffalo and rice fields seen through the palace window"
+     "scene": "a clever smiling little Vietnamese boy in simple clothes talking to a laughing king on a throne, a buffalo and rice fields seen through the palace window",
+     "cast": "a clever little Vietnamese boy with a topknot in a simple brown shirt, his father, a royal official in a blue robe and a kind laughing king",
+     "pageScenes": [
+      "a royal official in a blue robe riding a horse into a village to find talented people",
+      "the clever boy and his father plowing with a buffalo, the boy asking the official a funny question, the official scratching his head",
+      "the boy pretending to cry in front of the king's palace, the laughing king on the throne",
+      "the boy handing a small needle to the king with a cheeky smile, a little sparrow on a plate",
+      "the boy studying happily with books in a palace school, the king patting his head proudly"
+     ]
     }
    ]
   },

@@ -9,9 +9,59 @@ Lưu tranh vào `images/truyen/` đúng tên file, rồi chạy `python3 scripts
 Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a bedtime story: a kind dragon king and a gentle fairy mother in traditional Vietnamese clothes smiling over a big glowing nest of a hundred eggs, mountains and sea in the background, big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
 ```
 
+#### #1 trang 1 · File: `001-con-rong-chau-tien-1.png`
+```text
+Generate a square 1:1 image: Adorable friendly 3D Pixar-style picture book illustration, page 1 of a 5-page bedtime story. Characters (keep them exactly the same on every page of this story): Lac Long Quan, a kind young dragon king with green scales, golden crown and teal ancient Vietnamese robe; Au Co, a gentle fairy woman with long black hair, pink ancient Vietnamese dress and translucent wings. Scene: Lac Long Quan the kind dragon king rising from the deep blue sea, waves sparkling, villagers on the shore waving thankfully. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+#### #1 trang 2 · File: `001-con-rong-chau-tien-2.png`
+```text
+Generate a square 1:1 image: page 2 of the same bedtime story, same art style and the same characters looking exactly the same as before (Lac Long Quan, a kind young dragon king with green scales, golden crown and teal ancient Vietnamese robe; Au Co, a gentle fairy woman with long black hair, pink ancient Vietnamese dress and translucent wings). Scene: Lac Long Quan meeting Au Co the fairy on a misty flowery mountain, both smiling shyly, holding hands. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+#### #1 trang 3 · File: `001-con-rong-chau-tien-3.png`
+```text
+Generate a square 1:1 image: page 3 of the same bedtime story, same art style and the same characters looking exactly the same as before (Lac Long Quan, a kind young dragon king with green scales, golden crown and teal ancient Vietnamese robe; Au Co, a gentle fairy woman with long black hair, pink ancient Vietnamese dress and translucent wings). Scene: Au Co and Lac Long Quan amazed by a glowing nest of a hundred eggs hatching into a hundred cute babies. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+#### #1 trang 4 · File: `001-con-rong-chau-tien-4.png`
+```text
+Generate a square 1:1 image: page 4 of the same bedtime story, same art style and the same characters looking exactly the same as before (Lac Long Quan, a kind young dragon king with green scales, golden crown and teal ancient Vietnamese robe; Au Co, a gentle fairy woman with long black hair, pink ancient Vietnamese dress and translucent wings). Scene: fifty cute children following the dragon king toward the sea and fifty children following the fairy mother up green mountains, waving goodbye happily. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+#### #1 trang 5 · File: `001-con-rong-chau-tien-5.png`
+```text
+Generate a square 1:1 image: page 5 of the same bedtime story, same art style and the same characters looking exactly the same as before (Lac Long Quan, a kind young dragon king with green scales, golden crown and teal ancient Vietnamese robe; Au Co, a gentle fairy woman with long black hair, pink ancient Vietnamese dress and translucent wings). Scene: a big happy crowd of Vietnamese children of all regions holding hands in a circle on a map-like landscape of mountains, rice fields and sea. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
 ### #2 Thánh Gióng · File: `002-thanh-giong.png`
 ```text
 Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a bedtime story: a brave young Vietnamese hero riding a shiny iron horse holding a bamboo stalk, happy villagers waving, green bamboo village, big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+#### #2 trang 1 · File: `002-thanh-giong-1.png`
+```text
+Generate a square 1:1 image: Adorable friendly 3D Pixar-style picture book illustration, page 1 of a 5-page bedtime story. Characters (keep them exactly the same on every page of this story): Giong, a little Vietnamese boy with a topknot in a simple brown shirt who later grows into a tall cheerful young hero in shiny iron armor. Scene: a quiet little Vietnamese boy with a topknot lying on a bamboo mat while his worried parents look at him in a thatched hut. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+#### #2 trang 2 · File: `002-thanh-giong-2.png`
+```text
+Generate a square 1:1 image: page 2 of the same bedtime story, same art style and the same characters looking exactly the same as before (Giong, a little Vietnamese boy with a topknot in a simple brown shirt who later grows into a tall cheerful young hero in shiny iron armor). Scene: the little boy suddenly sitting up and speaking to a royal messenger with a scroll, his parents surprised. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+#### #2 trang 3 · File: `002-thanh-giong-3.png`
+```text
+Generate a square 1:1 image: page 3 of the same bedtime story, same art style and the same characters looking exactly the same as before (Giong, a little Vietnamese boy with a topknot in a simple brown shirt who later grows into a tall cheerful young hero in shiny iron armor). Scene: villagers bringing baskets of rice and pots of food to the boy who is eating happily and growing bigger and bigger. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+#### #2 trang 4 · File: `002-thanh-giong-4.png`
+```text
+Generate a square 1:1 image: page 4 of the same bedtime story, same art style and the same characters looking exactly the same as before (Giong, a little Vietnamese boy with a topknot in a simple brown shirt who later grows into a tall cheerful young hero in shiny iron armor). Scene: the boy now a tall young hero in iron armor riding a shiny iron horse, swinging a long bamboo stalk, brave but gentle, no violence shown, enemies running away in the distance. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+#### #2 trang 5 · File: `002-thanh-giong-5.png`
+```text
+Generate a square 1:1 image: page 5 of the same bedtime story, same art style and the same characters looking exactly the same as before (Giong, a little Vietnamese boy with a topknot in a simple brown shirt who later grows into a tall cheerful young hero in shiny iron armor). Scene: the hero on his iron horse flying up into the sunset sky over a bamboo village, villagers waving and bowing thankfully. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
 ```
 
 ### #3 Sự tích cây vú sữa · File: `003-cay-vu-sua.png`
@@ -19,9 +69,59 @@ Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a
 Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a bedtime story: a little Vietnamese boy hugging a big green star apple tree full of round purple fruits in a cozy garden, warm sunset light, big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
 ```
 
+#### #3 trang 1 · File: `003-cay-vu-sua-1.png`
+```text
+Generate a square 1:1 image: Adorable friendly 3D Pixar-style picture book illustration, page 1 of a 5-page bedtime story. Characters (keep them exactly the same on every page of this story): a little Vietnamese boy with short black hair in a yellow shirt and dark shorts, and his loving mother in a brown ao ba ba. Scene: the little boy pouting and running away out of the garden gate while his mother calls after him. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+#### #3 trang 2 · File: `003-cay-vu-sua-2.png`
+```text
+Generate a square 1:1 image: page 2 of the same bedtime story, same art style and the same characters looking exactly the same as before (a little Vietnamese boy with short black hair in a yellow shirt and dark shorts, and his loving mother in a brown ao ba ba). Scene: the mother standing alone at the wooden gate at sunset, waiting and looking down the road sadly. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+#### #3 trang 3 · File: `003-cay-vu-sua-3.png`
+```text
+Generate a square 1:1 image: page 3 of the same bedtime story, same art style and the same characters looking exactly the same as before (a little Vietnamese boy with short black hair in a yellow shirt and dark shorts, and his loving mother in a brown ao ba ba). Scene: the boy coming home hungry and cold, finding only a strange green tree in the empty garden. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+#### #3 trang 4 · File: `003-cay-vu-sua-4.png`
+```text
+Generate a square 1:1 image: page 4 of the same bedtime story, same art style and the same characters looking exactly the same as before (a little Vietnamese boy with short black hair in a yellow shirt and dark shorts, and his loving mother in a brown ao ba ba). Scene: the boy hugging the tree trunk while round purple star apples fall into his hands, white milky juice, magical sparkles. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+#### #3 trang 5 · File: `003-cay-vu-sua-5.png`
+```text
+Generate a square 1:1 image: page 5 of the same bedtime story, same art style and the same characters looking exactly the same as before (a little Vietnamese boy with short black hair in a yellow shirt and dark shorts, and his loving mother in a brown ao ba ba). Scene: the boy smiling and watering the big star apple tree full of fruits, warm golden light. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
 ### #4 Cây khế · File: `004-cay-khe.png`
 ```text
 Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a bedtime story: a big friendly golden bird carrying a kind young Vietnamese farmer over the sea toward a sparkling island, star fruit tree below, big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+#### #4 trang 1 · File: `004-cay-khe-1.png`
+```text
+Generate a square 1:1 image: Adorable friendly 3D Pixar-style picture book illustration, page 1 of a 5-page bedtime story. Characters (keep them exactly the same on every page of this story): a kind thin younger brother in a simple brown shirt and conical hat, and a chubby greedy older brother in fancy blue clothes. Scene: the greedy older brother carrying away bags of treasure while the kind younger brother is left with a small hut and a star fruit tree. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+#### #4 trang 2 · File: `004-cay-khe-2.png`
+```text
+Generate a square 1:1 image: page 2 of the same bedtime story, same art style and the same characters looking exactly the same as before (a kind thin younger brother in a simple brown shirt and conical hat, and a chubby greedy older brother in fancy blue clothes). Scene: the younger brother caring for a star fruit tree heavy with yellow fruits, a huge friendly golden bird landing on a branch eating fruit. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+#### #4 trang 3 · File: `004-cay-khe-3.png`
+```text
+Generate a square 1:1 image: page 3 of the same bedtime story, same art style and the same characters looking exactly the same as before (a kind thin younger brother in a simple brown shirt and conical hat, and a chubby greedy older brother in fancy blue clothes). Scene: the younger brother riding on the back of the golden bird over the sea, holding a small bag, toward a sparkling island of gold. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+#### #4 trang 4 · File: `004-cay-khe-4.png`
+```text
+Generate a square 1:1 image: page 4 of the same bedtime story, same art style and the same characters looking exactly the same as before (a kind thin younger brother in a simple brown shirt and conical hat, and a chubby greedy older brother in fancy blue clothes). Scene: the older brother struggling with a huge overstuffed bag of gold on the bird's back, the bird straining, gold coins dropping into the sea. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+#### #4 trang 5 · File: `004-cay-khe-5.png`
+```text
+Generate a square 1:1 image: page 5 of the same bedtime story, same art style and the same characters looking exactly the same as before (a kind thin younger brother in a simple brown shirt and conical hat, and a chubby greedy older brother in fancy blue clothes). Scene: the younger brother sharing rice and gifts with happy poor villagers, the older brother looking ashamed and apologizing. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
 ```
 
 ### #5 Sự tích dưa hấu · File: `005-dua-hau.png`
@@ -29,9 +129,59 @@ Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a
 Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a bedtime story: a cheerful Vietnamese family on a small tropical island beach holding big green watermelons cut open showing red flesh, birds flying, blue sea, big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
 ```
 
+#### #5 trang 1 · File: `005-dua-hau-1.png`
+```text
+Generate a square 1:1 image: Adorable friendly 3D Pixar-style picture book illustration, page 1 of a 5-page bedtime story. Characters (keep them exactly the same on every page of this story): Mai An Tiem, a strong kind young Vietnamese man in a white shirt, his gentle wife in a light blue ao ba ba and their little daughter. Scene: a small wooden boat leaving the family on a deserted sandy island in the middle of the sea. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+#### #5 trang 2 · File: `005-dua-hau-2.png`
+```text
+Generate a square 1:1 image: page 2 of the same bedtime story, same art style and the same characters looking exactly the same as before (Mai An Tiem, a strong kind young Vietnamese man in a white shirt, his gentle wife in a light blue ao ba ba and their little daughter). Scene: Mai An Tiem encouraging his family with a smile, rolling up his sleeves on the empty beach. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+#### #5 trang 3 · File: `005-dua-hau-3.png`
+```text
+Generate a square 1:1 image: page 3 of the same bedtime story, same art style and the same characters looking exactly the same as before (Mai An Tiem, a strong kind young Vietnamese man in a white shirt, his gentle wife in a light blue ao ba ba and their little daughter). Scene: the family building a little hut of leaves and catching fish, a flock of birds flying over dropping small black seeds. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+#### #5 trang 4 · File: `005-dua-hau-4.png`
+```text
+Generate a square 1:1 image: page 4 of the same bedtime story, same art style and the same characters looking exactly the same as before (Mai An Tiem, a strong kind young Vietnamese man in a white shirt, his gentle wife in a light blue ao ba ba and their little daughter). Scene: the family discovering big green watermelons in a sandy field, cutting one open showing bright red flesh, everyone delighted. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+#### #5 trang 5 · File: `005-dua-hau-5.png`
+```text
+Generate a square 1:1 image: page 5 of the same bedtime story, same art style and the same characters looking exactly the same as before (Mai An Tiem, a strong kind young Vietnamese man in a white shirt, his gentle wife in a light blue ao ba ba and their little daughter). Scene: Mai An Tiem floating a watermelon with carved letters into the sea, boats coming to the island to trade, lively happy island. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
 ### #6 Bánh chưng, bánh giầy · File: `006-banh-chung-banh-giay.png`
 ```text
 Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a bedtime story: a kind young Vietnamese prince wrapping square green banh chung rice cakes in dong leaves next to round white banh giay cakes, cozy traditional kitchen, big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+#### #6 trang 1 · File: `006-banh-chung-banh-giay-1.png`
+```text
+Generate a square 1:1 image: Adorable friendly 3D Pixar-style picture book illustration, page 1 of a 5-page bedtime story. Characters (keep them exactly the same on every page of this story): Lang Lieu, a kind young prince in a simple light green ancient Vietnamese robe, and the old Hung King with a long white beard and golden robe. Scene: the Hung King on his throne announcing a contest to his many princes in a grand palace hall. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+#### #6 trang 2 · File: `006-banh-chung-banh-giay-2.png`
+```text
+Generate a square 1:1 image: page 2 of the same bedtime story, same art style and the same characters looking exactly the same as before (Lang Lieu, a kind young prince in a simple light green ancient Vietnamese robe, and the old Hung King with a long white beard and golden robe). Scene: the other princes rushing off with fancy expensive dishes while Lang Lieu sits worried in his simple house. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+#### #6 trang 3 · File: `006-banh-chung-banh-giay-3.png`
+```text
+Generate a square 1:1 image: page 3 of the same bedtime story, same art style and the same characters looking exactly the same as before (Lang Lieu, a kind young prince in a simple light green ancient Vietnamese robe, and the old Hung King with a long white beard and golden robe). Scene: Lang Lieu asleep dreaming of a glowing kind deity holding a grain of rice, golden rice fields around. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+#### #6 trang 4 · File: `006-banh-chung-banh-giay-4.png`
+```text
+Generate a square 1:1 image: page 4 of the same bedtime story, same art style and the same characters looking exactly the same as before (Lang Lieu, a kind young prince in a simple light green ancient Vietnamese robe, and the old Hung King with a long white beard and golden robe). Scene: Lang Lieu wrapping square green banh chung in dong leaves and pounding sticky rice for round white banh giay. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+#### #6 trang 5 · File: `006-banh-chung-banh-giay-5.png`
+```text
+Generate a square 1:1 image: page 5 of the same bedtime story, same art style and the same characters looking exactly the same as before (Lang Lieu, a kind young prince in a simple light green ancient Vietnamese robe, and the old Hung King with a long white beard and golden robe). Scene: the Hung King tasting the square and round cakes and smiling proudly at Lang Lieu, a family wrapping banh chung at Tet in the corner. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
 ```
 
 ### #7 Sơn Tinh, Thủy Tinh · File: `007-son-tinh-thuy-tinh.png`
@@ -39,9 +189,59 @@ Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a
 Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a bedtime story: a strong mountain god in green robes raising tall mountains while a blue water god makes big waves, a princess watching from a palace, epic but cute, big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
 ```
 
+#### #7 trang 1 · File: `007-son-tinh-thuy-tinh-1.png`
+```text
+Generate a square 1:1 image: Adorable friendly 3D Pixar-style picture book illustration, page 1 of a 5-page bedtime story. Characters (keep them exactly the same on every page of this story): Son Tinh, a strong friendly mountain god in green robes with leaf patterns; Thuy Tinh, a blue water god with wavy hair; princess My Nuong in a pink ancient dress. Scene: princess My Nuong in a palace garden while two suitors, a green mountain god and a blue water god, bow politely. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+#### #7 trang 2 · File: `007-son-tinh-thuy-tinh-2.png`
+```text
+Generate a square 1:1 image: page 2 of the same bedtime story, same art style and the same characters looking exactly the same as before (Son Tinh, a strong friendly mountain god in green robes with leaf patterns; Thuy Tinh, a blue water god with wavy hair; princess My Nuong in a pink ancient dress). Scene: Son Tinh arriving at dawn with wedding gifts: an elephant with nine tusks, a rooster and a horse, the king smiling. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+#### #7 trang 3 · File: `007-son-tinh-thuy-tinh-3.png`
+```text
+Generate a square 1:1 image: page 3 of the same bedtime story, same art style and the same characters looking exactly the same as before (Son Tinh, a strong friendly mountain god in green robes with leaf patterns; Thuy Tinh, a blue water god with wavy hair; princess My Nuong in a pink ancient dress). Scene: Thuy Tinh arriving late and making big rain and waves, cute but stormy, water rising over rice fields. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+#### #7 trang 4 · File: `007-son-tinh-thuy-tinh-4.png`
+```text
+Generate a square 1:1 image: page 4 of the same bedtime story, same art style and the same characters looking exactly the same as before (Son Tinh, a strong friendly mountain god in green robes with leaf patterns; Thuy Tinh, a blue water god with wavy hair; princess My Nuong in a pink ancient dress). Scene: Son Tinh calmly raising mountains higher and higher above the rising water, villagers safe on the hills. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+#### #7 trang 5 · File: `007-son-tinh-thuy-tinh-5.png`
+```text
+Generate a square 1:1 image: page 5 of the same bedtime story, same art style and the same characters looking exactly the same as before (Son Tinh, a strong friendly mountain god in green robes with leaf patterns; Thuy Tinh, a blue water god with wavy hair; princess My Nuong in a pink ancient dress). Scene: the water going down, villagers working together building a dike and planting trees in the sunshine. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
 ### #8 Chú Cuội cung trăng · File: `008-chu-cuoi.png`
 ```text
 Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a bedtime story: a smiling Vietnamese boy sitting under a big banyan tree on a glowing full moon, stars around, children with lanterns looking up from below, big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+#### #8 trang 1 · File: `008-chu-cuoi-1.png`
+```text
+Generate a square 1:1 image: Adorable friendly 3D Pixar-style picture book illustration, page 1 of a 5-page bedtime story. Characters (keep them exactly the same on every page of this story): Cuoi, a cheerful kind young Vietnamese woodcutter in a brown shirt and conical hat. Scene: Cuoi carrying firewood in a forest discovering a magical glowing banyan tree. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+#### #8 trang 2 · File: `008-chu-cuoi-2.png`
+```text
+Generate a square 1:1 image: page 2 of the same bedtime story, same art style and the same characters looking exactly the same as before (Cuoi, a cheerful kind young Vietnamese woodcutter in a brown shirt and conical hat). Scene: Cuoi planting the magic banyan tree in his garden and giving leaves to sick villagers who smile gratefully. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+#### #8 trang 3 · File: `008-chu-cuoi-3.png`
+```text
+Generate a square 1:1 image: page 3 of the same bedtime story, same art style and the same characters looking exactly the same as before (Cuoi, a cheerful kind young Vietnamese woodcutter in a brown shirt and conical hat). Scene: the banyan tree trembling and lifting out of the ground with its roots while dirty water spills from a bucket. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+#### #8 trang 4 · File: `008-chu-cuoi-4.png`
+```text
+Generate a square 1:1 image: page 4 of the same bedtime story, same art style and the same characters looking exactly the same as before (Cuoi, a cheerful kind young Vietnamese woodcutter in a brown shirt and conical hat). Scene: Cuoi holding onto the roots as the tree flies up into the starry night sky toward the full moon. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+#### #8 trang 5 · File: `008-chu-cuoi-5.png`
+```text
+Generate a square 1:1 image: page 5 of the same bedtime story, same art style and the same characters looking exactly the same as before (Cuoi, a cheerful kind young Vietnamese woodcutter in a brown shirt and conical hat). Scene: Cuoi sitting happily under the banyan tree on the full moon waving down at children with star lanterns. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
 ```
 
 ### #9 Sự tích Hồ Gươm · File: `009-su-tich-ho-guom.png`
@@ -49,9 +249,59 @@ Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a
 Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a bedtime story: a friendly golden turtle rising from a calm green lake holding a shining sword, a kind king on a small wooden boat, small tower on an island, Hanoi lake, big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
 ```
 
+#### #9 trang 1 · File: `009-su-tich-ho-guom-1.png`
+```text
+Generate a square 1:1 image: Adorable friendly 3D Pixar-style picture book illustration, page 1 of a 5-page bedtime story. Characters (keep them exactly the same on every page of this story): Le Loi, a kind brave Vietnamese leader in a brown ancient robe who later wears a golden king robe; a friendly golden turtle. Scene: villagers gathering around Le Loi under a big tree, determined to protect their land. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+#### #9 trang 2 · File: `009-su-tich-ho-guom-2.png`
+```text
+Generate a square 1:1 image: page 2 of the same bedtime story, same art style and the same characters looking exactly the same as before (Le Loi, a kind brave Vietnamese leader in a brown ancient robe who later wears a golden king robe; a friendly golden turtle). Scene: a fisherman pulling up a net with a shining sword blade, and Le Loi finding a jeweled hilt in a banyan tree. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+#### #9 trang 3 · File: `009-su-tich-ho-guom-3.png`
+```text
+Generate a square 1:1 image: page 3 of the same bedtime story, same art style and the same characters looking exactly the same as before (Le Loi, a kind brave Vietnamese leader in a brown ancient robe who later wears a golden king robe; a friendly golden turtle). Scene: Le Loi holding the glowing magic sword high, his people cheering, peaceful victory, no fighting shown. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+#### #9 trang 4 · File: `009-su-tich-ho-guom-4.png`
+```text
+Generate a square 1:1 image: page 4 of the same bedtime story, same art style and the same characters looking exactly the same as before (Le Loi, a kind brave Vietnamese leader in a brown ancient robe who later wears a golden king robe; a friendly golden turtle). Scene: King Le Loi on a small dragon boat on a green lake as a golden turtle rises and gently takes the sword. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+#### #9 trang 5 · File: `009-su-tich-ho-guom-5.png`
+```text
+Generate a square 1:1 image: page 5 of the same bedtime story, same art style and the same characters looking exactly the same as before (Le Loi, a kind brave Vietnamese leader in a brown ancient robe who later wears a golden king robe; a friendly golden turtle). Scene: the peaceful Hoan Kiem lake in Hanoi with the little turtle tower on an island and families walking around. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
 ### #10 Cậu bé thông minh · File: `010-cau-be-thong-minh.png`
 ```text
 Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a bedtime story: a clever smiling little Vietnamese boy in simple clothes talking to a laughing king on a throne, a buffalo and rice fields seen through the palace window, big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+#### #10 trang 1 · File: `010-cau-be-thong-minh-1.png`
+```text
+Generate a square 1:1 image: Adorable friendly 3D Pixar-style picture book illustration, page 1 of a 5-page bedtime story. Characters (keep them exactly the same on every page of this story): a clever little Vietnamese boy with a topknot in a simple brown shirt, his father, a royal official in a blue robe and a kind laughing king. Scene: a royal official in a blue robe riding a horse into a village to find talented people. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+#### #10 trang 2 · File: `010-cau-be-thong-minh-2.png`
+```text
+Generate a square 1:1 image: page 2 of the same bedtime story, same art style and the same characters looking exactly the same as before (a clever little Vietnamese boy with a topknot in a simple brown shirt, his father, a royal official in a blue robe and a kind laughing king). Scene: the clever boy and his father plowing with a buffalo, the boy asking the official a funny question, the official scratching his head. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+#### #10 trang 3 · File: `010-cau-be-thong-minh-3.png`
+```text
+Generate a square 1:1 image: page 3 of the same bedtime story, same art style and the same characters looking exactly the same as before (a clever little Vietnamese boy with a topknot in a simple brown shirt, his father, a royal official in a blue robe and a kind laughing king). Scene: the boy pretending to cry in front of the king's palace, the laughing king on the throne. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+#### #10 trang 4 · File: `010-cau-be-thong-minh-4.png`
+```text
+Generate a square 1:1 image: page 4 of the same bedtime story, same art style and the same characters looking exactly the same as before (a clever little Vietnamese boy with a topknot in a simple brown shirt, his father, a royal official in a blue robe and a kind laughing king). Scene: the boy handing a small needle to the king with a cheeky smile, a little sparrow on a plate. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+#### #10 trang 5 · File: `010-cau-be-thong-minh-5.png`
+```text
+Generate a square 1:1 image: page 5 of the same bedtime story, same art style and the same characters looking exactly the same as before (a clever little Vietnamese boy with a topknot in a simple brown shirt, his father, a royal official in a blue robe and a kind laughing king). Scene: the boy studying happily with books in a palace school, the king patting his head proudly. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
 ```
 
 ## 🦊 Truyện ngụ ngôn
