@@ -246,7 +246,15 @@
       "Thỏ cắm cổ chạy nhưng không kịp nữa. Rùa về nhất! Thỏ đỏ mặt, từ đó không dám chê bạn nữa."
      ],
      "lesson": "Chậm mà chăm chỉ thì vẫn tới đích. Đừng kiêu ngạo, chê bai bạn.",
-     "scene": "a happy little turtle crossing a flower finish line while a surprised bunny wakes up under a tree in the distance, sunny meadow"
+     "scene": "a happy little turtle crossing a flower finish line while a surprised bunny wakes up under a tree in the distance, sunny meadow",
+     "cast": "a cute little green tortoise with a small red scarf, and a fluffy white bunny with long ears and a blue vest",
+     "pageScenes": [
+      "the proud bunny laughing and pointing at the slow tortoise on a forest path",
+      "the tortoise calmly offering a race, forest animal friends gathering at a start line with a little flag",
+      "the bunny far ahead napping under a big shady tree while the tortoise is tiny in the distance",
+      "the tortoise walking steadily past the sleeping bunny, almost reaching the finish ribbon",
+      "the tortoise crossing the finish ribbon as animal friends cheer, the bunny running behind, red faced and humble"
+     ]
     },
     {
      "id": "kien-va-ve-sau",
@@ -260,7 +268,15 @@
       "Ve Sầu cảm ơn Kiến và hứa: “Mùa hè tới, tớ sẽ vừa hát vừa chăm chỉ làm việc giống cậu.”"
      ],
      "lesson": "Chăm chỉ làm việc và biết để dành. Bạn khó khăn thì mình giúp đỡ.",
-     "scene": "a hardworking little ant welcoming a shivering cicada into a warm cozy underground home with stored grains, snowy winter outside"
+     "scene": "a hardworking little ant welcoming a shivering cicada into a warm cozy underground home with stored grains, snowy winter outside",
+     "cast": "a hardworking little red ant with a tiny backpack, and a cheerful green cicada with a little guitar",
+     "pageScenes": [
+      "the cicada singing and playing guitar on a sunny summer branch",
+      "the ant carrying a big grain of rice to its anthill while the cicada calls to play",
+      "a snowy winter forest, the cicada shivering and hungry on a bare branch",
+      "the cicada knocking on the cozy anthill door, the ant welcoming it in by a warm little fire",
+      "the cicada and the ant eating together happily inside the warm anthill full of stored food"
+     ]
     },
     {
      "id": "cao-va-qua",
@@ -274,7 +290,15 @@
       "Quạ tiếc lắm, nhưng đã hiểu ra: không phải lời khen nào cũng thật lòng."
      ],
      "lesson": "Đừng vội tin lời nịnh hót. Bé hãy suy nghĩ trước khi làm theo người khác.",
-     "scene": "a sly but cute orange fox looking up at a black crow on a tree branch holding a piece of cheese in its beak, forest"
+     "scene": "a sly but cute orange fox looking up at a black crow on a tree branch holding a piece of cheese in its beak, forest",
+     "cast": "a sly orange fox with a bushy tail, and a shiny black crow with a small yellow beak",
+     "pageScenes": [
+      "the crow on a high branch holding a yellow piece of cheese in its beak",
+      "the fox below sniffing the air, licking its lips, thinking of a trick",
+      "the fox bowing and flattering the crow, the crow puffing up proudly",
+      "the crow opening its beak to sing caw, the cheese falling into the fox's mouth below",
+      "the crow on the branch looking thoughtful and wiser as the fox runs away into the bushes"
+     ]
     },
     {
      "id": "su-tu-va-chuot",
@@ -288,7 +312,15 @@
       "Sư Tử thoát ra, cảm động nói: “Cảm ơn bạn nhỏ. Bây giờ ta biết, ai cũng có thể giúp đỡ người khác.” Từ đó hai bạn thân nhau lắm."
      ],
      "lesson": "Đừng coi thường ai cả. Bạn nhỏ bé cũng có thể làm việc lớn.",
-     "scene": "a tiny brave mouse nibbling a rope net to free a big friendly lion in the savanna grass, both smiling"
+     "scene": "a tiny brave mouse nibbling a rope net to free a big friendly lion in the savanna grass, both smiling",
+     "cast": "a big gentle lion with a golden fluffy mane, and a tiny brown mouse with big round ears",
+     "pageScenes": [
+      "the lion napping in the savanna while the tiny mouse runs across its nose",
+      "the lion holding the mouse gently in its paw, the mouse pleading, the lion smiling and letting it go",
+      "the lion caught in a hunter's rope net between trees, looking worried",
+      "the tiny mouse chewing the ropes of the net with its little teeth",
+      "the lion free and hugging the tiny mouse, both best friends under a sunset sky"
+     ]
     },
     {
      "id": "deo-nhac-cho-meo",
@@ -302,7 +334,15 @@
       "Chuột Già lắc đầu: “Nói thì dễ, làm mới khó. Muốn việc thành công thì phải có người dám làm.”"
      ],
      "lesson": "Nói được thì phải làm được. Bé hãy dũng cảm nhận phần việc của mình.",
-     "scene": "a group of cute little mice sitting in a circle around a small golden bell, looking at each other nervously, a sleepy cat peeking in the background"
+     "scene": "a group of cute little mice sitting in a circle around a small golden bell, looking at each other nervously, a sleepy cat peeking in the background",
+     "cast": "a group of cute little grey mice, a wise old grey mouse with glasses, and a big fluffy tabby cat",
+     "pageScenes": [
+      "the mice hiding nervously behind a cupboard while the big tabby cat walks softly in the kitchen",
+      "the mice holding a meeting around a candle, one young mouse holding up a little golden bell excitedly",
+      "all the mice clapping, the wise old mouse with glasses raising a paw to ask a question",
+      "the mice all pointing at each other, nobody wanting to take the bell",
+      "the wise old mouse shaking his head kindly beside the golden bell lying on the floor"
+     ]
     },
     {
      "id": "ech-ngoi-day-gieng",
@@ -316,7 +356,15 @@
       "Ếch hiểu ra: thế giới rất rộng lớn, còn biết bao điều mình chưa biết. Từ đó, Ếch chịu khó đi đây đi đó để học hỏi."
      ],
      "lesson": "Thế giới rộng lắm. Bé chăm học hỏi và đừng kiêu ngạo nhé.",
-     "scene": "a curious little green frog climbing out of an old stone well and staring in wonder at a huge blue sky and wide rice fields"
+     "scene": "a curious little green frog climbing out of an old stone well and staring in wonder at a huge blue sky and wide rice fields",
+     "cast": "a little green frog with big round eyes",
+     "pageScenes": [
+      "the frog sitting at the bottom of an old stone well looking up at a small round patch of sky",
+      "the frog croaking proudly at tiny snails and tadpoles in the well",
+      "heavy rain filling the well and the frog floating up and out into a wide green field under a huge sky",
+      "the frog strutting proudly across a path while a big friendly water buffalo almost steps near it, the frog jumping away",
+      "the frog with a tiny backpack happily exploring a big beautiful world of rivers, mountains and rice fields"
+     ]
     },
     {
      "id": "chu-be-chan-cuu",
@@ -330,7 +378,15 @@
       "May mà bố cậu nghe thấy, chạy lên đuổi sói đi. Cậu bé khóc và hứa: “Từ nay con sẽ không bao giờ nói dối nữa.”"
      ],
      "lesson": "Nói dối thì không ai tin mình nữa. Bé luôn nói thật nhé.",
-     "scene": "a little shepherd boy on a green grassy hill with fluffy white sheep, cupping his hands to shout, small village below"
+     "scene": "a little shepherd boy on a green grassy hill with fluffy white sheep, cupping his hands to shout, small village below",
+     "cast": "a little shepherd boy with a straw hat and a red scarf, fluffy white sheep, and the boy's kind father",
+     "pageScenes": [
+      "the shepherd boy on a green hill with sheep, cupping his hands and shouting as a prank",
+      "villagers running up the hill with sticks, finding the boy laughing",
+      "the villagers walking away annoyed as the boy shouts again",
+      "a cartoonish not scary grey wolf near the sheep, the boy calling for help, villagers in the distance not coming",
+      "the boy's father chasing the wolf away, the boy crying and hugging his father, promising to always tell the truth"
+     ]
     },
     {
      "id": "thay-boi-xem-voi",
@@ -344,7 +400,15 @@
       "Người dắt voi cười: “Các ông đều đúng một phần thôi. Phải ghép lại tất cả mới thấy được cả con voi.”"
      ],
      "lesson": "Chỉ biết một chút thì đừng vội nói chắc. Bé hãy lắng nghe ý kiến của các bạn.",
-     "scene": "five funny old men with long beards each touching a different part of a friendly smiling baby elephant, its trunk, ear, leg, tail, warm village scene"
+     "scene": "five funny old men with long beards each touching a different part of a friendly smiling baby elephant, its trunk, ear, leg, tail, warm village scene",
+     "cast": "five kind old Vietnamese blind men with long white beards, walking sticks and brown robes, a friendly big grey elephant and its young keeper",
+     "pageScenes": [
+      "five old men with walking sticks meeting a friendly big elephant and its young keeper in a village",
+      "one old man touching the elephant's trunk and another touching its tusk, both surprised",
+      "other old men touching the ear, the leg and the tail of the elephant",
+      "the five old men arguing with each other while the elephant looks on amused",
+      "the young keeper smiling and explaining, all five old men laughing together around the elephant"
+     ]
     },
     {
      "id": "cao-va-chum-nho",
@@ -358,7 +422,15 @@
       "Chú Sóc trên cây cười: “Bạn Cáo ơi, không với tới thì mình nhờ bạn giúp, hoặc tìm cái thang. Đừng chê nho chua nhé!”"
      ],
      "lesson": "Không làm được thì thử cách khác hoặc nhờ giúp đỡ, đừng đổ lỗi cho người khác.",
-     "scene": "a cute orange fox jumping toward a bunch of purple grapes hanging high on a vine, a squirrel giggling on a branch, sunny vineyard"
+     "scene": "a cute orange fox jumping toward a bunch of purple grapes hanging high on a vine, a squirrel giggling on a branch, sunny vineyard",
+     "cast": "an orange fox with a bushy tail, and a little brown squirrel",
+     "pageScenes": [
+      "the hungry fox looking up at bunches of purple grapes hanging high on a vine",
+      "the fox jumping high toward the grapes, not reaching",
+      "the fox tired, sitting and panting under the grape vine",
+      "the fox walking away with its nose in the air, grumbling",
+      "the little squirrel in a tree laughing kindly and pointing to a small ladder"
+     ]
     },
     {
      "id": "gio-va-mat-troi",
@@ -372,7 +444,15 @@
       "Gió phục lắm: “Ông Mặt Trời ơi, hoá ra nhẹ nhàng, ấm áp lại mạnh hơn cả sức gió của tôi.”"
      ],
      "lesson": "Nhẹ nhàng, dịu dàng thì dễ làm người khác nghe theo hơn là la hét, ép buộc.",
-     "scene": "a smiling warm sun and a puffy-cheeked cloud wind looking down at a farmer taking off his coat on a country road, bright sky"
+     "scene": "a smiling warm sun and a puffy-cheeked cloud wind looking down at a farmer taking off his coat on a country road, bright sky",
+     "cast": "a playful blue wind spirit with puffy cheeks, a smiling golden sun with a kind face, and a farmer in a brown coat and conical hat",
+     "pageScenes": [
+      "the wind spirit and the sun arguing playfully in the sky above green fields",
+      "the sun pointing down at a farmer in a brown coat walking on a country road",
+      "the wind blowing hard, the farmer holding his coat tightly, leaves flying",
+      "the sun shining warmly, the farmer wiping his forehead and taking off his coat",
+      "the wind spirit bowing to the smiling sun, the farmer resting happily under a tree"
+     ]
     }
    ]
   },
