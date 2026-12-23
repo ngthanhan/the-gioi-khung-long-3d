@@ -1614,7 +1614,15 @@
       "Đến cuối hè, cây nở một bông hoa hướng dương vàng rực, cao hơn cả Bin. Bin reo lên: “Ông ơi, điều kỳ diệu đây rồi!”"
      ],
      "lesson": "Kiên nhẫn chăm sóc mỗi ngày thì sẽ có kết quả tốt đẹp.",
-     "scene": "a little Vietnamese boy looking up in amazement at a tall bright sunflower he grew, grandpa smiling beside him with a watering can, garden"
+     "scene": "a little Vietnamese boy looking up in amazement at a tall bright sunflower he grew, grandpa smiling beside him with a watering can, garden",
+     "cast": "a little Vietnamese boy Bin in a green t-shirt and shorts, and his grandpa with white hair in a straw hat",
+     "pageScenes": [
+      "a garden, grandpa placing a tiny seed in Bin's open palm, Bin looking amazed",
+      "the next morning, Bin squatting by a small patch of soil with a watering can, looking disappointed at bare dirt",
+      "grandpa kneeling beside Bin in the sunshine, pointing at the sun and the watering can",
+      "a tiny green sprout poking out of the soil, then young leaves growing taller, Bin watering happily",
+      "end of summer, a huge bright yellow sunflower taller than Bin, Bin cheering with grandpa"
+     ]
     },
     {
      "id": "giot-nuoc-du-lich",
@@ -1628,7 +1636,15 @@
       "Cuối cùng, Giọt Nước theo dòng sông về lại biển xanh. Rồi một ngày nắng, Giọt Nước lại bắt đầu chuyến du lịch mới."
      ],
      "lesson": "Nước rất quý, đi khắp nơi để nuôi sống mọi người. Bé giữ cho nước luôn sạch nhé.",
-     "scene": "a cute smiling water droplet character traveling from the sea up into a fluffy cloud then raining over green rice fields and a river, bright sky"
+     "scene": "a cute smiling water droplet character traveling from the sea up into a fluffy cloud then raining over green rice fields and a river, bright sky",
+     "cast": "a cute little blue water droplet with big eyes and a smile, a smiling sun, and fluffy cloud friends",
+     "pageScenes": [
+      "the blue sea sparkling, the little water droplet floating up into the sky warmed by a smiling sun",
+      "the droplet joining other droplets to form a fluffy white cloud drifting over mountains and forests",
+      "the droplet falling as rain onto green rice fields and trees, plants drinking happily",
+      "the droplet flowing in a stream past a Vietnamese village, villagers cooking rice and watering vegetables",
+      "the droplet returning to the sea along a river at sunset, ready for a new journey"
+     ]
     },
     {
      "id": "rua-bien-tui-ni-long",
@@ -1642,7 +1658,15 @@
       "Rùa Biển và Cá Heo nhảy lên khỏi mặt nước, cảm ơn các bạn nhỏ."
      ],
      "lesson": "Bé bỏ rác vào thùng, không vứt rác xuống sông, xuống biển nhé.",
-     "scene": "a cute sea turtle and a dolphin waving happily at little Vietnamese children picking up litter into bags on a clean sunny beach"
+     "scene": "a cute sea turtle and a dolphin waving happily at little Vietnamese children picking up litter into bags on a clean sunny beach",
+     "cast": "a gentle green sea turtle, a friendly gray dolphin, and a little Vietnamese girl Na in a sun hat with beach friends",
+     "pageScenes": [
+      "underwater, the sea turtle swimming toward a floating white plastic bag that looks like a jellyfish",
+      "the dolphin rushing in to warn the turtle, the turtle stopping with its mouth open",
+      "the turtle looking around sadly at plastic bottles and straws floating in the water",
+      "on the beach, Na and other children picking up trash into big bags",
+      "the turtle and the dolphin leaping out of the clean sea, the children waving from the shore"
+     ]
     },
     {
      "id": "voi-nuoc-khoc",
@@ -1656,7 +1680,15 @@
       "Chú Vòi Nước cười rạng rỡ, sáng lấp lánh. Bin thì thầm: “Tớ sẽ giữ từng giọt nước cho cậu!”"
      ],
      "lesson": "Bé dùng nước tiết kiệm, dùng xong nhớ khoá vòi nhé.",
-     "scene": "a little Vietnamese boy turning off a smiling cartoon water faucet in a bathroom, brushing teeth with a cup of water"
+     "scene": "a little Vietnamese boy turning off a smiling cartoon water faucet in a bathroom, brushing teeth with a cup of water",
+     "cast": "a little Vietnamese boy Bin in pajamas, and a cute silver water tap with a friendly face",
+     "pageScenes": [
+      "a bathroom, Bin finishing brushing his teeth and walking away with the tap left running",
+      "night, the bathroom tap with a sad face and tear drops, Bin peeking in with surprise",
+      "the tap telling Bin a story, a dreamy bubble showing children far away carrying water buckets",
+      "morning, Bin turning off the tap tightly and brushing his teeth using a cup of water",
+      "the shining tap smiling brightly, Bin giving it a thumbs up"
+     ]
     },
     {
      "id": "ong-mat-cham-chi",
@@ -1670,7 +1702,15 @@
       "Bé Na ăn bánh có mật ong, nghĩ đến những chị ong chăm chỉ. Na cũng muốn chăm chỉ làm việc có ích như chị Ong Nâu."
      ],
      "lesson": "Chăm chỉ làm việc có ích sẽ mang lại niềm vui cho mình và mọi người.",
-     "scene": "a cute hardworking honeybee collecting nectar from white pomelo flowers, a yellow butterfly flying beside, morning garden with dew"
+     "scene": "a cute hardworking honeybee collecting nectar from white pomelo flowers, a yellow butterfly flying beside, morning garden with dew",
+     "cast": "a hard-working little brown honeybee, a yellow butterfly, and a little Vietnamese girl Na",
+     "pageScenes": [
+      "early morning dew on leaves, the little bee flying out to find flowers",
+      "the bee flying between pomelo and longan flowers collecting nectar, golden pollen on its legs",
+      "the yellow butterfly asking the bee a question, the bee smiling while working",
+      "evening, a beehive full of golden honeycomb cells, bees bringing honey home",
+      "Na eating bread with honey at a table, a picture of the little bee next to her, Na smiling"
+     ]
     },
     {
      "id": "sau-thanh-buom",
@@ -1684,7 +1724,15 @@
       "Bướm vỗ cánh bay lên, ngắm vườn hoa từ trên cao. Bướm hiểu rằng ai cũng cần thời gian để lớn lên."
      ],
      "lesson": "Ai cũng cần thời gian để lớn. Bé hãy kiên nhẫn và tin vào bản thân nhé.",
-     "scene": "a beautiful colorful butterfly emerging from a cocoon on a green leaf, a cute caterpillar version shown nearby, flower garden"
+     "scene": "a beautiful colorful butterfly emerging from a cocoon on a green leaf, a cute caterpillar version shown nearby, flower garden",
+     "cast": "a small green caterpillar with big eyes, a wise old tree with a kind face, and birds",
+     "pageScenes": [
+      "a tree branch, the little caterpillar crawling slowly while birds fly in the sky",
+      "the caterpillar looking sad, the kind old tree talking to it gently",
+      "the caterpillar munching leaves and growing bigger, then wrapping itself in a cocoon",
+      "the cocoon cracking open and a beautiful colorful butterfly coming out",
+      "the butterfly flying over a garden full of flowers, the old tree smiling"
+     ]
     },
     {
      "id": "cay-co-thu",
@@ -1698,7 +1746,15 @@
       "Bạn nhỏ xin lỗi cây đa. Từ đó, bạn cùng ông tưới nước cho cây non, và ngồi nghe chim hót dưới gốc đa mỗi chiều."
      ],
      "lesson": "Bé không bẻ cành, ngắt lá. Hãy bảo vệ cây xanh nhé.",
-     "scene": "a huge old banyan tree full of happy birds at a Vietnamese village entrance, a grandpa and a child sitting in its shade listening to birds"
+     "scene": "a huge old banyan tree full of happy birds at a Vietnamese village entrance, a grandpa and a child sitting in its shade listening to birds",
+     "cast": "a giant old banyan tree with a gentle face, many little birds, a little Vietnamese boy with a stick, and his grandpa",
+     "pageScenes": [
+      "a village entrance with a giant old banyan tree, many little birds in its branches",
+      "the little boy with a stick about to break a branch and carve the trunk, leaves falling",
+      "the little birds chirping and flying around the boy, the boy stopping in surprise",
+      "grandpa patting the boy's head and explaining, pointing at the shade of the tree",
+      "the boy and grandpa watering a young sapling, then sitting under the banyan listening to birds at sunset"
+     ]
     },
     {
      "id": "bong-den-met",
@@ -1712,7 +1768,15 @@
       "Từ đó, đèn nào cũng được nghỉ ngơi khi không cần. Bóng đèn sáng vui vẻ mỗi khi Na bật lên."
      ],
      "lesson": "Ra khỏi phòng, bé nhớ tắt đèn, tắt quạt để tiết kiệm điện nhé.",
-     "scene": "a little Vietnamese girl switching off a light switch decorated with a star sticker, a cute smiling light bulb character resting, cozy home at evening"
+     "scene": "a little Vietnamese girl switching off a light switch decorated with a star sticker, a cute smiling light bulb character resting, cozy home at evening",
+     "cast": "a little Vietnamese girl Na with a bob haircut, her father, and cute light bulbs with faces",
+     "pageScenes": [
+      "a house at evening with lights on in empty rooms, Na walking out of a room leaving the light on",
+      "night, the living room light bulb looking tired and flickering with a sleepy face",
+      "father explaining to Na, a little dreamy picture of a power plant and a warm Earth",
+      "Na sticking small star stickers next to light switches",
+      "Na switching off a light when leaving a room, the light bulbs resting happily"
+     ]
     },
     {
      "id": "bon-mua",
@@ -1726,7 +1790,15 @@
       "Nàng Hạ hiểu ra, nhường cho nàng Thu. Từ đó, bốn nàng tiên thay nhau đến, mỗi mùa một vẻ đẹp riêng."
      ],
      "lesson": "Mỗi mùa đều đẹp. Biết nhường nhau, thay phiên nhau thì mọi việc đều tốt.",
-     "scene": "four cute fairy sisters representing spring flowers, summer sun, autumn leaves and winter snow holding hands in a circle over a Vietnamese landscape"
+     "scene": "four cute fairy sisters representing spring flowers, summer sun, autumn leaves and winter snow holding hands in a circle over a Vietnamese landscape",
+     "cast": "four fairy sisters: Spring in green, Summer in red, Autumn in yellow and Winter in white, all gentle and cute",
+     "pageScenes": [
+      "the four fairy sisters standing together over a Vietnamese countryside",
+      "Spring in green making peach and apricot blossoms bloom, Summer in red bringing sunshine and children playing at the beach",
+      "Autumn in yellow with falling leaves and a mid-autumn full moon, Winter in white with cold wind and a family cozy together",
+      "Summer refusing to leave, dry wilting plants, the other three sisters talking kindly to her",
+      "the four sisters holding hands in a circle, each season shown around them in a beautiful wheel"
+     ]
     },
     {
      "id": "chu-cun-bi-lac",
@@ -1740,7 +1812,15 @@
       "Bạn ấy cảm ơn Bin. Từ đó hai bạn hay dắt cún đi dạo cùng nhau."
      ],
      "lesson": "Bé yêu thương con vật, không đánh, không ném đá con vật nhé.",
-     "scene": "a kind little Vietnamese boy and his mother drying a small wet yellow puppy with a towel under a porch, rain outside, puppy wagging tail"
+     "scene": "a kind little Vietnamese boy and his mother drying a small wet yellow puppy with a towel under a porch, rain outside, puppy wagging tail",
+     "cast": "a little Vietnamese boy Bin in a raincoat, his mother and father, a small skinny yellow puppy, and a little girl who owns the puppy",
+     "pageScenes": [
+      "rainy day, a small wet yellow puppy shivering under an eave, Bin noticing it",
+      "a child about to throw a stone, Bin stepping in front of the puppy to protect it",
+      "mother drying the puppy with a towel and giving it a bowl of rice, the puppy wagging its tail",
+      "father putting up a lost puppy notice at the alley, then a little girl running to hug the puppy",
+      "Bin and the little girl walking the yellow puppy together in a sunny park"
+     ]
     }
    ]
   },
@@ -1762,7 +1842,15 @@
       "Na ôm gấu, nghĩ về chuyến đi biển. Chẳng mấy chốc, Na ngủ say. Na không còn sợ bóng tối nữa."
      ],
      "lesson": "Bóng tối không có gì đáng sợ. Sợ thì bé gọi bố mẹ và hít thở thật sâu nhé.",
-     "scene": "a father shining a small flashlight into a child's bedroom corner revealing just a coat on a hook, little Vietnamese girl hugging a teddy bear in bed with a moon night light"
+     "scene": "a father shining a small flashlight into a child's bedroom corner revealing just a coat on a hook, little Vietnamese girl hugging a teddy bear in bed with a moon night light",
+     "cast": "a little Vietnamese girl Na with a bob haircut in star pajamas, her father, and her teddy bear",
+     "pageScenes": [
+      "a dark bedroom at night, Na in bed hugging the blanket, a scary shadow in the corner",
+      "father shining a small flashlight at the corner, revealing a jacket hanging on a hook",
+      "father shining the flashlight under the bed at slippers and behind the curtain at a teddy bear, Na smiling",
+      "father giving Na a moon-shaped night light with soft yellow glow",
+      "Na sleeping peacefully hugging her teddy bear, a dreamy bubble of a beach trip"
+     ]
     },
     {
      "id": "ngay-dau-di-hoc",
@@ -1776,7 +1864,15 @@
       "Chiều đến, mẹ đến đón đúng như đã hứa. Bin chạy ào ra: “Mẹ ơi, mai con lại đi học nhé!”"
      ],
      "lesson": "Đi học vui lắm! Bố mẹ luôn quay lại đón bé.",
-     "scene": "a little Vietnamese boy with a small backpack waving goodbye to his mother at a colorful kindergarten gate, a smiling teacher holding his hand"
+     "scene": "a little Vietnamese boy with a small backpack waving goodbye to his mother at a colorful kindergarten gate, a smiling teacher holding his hand",
+     "cast": "a little Vietnamese boy Bin with a small backpack, his mother, and a kind kindergarten teacher",
+     "pageScenes": [
+      "kindergarten gate in the morning, Bin hugging his mother tightly",
+      "mother kneeling down and kissing Bin's palm, Bin listening",
+      "the teacher leading Bin into a bright classroom with toys, a book corner and a goldfish tank",
+      "Bin playing blocks and singing with other children, pressing his palm to his cheek and smiling",
+      "afternoon, Bin running happily into his mother's arms at the gate"
+     ]
     },
     {
      "id": "nui-lua-gian-du",
@@ -1790,7 +1886,15 @@
       "Bin nói với em: “Anh buồn vì tháp bị đổ. Lần sau em cẩn thận nhé.” Rồi hai anh em cùng xếp lại tháp mới."
      ],
      "lesson": "Khi giận, bé hít thở thật sâu, rồi nói ra cảm xúc của mình, không đánh, không ném đồ.",
-     "scene": "a little Vietnamese boy taking a deep calming breath with his mother, a cute small cartoon volcano cooling down above, toy blocks on the floor, younger sister nearby"
+     "scene": "a little Vietnamese boy taking a deep calming breath with his mother, a cute small cartoon volcano cooling down above, toy blocks on the floor, younger sister nearby",
+     "cast": "a little Vietnamese boy Bin, his toddler sister, and their mother",
+     "pageScenes": [
+      "the toddler sister knocking over Bin's block tower, Bin with an angry red face and a small cartoon volcano above his head",
+      "Bin clenching his fists about to shout, toys scattered around",
+      "mother hugging Bin gently on the floor",
+      "mother and Bin breathing in like smelling a flower and blowing out like blowing a candle, the little volcano shrinking",
+      "Bin and his sister building a new block tower together, both smiling"
+     ]
     },
     {
      "id": "chiec-binh-vo",
@@ -1804,7 +1908,15 @@
       "Mẹ ôm Mít: “Bình vỡ thì mua cái khác được. Con nói thật, mẹ quý hơn mọi thứ.” Mẹ dặn Mít lần sau ra sân chơi bóng."
      ],
      "lesson": "Làm sai thì nói thật. Nói thật là dũng cảm.",
-     "scene": "a little Vietnamese boy with arms crossed apologizing honestly to his understanding mother next to a broken flower vase, a sleeping cat on the sofa"
+     "scene": "a little Vietnamese boy with arms crossed apologizing honestly to his understanding mother next to a broken flower vase, a sleeping cat on the sofa",
+     "cast": "a little Vietnamese boy Mit, his mother, and a sleepy tabby cat",
+     "pageScenes": [
+      "a living room, Mit's ball hitting a flower vase, the vase breaking",
+      "Mit worried, holding broken pieces and looking at the space under a cabinet",
+      "Mit looking at the tabby cat sleeping peacefully on a cushion, Mit feeling sorry",
+      "mother coming home, Mit standing with arms folded apologizing",
+      "mother hugging Mit warmly, then Mit playing ball happily in the yard"
+     ]
     },
     {
      "id": "oc-sen-kien-nhan",
@@ -1818,7 +1930,15 @@
       "Châu Chấu bay tới, ngạc nhiên: “Cậu làm được thật!” Ốc Sên mỉm cười: “Chậm mà chắc, không bỏ cuộc là tới.”"
      ],
      "lesson": "Kiên nhẫn và không bỏ cuộc thì sẽ làm được.",
-     "scene": "a determined cute little snail reaching a beautiful red flower on top of a grassy hill at sunset, a surprised grasshopper nearby"
+     "scene": "a determined cute little snail reaching a beautiful red flower on top of a grassy hill at sunset, a surprised grasshopper nearby",
+     "cast": "a small cute snail with a spiral shell and a playful green grasshopper",
+     "pageScenes": [
+      "the snail at the bottom of a hill looking up at a beautiful red flower on top",
+      "the grasshopper laughing while the snail smiles determinedly",
+      "the snail crawling over a pebble, past a puddle and through weeds, resting a little",
+      "sunset on the hilltop, the snail arriving next to the blooming red flower",
+      "the grasshopper flying over amazed, the snail smiling proudly by the flower"
+     ]
     },
     {
      "id": "bac-si-gau",
@@ -1832,7 +1952,15 @@
       "Bác sĩ tặng Na một miếng dán hình ngôi sao: “Cháu dũng cảm quá!” Na thấy mình như một siêu anh hùng."
      ],
      "lesson": "Đi khám bác sĩ giúp bé khoẻ mạnh. Bé dũng cảm nhé!",
-     "scene": "a gentle bear doctor with a stethoscope listening to a brave little Vietnamese girl's heartbeat in a bright friendly clinic, mother holding her hand"
+     "scene": "a gentle bear doctor with a stethoscope listening to a brave little Vietnamese girl's heartbeat in a bright friendly clinic, mother holding her hand",
+     "cast": "a little Vietnamese girl Na in a pink dress, her mother, and a kind bear doctor in a white coat with a stethoscope",
+     "pageScenes": [
+      "a cheerful clinic waiting room, Na hiding behind her mother",
+      "the bear doctor listening to Na's heartbeat with a stethoscope, little hearts floating",
+      "the bear doctor checking Na's throat with a light, Na looking nervous",
+      "mother holding Na's hand, Na counting on her fingers, the doctor gently giving a quick vaccine on her arm",
+      "the bear doctor giving Na a star sticker, Na posing like a little superhero"
+     ]
     },
     {
      "id": "tap-di-xe-dap",
@@ -1846,7 +1974,15 @@
       "Bin reo lên: “Bố ơi, con đi được rồi!” Bin hiểu rằng, ngã không sao, quan trọng là đứng dậy và thử lại."
      ],
      "lesson": "Ngã thì đứng dậy, thử lại. Cố gắng thì sẽ làm được.",
-     "scene": "a joyful little Vietnamese boy riding a blue bicycle by himself in a park, his father cheering behind with open arms"
+     "scene": "a joyful little Vietnamese boy riding a blue bicycle by himself in a park, his father cheering behind with open arms",
+     "cast": "a little Vietnamese boy Bin with a blue bicycle and a helmet, and his father",
+     "pageScenes": [
+      "a park path, Bin on a new blue bicycle tipping over",
+      "Bin sitting on the ground with a scraped knee, crying",
+      "father sitting beside Bin, putting a bandage on his knee and comforting him",
+      "father holding the back of the bike seat, then letting go, Bin pedaling on his own",
+      "Bin riding happily down the path cheering, father clapping behind"
+     ]
     },
     {
      "id": "may-nho-hay-khoc",
@@ -1860,7 +1996,15 @@
       "Mây Nhỏ thấy nhẹ tênh, trắng tinh trở lại. Ông Mặt Trời chiếu nắng qua những giọt mưa, tạo thành chiếc cầu vồng thật đẹp."
      ],
      "lesson": "Buồn thì bé khóc cũng được, rồi kể cho bố mẹ nghe để lòng nhẹ hơn.",
-     "scene": "a cute little gray cloud crying soft rain beside a kind smiling sun, then a beautiful rainbow appearing, pastel sky"
+     "scene": "a cute little gray cloud crying soft rain beside a kind smiling sun, then a beautiful rainbow appearing, pastel sky",
+     "cast": "a little gray cloud with a sad face and a kind smiling grandpa sun",
+     "pageScenes": [
+      "the sky with a little cloud growing gray and heavy, other white clouds far away",
+      "the sun asking, the little cloud bursting into tears of rain",
+      "the sun sitting quietly next to the crying cloud",
+      "the little cloud telling its story, the sun listening kindly",
+      "the cloud white and light again, a beautiful rainbow made by sunshine through the rain"
+     ]
     },
     {
      "id": "thua-cung-khong-sao",
@@ -1874,7 +2018,15 @@
       "Na lau nước mắt, chạy đến bắt tay Mít: “Chúc mừng cậu!” Mít cười: “Mai tụi mình cùng tập chạy nhé!”"
      ],
      "lesson": "Thua cũng không sao. Bé chúc mừng bạn và cố gắng hơn lần sau nhé.",
-     "scene": "a little Vietnamese girl shaking hands and congratulating a smiling boy holding a gold medal at a kindergarten sports day, flags and balloons"
+     "scene": "a little Vietnamese girl shaking hands and congratulating a smiling boy holding a gold medal at a kindergarten sports day, flags and balloons",
+     "cast": "a little Vietnamese girl Na with pigtails in sports clothes, her friend Mit, and their teacher",
+     "pageScenes": [
+      "a school field with a running race, Na at the start line looking eager",
+      "the race, Mit crossing the finish line first and Na coming third",
+      "Na sad with teary eyes at the side of the field",
+      "the teacher kneeling and talking kindly to Na",
+      "Na shaking hands with Mit and smiling, both children cheerful"
+     ]
     },
     {
      "id": "vit-con-xau-xi",
@@ -1888,7 +2040,15 @@
       "Đàn thiên nga bay đến chào đón bạn mới. Thiên Nga hiểu rằng mỗi người đều đẹp theo cách riêng của mình."
      ],
      "lesson": "Ai cũng có vẻ đẹp riêng. Đừng chê bạn, và bé hãy tin vào chính mình nhé.",
-     "scene": "a beautiful young white swan looking at its reflection in a calm spring lake, other swans swimming toward it in welcome, flowers around"
+     "scene": "a beautiful young white swan looking at its reflection in a calm spring lake, other swans swimming toward it in welcome, flowers around",
+     "cast": "a gray fluffy duckling with a long neck that grows into a white swan, yellow ducklings, and a flock of swans",
+     "pageScenes": [
+      "a duck nest by a pond, a big egg hatching into a gray long-necked duckling among yellow ducklings",
+      "the yellow ducklings teasing, the gray duckling walking away sadly across fields and marshes in winter",
+      "the gray duckling finding food alone among snowy reeds, growing bigger",
+      "spring, the young bird looking at its reflection in a lake and seeing a beautiful white swan",
+      "a flock of white swans welcoming the new swan on a sparkling lake"
+     ]
     }
    ]
   },
@@ -1910,7 +2070,15 @@
       "Bé nhắm mắt lại. Ông Trăng mỉm cười, gác giấc ngủ cho bé đến sáng. Chúc bé ngủ ngon!"
      ],
      "lesson": "Đêm đến là lúc mọi vật nghỉ ngơi. Bé yên tâm ngủ ngon nhé.",
-     "scene": "a gentle smiling crescent moon character glowing over a peaceful Vietnamese village at night, a child sleeping by an open window, bamboo and rice fields"
+     "scene": "a gentle smiling crescent moon character glowing over a peaceful Vietnamese village at night, a child sleeping by an open window, bamboo and rice fields",
+     "cast": "a gentle smiling yellow moon with a kind face and a sleeping Vietnamese child",
+     "pageScenes": [
+      "the sun setting and a smiling yellow moon rising over a Vietnamese village",
+      "the moon looking down at chickens in their coop, a buffalo resting and bamboo swaying",
+      "the moon peeking through the window of a child's bedroom, whispering",
+      "silver moonlight over rooftops, rice fields and a calm river",
+      "the child sleeping peacefully, the moon smiling and watching over"
+     ]
     },
     {
      "id": "ngoi-sao-nho",
@@ -1924,7 +2092,15 @@
       "Từ đó, đêm nào bé cũng chào Sao Nhỏ trước khi ngủ. Sao Nhỏ biết rằng dù bé nhỏ, mình vẫn mang lại niềm vui."
      ],
      "lesson": "Dù nhỏ bé, bé vẫn rất quan trọng và đáng yêu.",
-     "scene": "a tiny cute smiling twinkling star in a deep blue night sky waving at a little Vietnamese girl at her bedroom window, other big stars around"
+     "scene": "a tiny cute smiling twinkling star in a deep blue night sky waving at a little Vietnamese girl at her bedroom window, other big stars around",
+     "cast": "a tiny little star with a cute face, big bright stars, and a little Vietnamese girl in pajamas",
+     "pageScenes": [
+      "the night sky, big bright stars shining and a tiny star glowing faintly",
+      "the tiny star looking sad among the big stars",
+      "a little girl at her window unable to sleep, pointing at the tiny star",
+      "the girl waving at the tiny star, the star twinkling happily",
+      "the girl waving goodnight in bed, the tiny star smiling through the window"
+     ]
     },
     {
      "id": "gau-bong-canh-giac",
@@ -1938,7 +2114,15 @@
       "Trời sáng, Gấu Bông lại nằm im như chưa có gì. Bin thức dậy, ôm Gấu Bông: “Chào buổi sáng, bạn thân!”"
      ],
      "lesson": "Ngủ ngon thì có những giấc mơ đẹp. Bé ôm bạn gấu và ngủ thật ngoan nhé.",
-     "scene": "a cute brown teddy bear gently pulling a blanket over a sleeping little Vietnamese boy, dreamy bubbles showing dinosaurs and dolphins, moonlit bedroom"
+     "scene": "a cute brown teddy bear gently pulling a blanket over a sleeping little Vietnamese boy, dreamy bubbles showing dinosaurs and dolphins, moonlit bedroom",
+     "cast": "a little Vietnamese boy Bin in pajamas and his brown teddy bear",
+     "pageScenes": [
+      "daytime, Bin playing with his teddy bear, then night, the teddy lying next to him in bed",
+      "Bin asleep, the teddy bear opening its eyes in the moonlight",
+      "the teddy bear tucking the blanket over Bin and shooing away a little dark cloud",
+      "Bin's dream: riding a friendly dinosaur, eating ice cream on a cloud, swimming with dolphins",
+      "morning sunshine, Bin waking up and hugging his teddy bear"
+     ]
     },
     {
      "id": "dem-cuu",
@@ -1952,7 +2136,15 @@
       "“Bảy… tám…” Đến chú cừu thứ chín, Mít đã ngủ say lúc nào không biết. Các chú cừu cũng nằm xuống bãi cỏ, ngủ ngon lành."
      ],
      "lesson": "Khó ngủ thì bé nhắm mắt, thở chậm và đếm cừu nhé.",
-     "scene": "fluffy cute white sheep with sleepy faces jumping over a little wooden fence in a moonlit meadow, one wearing a tiny red hat, stars above"
+     "scene": "fluffy cute white sheep with sleepy faces jumping over a little wooden fence in a moonlit meadow, one wearing a tiny red hat, stars above",
+     "cast": "a little Vietnamese boy Mit in pajamas, his mother, and fluffy cartoon sheep",
+     "pageScenes": [
+      "night, Mit tossing and turning in bed, wide awake",
+      "mother sitting on the bed, a dream bubble with a green meadow and a fence",
+      "Mit with eyes closed, sheep jumping over a fence, one wearing a red hat, one yawning",
+      "the sheep jumping slower and slower, rubbing their eyes and yawning",
+      "Mit fast asleep, the sheep lying down sleeping on the grass under the stars"
+     ]
     },
     {
      "id": "chuc-ngu-ngon-ca-nha",
@@ -1966,7 +2158,15 @@
       "Cuối cùng, mẹ đắp chăn cho Na, hát khe khẽ. Mẹ nói: “Chúc con gái mẹ ngủ ngon.” Na mỉm cười, nhắm mắt."
      ],
      "lesson": "Trước khi ngủ, bé chúc mọi người trong nhà ngủ ngon nhé.",
-     "scene": "a little Vietnamese girl in star pajamas hugging her grandparents goodnight in a cozy home at night, a sleepy cat and a moon night light"
+     "scene": "a little Vietnamese girl in star pajamas hugging her grandparents goodnight in a cozy home at night, a sleepy cat and a moon night light",
+     "cast": "a little Vietnamese girl Na in star pajamas, her grandparents, father, mother, baby sibling and a cat",
+     "pageScenes": [
+      "a bathroom, Na brushing her teeth and putting on star pajamas",
+      "Na saying goodnight to her grandparents, grandpa patting her head",
+      "father kissing Na's forehead, Na waving goodnight to the smiling baby",
+      "Na waving goodnight to the cat, a potted plant and the night light",
+      "mother tucking Na into bed and singing softly, Na smiling with eyes closed"
+     ]
     },
     {
      "id": "giac-mo-bong-bay",
@@ -1980,7 +2180,15 @@
       "Mây đưa Bin về tận giường. Sáng ra Bin tỉnh dậy, mỉm cười kể cho mẹ nghe giấc mơ thật đẹp."
      ],
      "lesson": "Ngủ ngon thì có giấc mơ đẹp. Sáng dậy bé kể giấc mơ cho bố mẹ nghe nhé.",
-     "scene": "a happy little Vietnamese boy floating in the sky holding a bunch of colorful balloons, sitting with a fluffy smiling cloud at sunset, birds flying"
+     "scene": "a happy little Vietnamese boy floating in the sky holding a bunch of colorful balloons, sitting with a fluffy smiling cloud at sunset, birds flying",
+     "cast": "a little Vietnamese boy Bin in pajamas holding a bunch of colorful balloons, sparrows and a friendly cloud",
+     "pageScenes": [
+      "Bin dreaming, holding a bunch of colorful balloons in his bedroom",
+      "Bin floating up with the balloons over rooftops, rice fields and bamboo",
+      "Bin meeting a flock of sparrows in the sky",
+      "Bin sitting on a soft smiling cloud, watching a red sunset and the first stars",
+      "morning, Bin in bed telling his mother about the dream, smiling"
+     ]
     },
     {
      "id": "bac-cu-gac-dem",
@@ -1994,7 +2202,15 @@
       "Các bạn nhỏ ngủ thật ngon. Sáng ra, khi bác Cú đi ngủ, cả khu rừng thì thầm: “Cảm ơn bác Cú!”"
      ],
      "lesson": "Có người lớn luôn bảo vệ bé. Bé yên tâm ngủ ngon nhé.",
-     "scene": "a kind wise owl with big round eyes tucking a blanket over a sleeping baby bunny in a cozy forest burrow under a starry sky"
+     "scene": "a kind wise owl with big round eyes tucking a blanket over a sleeping baby bunny in a cozy forest burrow under a starry sky",
+     "cast": "a wise kind owl with big round eyes and sleepy forest animals: a rabbit, a squirrel and a hedgehog",
+     "pageScenes": [
+      "a dark forest, the rabbit, squirrel and hedgehog going into their homes to sleep",
+      "the owl on a branch with big round open eyes, watching over the forest",
+      "the owl closing the squirrel's door and tucking a blanket over the baby rabbit",
+      "windy night, the owl singing a lullaby, musical notes floating",
+      "morning, the owl going to sleep, the animals waving thank you"
+     ]
     },
     {
      "id": "thuyen-giay",
@@ -2008,7 +2224,15 @@
       "Rồi thuyền chầm chậm đưa Na về lại phòng ngủ. Na kéo chăn, ôm thuyền giấy, ngủ say thật say."
      ],
      "lesson": "Bé tưởng tượng những điều đẹp đẽ trước khi ngủ, giấc ngủ sẽ thật ngon.",
-     "scene": "a little Vietnamese girl sailing a big white paper boat on a calm moonlit river, fireflies glowing like lanterns, a carp jumping, dreamy night"
+     "scene": "a little Vietnamese girl sailing a big white paper boat on a calm moonlit river, fireflies glowing like lanterns, a carp jumping, dreamy night",
+     "cast": "a little Vietnamese girl Na in pajamas and her father, and a white paper boat",
+     "pageScenes": [
+      "father folding a white paper boat for Na, Na putting it next to her pillow",
+      "a dream, the paper boat growing big, Na stepping aboard on a moonlit river",
+      "fireflies glowing like lanterns along the banks, a carp jumping and frogs singing",
+      "the boat passing a fairy-tale village with a starfruit tree and a man under a banyan tree",
+      "Na back in bed hugging the paper boat, sleeping soundly"
+     ]
     },
     {
      "id": "loi-ru-cua-me",
@@ -2022,7 +2246,15 @@
       "Mẹ đứng ở cửa, mỉm cười. Lời ru ngọt ngào lại đi tiếp, sang thêm một em bé nữa."
      ],
      "lesson": "Lời ru của bà, của mẹ chứa đầy yêu thương. Bé hãy giữ gìn những bài hát ru nhé.",
-     "scene": "a Vietnamese mother gently rocking a baby in a traditional hammock singing a lullaby, a white stork flying over rice fields seen through the window, warm night lamp"
+     "scene": "a Vietnamese mother gently rocking a baby in a traditional hammock singing a lullaby, a white stork flying over rice fields seen through the window, warm night lamp",
+     "cast": "a Vietnamese mother, her son Bin, and his baby sister, in a traditional home with a hammock",
+     "pageScenes": [
+      "a cozy Vietnamese home at night, mother rocking baby Bin in a hammock",
+      "mother singing a lullaby, a stork flying over green fields in a dream bubble",
+      "older Bin asking mother a question, a picture of grandma singing to young mother on the wall",
+      "Bin gently rocking his baby sister in the hammock and singing, the baby falling asleep",
+      "mother smiling at the doorway watching Bin and his sleeping sister"
+     ]
     },
     {
      "id": "dan-dom-dom",
@@ -2036,7 +2268,15 @@
       "Mẹ Thỏ đang đứng chờ, ôm Thỏ con vào lòng. Thỏ con cảm ơn đom đóm và hứa lần sau sẽ về nhà trước khi trời tối."
      ],
      "lesson": "Bé về nhà trước khi trời tối nhé. Bạn bè luôn sẵn lòng giúp đỡ nhau.",
-     "scene": "a trail of glowing fireflies lighting a path through a dark magical forest for a little bunny, its mother waiting at a cozy burrow door"
+     "scene": "a trail of glowing fireflies lighting a path through a dark magical forest for a little bunny, its mother waiting at a cozy burrow door",
+     "cast": "a little white bunny, glowing fireflies, and mother rabbit",
+     "pageScenes": [
+      "dusk in a forest, the little bunny realizing it is getting dark and looking lost",
+      "the bunny curled under a tree, a few small lights appearing",
+      "a swarm of cute fireflies surrounding the bunny, the smallest firefly talking",
+      "the fireflies forming a glowing path, the bunny following over a stream and a hill",
+      "mother rabbit hugging the bunny at the burrow door, fireflies glowing around"
+     ]
     }
    ]
   }
