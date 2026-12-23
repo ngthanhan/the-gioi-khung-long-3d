@@ -1821,9 +1821,59 @@ Generate a square 1:1 image: page 5 of the same bedtime story. Draw a NEW pictur
 Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a bedtime story: a brave little bunny shaking its head and running to its mother at the front door of a cozy house, colorful candies left behind on the path, big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
 ```
 
+#### #61 trang 1 · File: `061-vien-keo-nguoi-la-1.png`
+```text
+Generate a square 1:1 image: Adorable friendly 3D Pixar-style picture book illustration, page 1 of a 5-page bedtime story. Characters (keep them exactly the same on every page of this story): a little white bunny in a yellow shirt, its mother bunny in a blue dress, a stranger (a gray wolf in a hat and long coat holding a bag of colorful candy), and a friendly elephant security guard. Scene: the little bunny playing with a ball near the garden gate, a stranger in a hat and coat approaching with a bag of candy. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+#### #61 trang 2 · File: `061-vien-keo-nguoi-la-2.png`
+```text
+Generate a square 1:1 image: page 2 of the same bedtime story. Draw a NEW picture with a clearly different composition, camera angle and action for this scene (not a small edit of the previous picture), same art style and the same characters looking exactly the same as before (a little white bunny in a yellow shirt, its mother bunny in a blue dress, a stranger (a gray wolf in a hat and long coat holding a bag of colorful candy), and a friendly elephant security guard). Scene: the stranger bending down offering candy, the bunny looking at the candy with wide eyes. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+#### #61 trang 3 · File: `061-vien-keo-nguoi-la-3.png`
+```text
+Generate a square 1:1 image: page 3 of the same bedtime story. Draw a NEW picture with a clearly different composition, camera angle and action for this scene (not a small edit of the previous picture), same art style and the same characters looking exactly the same as before (a little white bunny in a yellow shirt, its mother bunny in a blue dress, a stranger (a gray wolf in a hat and long coat holding a bag of colorful candy), and a friendly elephant security guard). Scene: the bunny shaking its head firmly with arms crossed saying no, a small memory bubble of mother's warning. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+#### #61 trang 4 · File: `061-vien-keo-nguoi-la-4.png`
+```text
+Generate a square 1:1 image: page 4 of the same bedtime story. Draw a NEW picture with a clearly different composition, camera angle and action for this scene (not a small edit of the previous picture), same art style and the same characters looking exactly the same as before (a little white bunny in a yellow shirt, its mother bunny in a blue dress, a stranger (a gray wolf in a hat and long coat holding a bag of colorful candy), and a friendly elephant security guard). Scene: the bunny running into the house to mother, mother hugging it and waving to the elephant security guard. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+#### #61 trang 5 · File: `061-vien-keo-nguoi-la-5.png`
+```text
+Generate a square 1:1 image: page 5 of the same bedtime story. Draw a NEW picture with a clearly different composition, camera angle and action for this scene (not a small edit of the previous picture), same art style and the same characters looking exactly the same as before (a little white bunny in a yellow shirt, its mother bunny in a blue dress, a stranger (a gray wolf in a hat and long coat holding a bag of colorful candy), and a friendly elephant security guard). Scene: inside the cozy house, mother bunny kneeling and praising the little bunny, both smiling. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
 ### #62 Heo con và cái ao · File: `062-heo-con-va-cai-ao.png`
 ```text
 Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a bedtime story: a little piglet stepping back safely from the edge of a pond with water lilies, a duck in the water waving warning, father pig coming with a long pole, big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+#### #62 trang 1 · File: `062-heo-con-va-cai-ao-1.png`
+```text
+Generate a square 1:1 image: Adorable friendly 3D Pixar-style picture book illustration, page 1 of a 5-page bedtime story. Characters (keep them exactly the same on every page of this story): a little pink piglet in blue overalls, its father pig in a straw hat, and a white duck. Scene: a pretty pond behind a farmhouse with pink water lilies blooming. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+#### #62 trang 2 · File: `062-heo-con-va-cai-ao-2.png`
+```text
+Generate a square 1:1 image: page 2 of the same bedtime story. Draw a NEW picture with a clearly different composition, camera angle and action for this scene (not a small edit of the previous picture), same art style and the same characters looking exactly the same as before (a little pink piglet in blue overalls, its father pig in a straw hat, and a white duck). Scene: the piglet stepping close to the slippery muddy edge of the pond reaching for a water lily. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+#### #62 trang 3 · File: `062-heo-con-va-cai-ao-3.png`
+```text
+Generate a square 1:1 image: page 3 of the same bedtime story. Draw a NEW picture with a clearly different composition, camera angle and action for this scene (not a small edit of the previous picture), same art style and the same characters looking exactly the same as before (a little pink piglet in blue overalls, its father pig in a straw hat, and a white duck). Scene: the white duck swimming and quacking a warning, the piglet startled and stepping back. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+#### #62 trang 4 · File: `062-heo-con-va-cai-ao-4.png`
+```text
+Generate a square 1:1 image: page 4 of the same bedtime story. Draw a NEW picture with a clearly different composition, camera angle and action for this scene (not a small edit of the previous picture), same art style and the same characters looking exactly the same as before (a little pink piglet in blue overalls, its father pig in a straw hat, and a white duck). Scene: father pig using a long bamboo pole to pick the water lily, the piglet watching from a safe distance. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+#### #62 trang 5 · File: `062-heo-con-va-cai-ao-5.png`
+```text
+Generate a square 1:1 image: page 5 of the same bedtime story. Draw a NEW picture with a clearly different composition, camera angle and action for this scene (not a small edit of the previous picture), same art style and the same characters looking exactly the same as before (a little pink piglet in blue overalls, its father pig in a straw hat, and a white duck). Scene: father pig kneeling and talking seriously but kindly to the piglet holding the flower, away from the water. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
 ```
 
 ### #63 Ổ điện không phải đồ chơi · File: `063-o-dien.png`
@@ -1831,9 +1881,59 @@ Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a
 Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a bedtime story: a mother cat gently holding her kitten's paw away from a wall socket and putting a safety cover on it, cozy living room, big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
 ```
 
+#### #63 trang 1 · File: `063-o-dien-1.png`
+```text
+Generate a square 1:1 image: Adorable friendly 3D Pixar-style picture book illustration, page 1 of a 5-page bedtime story. Characters (keep them exactly the same on every page of this story): a little orange kitten with a pink bow, and its mother cat in a green apron. Scene: a living room wall with a power outlet at kitten height, the curious kitten staring at it. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+#### #63 trang 2 · File: `063-o-dien-2.png`
+```text
+Generate a square 1:1 image: page 2 of the same bedtime story. Draw a NEW picture with a clearly different composition, camera angle and action for this scene (not a small edit of the previous picture), same art style and the same characters looking exactly the same as before (a little orange kitten with a pink bow, and its mother cat in a green apron). Scene: the kitten reaching toward the outlet holding a hair clip, a warning glow around the outlet. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+#### #63 trang 3 · File: `063-o-dien-3.png`
+```text
+Generate a square 1:1 image: page 3 of the same bedtime story. Draw a NEW picture with a clearly different composition, camera angle and action for this scene (not a small edit of the previous picture), same art style and the same characters looking exactly the same as before (a little orange kitten with a pink bow, and its mother cat in a green apron). Scene: mother cat rushing over and gently holding the kitten's paw to stop it. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+#### #63 trang 4 · File: `063-o-dien-4.png`
+```text
+Generate a square 1:1 image: page 4 of the same bedtime story. Draw a NEW picture with a clearly different composition, camera angle and action for this scene (not a small edit of the previous picture), same art style and the same characters looking exactly the same as before (a little orange kitten with a pink bow, and its mother cat in a green apron). Scene: mother cat pressing a plastic safety cover onto the outlet, pointing at a cord and a fan as things not to touch. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+#### #63 trang 5 · File: `063-o-dien-5.png`
+```text
+Generate a square 1:1 image: page 5 of the same bedtime story. Draw a NEW picture with a clearly different composition, camera angle and action for this scene (not a small edit of the previous picture), same art style and the same characters looking exactly the same as before (a little orange kitten with a pink bow, and its mother cat in a green apron). Scene: the happy kitten playing with a ball of yarn on the rug far from the wall. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
 ### #64 Bếp nóng, bé tránh xa · File: `064-bep-nong.png`
 ```text
 Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a bedtime story: a little Vietnamese boy standing safely behind a chalk line on the kitchen floor handing vegetables to his mother cooking at the stove, big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+#### #64 trang 1 · File: `064-bep-nong-1.png`
+```text
+Generate a square 1:1 image: Adorable friendly 3D Pixar-style picture book illustration, page 1 of a 5-page bedtime story. Characters (keep them exactly the same on every page of this story): a little Vietnamese boy Bin in a red t-shirt, and his mother in a yellow apron. Scene: a cozy kitchen, a pot of soup boiling with steam on the stove, mother cooking. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+#### #64 trang 2 · File: `064-bep-nong-2.png`
+```text
+Generate a square 1:1 image: page 2 of the same bedtime story. Draw a NEW picture with a clearly different composition, camera angle and action for this scene (not a small edit of the previous picture), same art style and the same characters looking exactly the same as before (a little Vietnamese boy Bin in a red t-shirt, and his mother in a yellow apron). Scene: Bin running in and standing on tiptoes trying to peek into the hot pot. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+#### #64 trang 3 · File: `064-bep-nong-3.png`
+```text
+Generate a square 1:1 image: page 3 of the same bedtime story. Draw a NEW picture with a clearly different composition, camera angle and action for this scene (not a small edit of the previous picture), same art style and the same characters looking exactly the same as before (a little Vietnamese boy Bin in a red t-shirt, and his mother in a yellow apron). Scene: mother picking Bin up and stepping back away from the stove, explaining gently. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+#### #64 trang 4 · File: `064-bep-nong-4.png`
+```text
+Generate a square 1:1 image: page 4 of the same bedtime story. Draw a NEW picture with a clearly different composition, camera angle and action for this scene (not a small edit of the previous picture), same art style and the same characters looking exactly the same as before (a little Vietnamese boy Bin in a red t-shirt, and his mother in a yellow apron). Scene: mother drawing a chalk safety line on the kitchen floor, Bin standing behind it. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+#### #64 trang 5 · File: `064-bep-nong-5.png`
+```text
+Generate a square 1:1 image: page 5 of the same bedtime story. Draw a NEW picture with a clearly different composition, camera angle and action for this scene (not a small edit of the previous picture), same art style and the same characters looking exactly the same as before (a little Vietnamese boy Bin in a red t-shirt, and his mother in a yellow apron). Scene: Bin behind the line handing vegetables to mother, then eating a bowl of cooled soup at the table. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
 ```
 
 ### #65 Đèn xanh, đèn đỏ · File: `065-den-xanh-den-do.png`
@@ -1841,9 +1941,59 @@ Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a
 Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a bedtime story: a little Vietnamese girl holding her father's hand crossing a zebra crosswalk, a traffic light showing green, friendly city street with motorbikes stopped, big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
 ```
 
+#### #65 trang 1 · File: `065-den-xanh-den-do-1.png`
+```text
+Generate a square 1:1 image: Adorable friendly 3D Pixar-style picture book illustration, page 1 of a 5-page bedtime story. Characters (keep them exactly the same on every page of this story): a little Vietnamese girl Na in a pink dress with a small backpack, and her father in a white shirt. Scene: a city crossroads with a traffic light, father holding Na's hand on the sidewalk. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+#### #65 trang 2 · File: `065-den-xanh-den-do-2.png`
+```text
+Generate a square 1:1 image: page 2 of the same bedtime story. Draw a NEW picture with a clearly different composition, camera angle and action for this scene (not a small edit of the previous picture), same art style and the same characters looking exactly the same as before (a little Vietnamese girl Na in a pink dress with a small backpack, and her father in a white shirt). Scene: father pointing at the traffic light showing red, yellow and green, Na listening curiously. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+#### #65 trang 3 · File: `065-den-xanh-den-do-3.png`
+```text
+Generate a square 1:1 image: page 3 of the same bedtime story. Draw a NEW picture with a clearly different composition, camera angle and action for this scene (not a small edit of the previous picture), same art style and the same characters looking exactly the same as before (a little Vietnamese girl Na in a pink dress with a small backpack, and her father in a white shirt). Scene: the pedestrian signal turning to a green walking figure, father holding Na's hand tightly. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+#### #65 trang 4 · File: `065-den-xanh-den-do-4.png`
+```text
+Generate a square 1:1 image: page 4 of the same bedtime story. Draw a NEW picture with a clearly different composition, camera angle and action for this scene (not a small edit of the previous picture), same art style and the same characters looking exactly the same as before (a little Vietnamese girl Na in a pink dress with a small backpack, and her father in a white shirt). Scene: father and Na looking left and right, then walking on the white zebra crossing. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+#### #65 trang 5 · File: `065-den-xanh-den-do-5.png`
+```text
+Generate a square 1:1 image: page 5 of the same bedtime story. Draw a NEW picture with a clearly different composition, camera angle and action for this scene (not a small edit of the previous picture), same art style and the same characters looking exactly the same as before (a little Vietnamese girl Na in a pink dress with a small backpack, and her father in a white shirt). Scene: Na happily singing and swinging father's hand on the other side of the street. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
 ### #66 Chiếc mũ bảo hiểm · File: `066-mu-bao-hiem.png`
 ```text
 Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a bedtime story: a cheerful little Vietnamese boy wearing a cute green dinosaur helmet sitting behind his mother on a scooter, city street, big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+#### #66 trang 1 · File: `066-mu-bao-hiem-1.png`
+```text
+Generate a square 1:1 image: Adorable friendly 3D Pixar-style picture book illustration, page 1 of a 5-page bedtime story. Characters (keep them exactly the same on every page of this story): a little Vietnamese boy Bin in a school uniform, his mother in a light jacket, a scooter, and a green dinosaur-shaped kids helmet. Scene: morning outside the house, mother on a scooter holding out a green dinosaur helmet to Bin. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+#### #66 trang 2 · File: `066-mu-bao-hiem-2.png`
+```text
+Generate a square 1:1 image: page 2 of the same bedtime story. Draw a NEW picture with a clearly different composition, camera angle and action for this scene (not a small edit of the previous picture), same art style and the same characters looking exactly the same as before (a little Vietnamese boy Bin in a school uniform, his mother in a light jacket, a scooter, and a green dinosaur-shaped kids helmet). Scene: Bin shaking his head and fanning himself, refusing the helmet. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+#### #66 trang 3 · File: `066-mu-bao-hiem-3.png`
+```text
+Generate a square 1:1 image: page 3 of the same bedtime story. Draw a NEW picture with a clearly different composition, camera angle and action for this scene (not a small edit of the previous picture), same art style and the same characters looking exactly the same as before (a little Vietnamese boy Bin in a school uniform, his mother in a light jacket, a scooter, and a green dinosaur-shaped kids helmet). Scene: mother kneeling and explaining, a playful picture of a turtle with a hard shell next to them. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+#### #66 trang 4 · File: `066-mu-bao-hiem-4.png`
+```text
+Generate a square 1:1 image: page 4 of the same bedtime story. Draw a NEW picture with a clearly different composition, camera angle and action for this scene (not a small edit of the previous picture), same art style and the same characters looking exactly the same as before (a little Vietnamese boy Bin in a school uniform, his mother in a light jacket, a scooter, and a green dinosaur-shaped kids helmet). Scene: Bin putting on the dinosaur helmet himself and clicking the strap, mother checking it. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+#### #66 trang 5 · File: `066-mu-bao-hiem-5.png`
+```text
+Generate a square 1:1 image: page 5 of the same bedtime story. Draw a NEW picture with a clearly different composition, camera angle and action for this scene (not a small edit of the previous picture), same art style and the same characters looking exactly the same as before (a little Vietnamese boy Bin in a school uniform, his mother in a light jacket, a scooter, and a green dinosaur-shaped kids helmet). Scene: Bin sitting safely behind mother on the scooter hugging her, both smiling, riding down a street. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
 ```
 
 ### #67 Bé lạc mẹ ở siêu thị · File: `067-lac-me.png`
@@ -1851,9 +2001,59 @@ Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a
 Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a bedtime story: a little Vietnamese girl talking calmly to a kind shop assistant in uniform in a bright supermarket aisle, her mother running toward her with open arms, big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
 ```
 
+#### #67 trang 1 · File: `067-lac-me-1.png`
+```text
+Generate a square 1:1 image: Adorable friendly 3D Pixar-style picture book illustration, page 1 of a 5-page bedtime story. Characters (keep them exactly the same on every page of this story): a little Vietnamese girl Na with pigtails in a red dress, her mother in a purple blouse, and a kind female shop assistant in a uniform. Scene: a supermarket, Na looking at a toy shelf, then turning around and not seeing mother. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+#### #67 trang 2 · File: `067-lac-me-2.png`
+```text
+Generate a square 1:1 image: page 2 of the same bedtime story. Draw a NEW picture with a clearly different composition, camera angle and action for this scene (not a small edit of the previous picture), same art style and the same characters looking exactly the same as before (a little Vietnamese girl Na with pigtails in a red dress, her mother in a purple blouse, and a kind female shop assistant in a uniform). Scene: Na standing still in the aisle looking worried, taking a deep breath. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+#### #67 trang 3 · File: `067-lac-me-3.png`
+```text
+Generate a square 1:1 image: page 3 of the same bedtime story. Draw a NEW picture with a clearly different composition, camera angle and action for this scene (not a small edit of the previous picture), same art style and the same characters looking exactly the same as before (a little Vietnamese girl Na with pigtails in a red dress, her mother in a purple blouse, and a kind female shop assistant in a uniform). Scene: Na talking to a kind shop assistant in uniform, telling her mother's name and phone number. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+#### #67 trang 4 · File: `067-lac-me-4.png`
+```text
+Generate a square 1:1 image: page 4 of the same bedtime story. Draw a NEW picture with a clearly different composition, camera angle and action for this scene (not a small edit of the previous picture), same art style and the same characters looking exactly the same as before (a little Vietnamese girl Na with pigtails in a red dress, her mother in a purple blouse, and a kind female shop assistant in a uniform). Scene: the shop assistant on the phone, mother running down the aisle toward Na. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+#### #67 trang 5 · File: `067-lac-me-5.png`
+```text
+Generate a square 1:1 image: page 5 of the same bedtime story. Draw a NEW picture with a clearly different composition, camera angle and action for this scene (not a small edit of the previous picture), same art style and the same characters looking exactly the same as before (a little Vietnamese girl Na with pigtails in a red dress, her mother in a purple blouse, and a kind female shop assistant in a uniform). Scene: mother hugging Na tightly, the shop assistant smiling beside them. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
 ### #68 Thuốc không phải kẹo · File: `068-thuoc-khong-phai-keo.png`
 ```text
 Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a bedtime story: a kind Vietnamese grandpa placing a medicine bottle on a high shelf and giving a banana to his smiling grandson, big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+#### #68 trang 1 · File: `068-thuoc-khong-phai-keo-1.png`
+```text
+Generate a square 1:1 image: Adorable friendly 3D Pixar-style picture book illustration, page 1 of a 5-page bedtime story. Characters (keep them exactly the same on every page of this story): a little Vietnamese boy Bin in a blue t-shirt, and his grandpa with white hair and glasses. Scene: grandpa's table with a bottle of round pink pills that look like candy. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+#### #68 trang 2 · File: `068-thuoc-khong-phai-keo-2.png`
+```text
+Generate a square 1:1 image: page 2 of the same bedtime story. Draw a NEW picture with a clearly different composition, camera angle and action for this scene (not a small edit of the previous picture), same art style and the same characters looking exactly the same as before (a little Vietnamese boy Bin in a blue t-shirt, and his grandpa with white hair and glasses). Scene: Bin reaching for the pill bottle, thinking it is candy. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+#### #68 trang 3 · File: `068-thuoc-khong-phai-keo-3.png`
+```text
+Generate a square 1:1 image: page 3 of the same bedtime story. Draw a NEW picture with a clearly different composition, camera angle and action for this scene (not a small edit of the previous picture), same art style and the same characters looking exactly the same as before (a little Vietnamese boy Bin in a blue t-shirt, and his grandpa with white hair and glasses). Scene: grandpa gently stopping Bin's hand, explaining that it is medicine. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+#### #68 trang 4 · File: `068-thuoc-khong-phai-keo-4.png`
+```text
+Generate a square 1:1 image: page 4 of the same bedtime story. Draw a NEW picture with a clearly different composition, camera angle and action for this scene (not a small edit of the previous picture), same art style and the same characters looking exactly the same as before (a little Vietnamese boy Bin in a blue t-shirt, and his grandpa with white hair and glasses). Scene: grandpa putting the medicine bottle on a high shelf of a cabinet. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+#### #68 trang 5 · File: `068-thuoc-khong-phai-keo-5.png`
+```text
+Generate a square 1:1 image: page 5 of the same bedtime story. Draw a NEW picture with a clearly different composition, camera angle and action for this scene (not a small edit of the previous picture), same art style and the same characters looking exactly the same as before (a little Vietnamese boy Bin in a blue t-shirt, and his grandpa with white hair and glasses). Scene: grandpa giving Bin a ripe banana, Bin happily eating it next to grandpa. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
 ```
 
 ### #69 Chú chim ngoài cửa sổ · File: `069-cua-so-ban-cong.png`
@@ -1861,9 +2061,59 @@ Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a
 Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a bedtime story: a father holding his little Vietnamese daughter safely away from a balcony railing as a small bird eats seeds from a flower pot, apartment balcony, big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
 ```
 
+#### #69 trang 1 · File: `069-cua-so-ban-cong-1.png`
+```text
+Generate a square 1:1 image: Adorable friendly 3D Pixar-style picture book illustration, page 1 of a 5-page bedtime story. Characters (keep them exactly the same on every page of this story): a little Vietnamese girl Na in a yellow dress, and her father in a gray t-shirt, and a small sparrow. Scene: a high apartment balcony with potted plants and a railing, a little sparrow singing on the railing. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+#### #69 trang 2 · File: `069-cua-so-ban-cong-2.png`
+```text
+Generate a square 1:1 image: page 2 of the same bedtime story. Draw a NEW picture with a clearly different composition, camera angle and action for this scene (not a small edit of the previous picture), same art style and the same characters looking exactly the same as before (a little Vietnamese girl Na in a yellow dress, and her father in a gray t-shirt, and a small sparrow). Scene: Na pulling a chair toward the balcony railing, about to climb. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+#### #69 trang 3 · File: `069-cua-so-ban-cong-3.png`
+```text
+Generate a square 1:1 image: page 3 of the same bedtime story. Draw a NEW picture with a clearly different composition, camera angle and action for this scene (not a small edit of the previous picture), same art style and the same characters looking exactly the same as before (a little Vietnamese girl Na in a yellow dress, and her father in a gray t-shirt, and a small sparrow). Scene: father quickly lifting Na down from the chair, holding her safely. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+#### #69 trang 4 · File: `069-cua-so-ban-cong-4.png`
+```text
+Generate a square 1:1 image: page 4 of the same bedtime story. Draw a NEW picture with a clearly different composition, camera angle and action for this scene (not a small edit of the previous picture), same art style and the same characters looking exactly the same as before (a little Vietnamese girl Na in a yellow dress, and her father in a gray t-shirt, and a small sparrow). Scene: father and Na standing away from the railing, the sparrow eating seeds from a plant pot. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+#### #69 trang 5 · File: `069-cua-so-ban-cong-5.png`
+```text
+Generate a square 1:1 image: page 5 of the same bedtime story. Draw a NEW picture with a clearly different composition, camera angle and action for this scene (not a small edit of the previous picture), same art style and the same characters looking exactly the same as before (a little Vietnamese girl Na in a yellow dress, and her father in a gray t-shirt, and a small sparrow). Scene: Na hugging father and pinky-promising, the sparrow nearby, cozy living room through the door. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
 ### #70 Cơ thể của bé · File: `070-co-the-cua-be.png`
 ```text
 Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a bedtime story: a kind kindergarten teacher with happy Vietnamese children raising their hands confidently in a bright classroom, a big heart drawing on the board, big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, children's picture book style for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+#### #70 trang 1 · File: `070-co-the-cua-be-1.png`
+```text
+Generate a square 1:1 image: Adorable friendly 3D Pixar-style picture book illustration, page 1 of a 5-page bedtime story. Characters (keep them exactly the same on every page of this story): a kind female kindergarten teacher in a blue ao dai, a little Vietnamese boy Mit, and a class of small children, all fully clothed in school clothes. Scene: a bright kindergarten classroom, the teacher asking a question, children raising hands happily. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+#### #70 trang 2 · File: `070-co-the-cua-be-2.png`
+```text
+Generate a square 1:1 image: page 2 of the same bedtime story. Draw a NEW picture with a clearly different composition, camera angle and action for this scene (not a small edit of the previous picture), same art style and the same characters looking exactly the same as before (a kind female kindergarten teacher in a blue ao dai, a little Vietnamese boy Mit, and a class of small children, all fully clothed in school clothes). Scene: the teacher holding a simple picture card with a big heart and a protective shield symbol, children listening. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+#### #70 trang 3 · File: `070-co-the-cua-be-3.png`
+```text
+Generate a square 1:1 image: page 3 of the same bedtime story. Draw a NEW picture with a clearly different composition, camera angle and action for this scene (not a small edit of the previous picture), same art style and the same characters looking exactly the same as before (a kind female kindergarten teacher in a blue ao dai, a little Vietnamese boy Mit, and a class of small children, all fully clothed in school clothes). Scene: the children practicing saying 'No!' with hands up in a stop gesture, then pretending to run to a parent figure. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+#### #70 trang 4 · File: `070-co-the-cua-be-4.png`
+```text
+Generate a square 1:1 image: page 4 of the same bedtime story. Draw a NEW picture with a clearly different composition, camera angle and action for this scene (not a small edit of the previous picture), same art style and the same characters looking exactly the same as before (a kind female kindergarten teacher in a blue ao dai, a little Vietnamese boy Mit, and a class of small children, all fully clothed in school clothes). Scene: Mit raising his hand to ask a question, the teacher kneeling and answering warmly. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+```
+
+#### #70 trang 5 · File: `070-co-the-cua-be-5.png`
+```text
+Generate a square 1:1 image: page 5 of the same bedtime story. Draw a NEW picture with a clearly different composition, camera angle and action for this scene (not a small edit of the previous picture), same art style and the same characters looking exactly the same as before (a kind female kindergarten teacher in a blue ao dai, a little Vietnamese boy Mit, and a class of small children, all fully clothed in school clothes). Scene: the whole class holding hands in a circle singing together, hearts floating above them. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
 ```
 
 ## 🌳 Yêu thiên nhiên

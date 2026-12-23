@@ -1386,7 +1386,15 @@
       "Mẹ khen: “Con làm đúng lắm! Người lạ có cho gì, con cũng nói Không, chạy về và kể với bố mẹ nhé.”"
      ],
      "lesson": "Không nhận quà và không đi theo người lạ. Chạy về kể với bố mẹ ngay.",
-     "scene": "a brave little bunny shaking its head and running to its mother at the front door of a cozy house, colorful candies left behind on the path"
+     "scene": "a brave little bunny shaking its head and running to its mother at the front door of a cozy house, colorful candies left behind on the path",
+     "cast": "a little white bunny in a yellow shirt, its mother bunny in a blue dress, a stranger (a gray wolf in a hat and long coat holding a bag of colorful candy), and a friendly elephant security guard",
+     "pageScenes": [
+      "the little bunny playing with a ball near the garden gate, a stranger in a hat and coat approaching with a bag of candy",
+      "the stranger bending down offering candy, the bunny looking at the candy with wide eyes",
+      "the bunny shaking its head firmly with arms crossed saying no, a small memory bubble of mother's warning",
+      "the bunny running into the house to mother, mother hugging it and waving to the elephant security guard",
+      "inside the cozy house, mother bunny kneeling and praising the little bunny, both smiling"
+     ]
     },
     {
      "id": "heo-con-va-cai-ao",
@@ -1400,7 +1408,15 @@
       "Bố dặn: “Không bao giờ chơi một mình gần ao, hồ, sông, giếng. Muốn tập bơi, con phải có người lớn đi cùng.”"
      ],
      "lesson": "Bé không chơi một mình gần ao, hồ, sông, suối nhé.",
-     "scene": "a little piglet stepping back safely from the edge of a pond with water lilies, a duck in the water waving warning, father pig coming with a long pole"
+     "scene": "a little piglet stepping back safely from the edge of a pond with water lilies, a duck in the water waving warning, father pig coming with a long pole",
+     "cast": "a little pink piglet in blue overalls, its father pig in a straw hat, and a white duck",
+     "pageScenes": [
+      "a pretty pond behind a farmhouse with pink water lilies blooming",
+      "the piglet stepping close to the slippery muddy edge of the pond reaching for a water lily",
+      "the white duck swimming and quacking a warning, the piglet startled and stepping back",
+      "father pig using a long bamboo pole to pick the water lily, the piglet watching from a safe distance",
+      "father pig kneeling and talking seriously but kindly to the piglet holding the flower, away from the water"
+     ]
     },
     {
      "id": "o-dien",
@@ -1414,7 +1430,15 @@
       "Mèo con gật đầu. Mèo con quay ra chơi với quả bóng len, an toàn và vui vẻ."
      ],
      "lesson": "Bé không sờ ổ điện, dây điện. Đó không phải đồ chơi.",
-     "scene": "a mother cat gently holding her kitten's paw away from a wall socket and putting a safety cover on it, cozy living room"
+     "scene": "a mother cat gently holding her kitten's paw away from a wall socket and putting a safety cover on it, cozy living room",
+     "cast": "a little orange kitten with a pink bow, and its mother cat in a green apron",
+     "pageScenes": [
+      "a living room wall with a power outlet at kitten height, the curious kitten staring at it",
+      "the kitten reaching toward the outlet holding a hair clip, a warning glow around the outlet",
+      "mother cat rushing over and gently holding the kitten's paw to stop it",
+      "mother cat pressing a plastic safety cover onto the outlet, pointing at a cord and a fan as things not to touch",
+      "the happy kitten playing with a ball of yarn on the rug far from the wall"
+     ]
     },
     {
      "id": "bep-nong",
@@ -1428,7 +1452,15 @@
       "Bin đứng sau vạch, làm “phụ bếp”, đưa mẹ rau. Nấu xong, mẹ múc cho Bin bát canh đã nguội bớt."
      ],
      "lesson": "Bé tránh xa bếp lửa, nồi nóng, phích nước sôi nhé.",
-     "scene": "a little Vietnamese boy standing safely behind a chalk line on the kitchen floor handing vegetables to his mother cooking at the stove"
+     "scene": "a little Vietnamese boy standing safely behind a chalk line on the kitchen floor handing vegetables to his mother cooking at the stove",
+     "cast": "a little Vietnamese boy Bin in a red t-shirt, and his mother in a yellow apron",
+     "pageScenes": [
+      "a cozy kitchen, a pot of soup boiling with steam on the stove, mother cooking",
+      "Bin running in and standing on tiptoes trying to peek into the hot pot",
+      "mother picking Bin up and stepping back away from the stove, explaining gently",
+      "mother drawing a chalk safety line on the kitchen floor, Bin standing behind it",
+      "Bin behind the line handing vegetables to mother, then eating a bowl of cooled soup at the table"
+     ]
     },
     {
      "id": "den-xanh-den-do",
@@ -1442,7 +1474,15 @@
       "Na hát vang: “Đèn đỏ dừng lại, đèn xanh mình đi, luôn nắm tay bố mẹ khi sang đường!”"
      ],
      "lesson": "Qua đường, bé luôn nắm tay người lớn và đi khi đèn xanh nhé.",
-     "scene": "a little Vietnamese girl holding her father's hand crossing a zebra crosswalk, a traffic light showing green, friendly city street with motorbikes stopped"
+     "scene": "a little Vietnamese girl holding her father's hand crossing a zebra crosswalk, a traffic light showing green, friendly city street with motorbikes stopped",
+     "cast": "a little Vietnamese girl Na in a pink dress with a small backpack, and her father in a white shirt",
+     "pageScenes": [
+      "a city crossroads with a traffic light, father holding Na's hand on the sidewalk",
+      "father pointing at the traffic light showing red, yellow and green, Na listening curiously",
+      "the pedestrian signal turning to a green walking figure, father holding Na's hand tightly",
+      "father and Na looking left and right, then walking on the white zebra crossing",
+      "Na happily singing and swinging father's hand on the other side of the street"
+     ]
     },
     {
      "id": "mu-bao-hiem",
@@ -1456,7 +1496,15 @@
       "Bin ôm chặt mẹ, ngồi ngay ngắn. Bin nói: “Con là chú rùa đội mũ, an toàn nhất phố!”"
      ],
      "lesson": "Ngồi trên xe máy, xe đạp, bé luôn đội mũ bảo hiểm và cài quai nhé.",
-     "scene": "a cheerful little Vietnamese boy wearing a cute green dinosaur helmet sitting behind his mother on a scooter, city street"
+     "scene": "a cheerful little Vietnamese boy wearing a cute green dinosaur helmet sitting behind his mother on a scooter, city street",
+     "cast": "a little Vietnamese boy Bin in a school uniform, his mother in a light jacket, a scooter, and a green dinosaur-shaped kids helmet",
+     "pageScenes": [
+      "morning outside the house, mother on a scooter holding out a green dinosaur helmet to Bin",
+      "Bin shaking his head and fanning himself, refusing the helmet",
+      "mother kneeling and explaining, a playful picture of a turtle with a hard shell next to them",
+      "Bin putting on the dinosaur helmet himself and clicking the strap, mother checking it",
+      "Bin sitting safely behind mother on the scooter hugging her, both smiling, riding down a street"
+     ]
     },
     {
      "id": "lac-me",
@@ -1470,7 +1518,15 @@
       "Mẹ khen: “Con thật bình tĩnh! Nhớ tên bố mẹ và số điện thoại là rất quan trọng đấy.”"
      ],
      "lesson": "Bị lạc, bé đứng yên, nhờ cô chú mặc đồng phục và nói số điện thoại của bố mẹ.",
-     "scene": "a little Vietnamese girl talking calmly to a kind shop assistant in uniform in a bright supermarket aisle, her mother running toward her with open arms"
+     "scene": "a little Vietnamese girl talking calmly to a kind shop assistant in uniform in a bright supermarket aisle, her mother running toward her with open arms",
+     "cast": "a little Vietnamese girl Na with pigtails in a red dress, her mother in a purple blouse, and a kind female shop assistant in a uniform",
+     "pageScenes": [
+      "a supermarket, Na looking at a toy shelf, then turning around and not seeing mother",
+      "Na standing still in the aisle looking worried, taking a deep breath",
+      "Na talking to a kind shop assistant in uniform, telling her mother's name and phone number",
+      "the shop assistant on the phone, mother running down the aisle toward Na",
+      "mother hugging Na tightly, the shop assistant smiling beside them"
+     ]
     },
     {
      "id": "thuoc-khong-phai-keo",
@@ -1484,7 +1540,15 @@
       "Ông lấy cho Bin một quả chuối chín. Bin ăn ngon lành và hứa không bao giờ tự lấy thuốc."
      ],
      "lesson": "Bé không tự lấy thuốc. Chỉ uống thuốc khi người lớn cho nhé.",
-     "scene": "a kind Vietnamese grandpa placing a medicine bottle on a high shelf and giving a banana to his smiling grandson"
+     "scene": "a kind Vietnamese grandpa placing a medicine bottle on a high shelf and giving a banana to his smiling grandson",
+     "cast": "a little Vietnamese boy Bin in a blue t-shirt, and his grandpa with white hair and glasses",
+     "pageScenes": [
+      "grandpa's table with a bottle of round pink pills that look like candy",
+      "Bin reaching for the pill bottle, thinking it is candy",
+      "grandpa gently stopping Bin's hand, explaining that it is medicine",
+      "grandpa putting the medicine bottle on a high shelf of a cabinet",
+      "grandpa giving Bin a ripe banana, Bin happily eating it next to grandpa"
+     ]
     },
     {
      "id": "cua-so-ban-cong",
@@ -1498,7 +1562,15 @@
       "Na thích lắm. Na hứa với bố: “Con không trèo lên cửa sổ, ban công nữa ạ.”"
      ],
      "lesson": "Bé không trèo lên cửa sổ, lan can, ban công nhé.",
-     "scene": "a father holding his little Vietnamese daughter safely away from a balcony railing as a small bird eats seeds from a flower pot, apartment balcony"
+     "scene": "a father holding his little Vietnamese daughter safely away from a balcony railing as a small bird eats seeds from a flower pot, apartment balcony",
+     "cast": "a little Vietnamese girl Na in a yellow dress, and her father in a gray t-shirt, and a small sparrow",
+     "pageScenes": [
+      "a high apartment balcony with potted plants and a railing, a little sparrow singing on the railing",
+      "Na pulling a chair toward the balcony railing, about to climb",
+      "father quickly lifting Na down from the chair, holding her safely",
+      "father and Na standing away from the railing, the sparrow eating seeds from a plant pot",
+      "Na hugging father and pinky-promising, the sparrow nearby, cozy living room through the door"
+     ]
     },
     {
      "id": "co-the-cua-be",
@@ -1512,7 +1584,15 @@
       "Cả lớp cùng hát: “Cơ thể của em, em yêu em quý. Ai chạm không được, nói Không thật to!”"
      ],
      "lesson": "Cơ thể là của bé. Ai làm bé sợ, bé nói Không, chạy đi và kể với bố mẹ.",
-     "scene": "a kind kindergarten teacher with happy Vietnamese children raising their hands confidently in a bright classroom, a big heart drawing on the board"
+     "scene": "a kind kindergarten teacher with happy Vietnamese children raising their hands confidently in a bright classroom, a big heart drawing on the board",
+     "cast": "a kind female kindergarten teacher in a blue ao dai, a little Vietnamese boy Mit, and a class of small children, all fully clothed in school clothes",
+     "pageScenes": [
+      "a bright kindergarten classroom, the teacher asking a question, children raising hands happily",
+      "the teacher holding a simple picture card with a big heart and a protective shield symbol, children listening",
+      "the children practicing saying 'No!' with hands up in a stop gesture, then pretending to run to a parent figure",
+      "Mit raising his hand to ask a question, the teacher kneeling and answering warmly",
+      "the whole class holding hands in a circle singing together, hearts floating above them"
+     ]
     }
    ]
   },
