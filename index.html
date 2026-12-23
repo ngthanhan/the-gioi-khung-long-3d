@@ -1395,6 +1395,147 @@
     @media (prefers-reduced-motion: reduce) {
       .page-turn.next:not(:disabled) { animation: none; }
     }
+
+    /* =========================================================
+       GIAO DIỆN PHẲNG (12/2026): bỏ bìa sách, bóng đổ, viền dày,
+       thu gọn khoảng trống. Giữ trang trái/phải và lật trang.
+       ========================================================= */
+    html, body { background: var(--bg); background-image: none; }
+    .site-header { background: var(--bg); backdrop-filter: none; border-bottom: 1px solid var(--border); }
+    .header-inner { padding: 8px 14px; }
+    .site-footer { border-top: 1px solid var(--border); padding: 12px 14px; }
+    .main { padding: 10px 14px 28px; }
+
+    /* Bỏ hiệu ứng nổi 3D trên mọi nút và thẻ */
+    .menu-btn, .tool-btn, .nav-tab, .nav-tab.active, .btn-speak, .pager-btn, .read-big-btn,
+    .read-big-btn.vn, .read-big-btn.en, .manners-ask, .manners-choice, .quiz-option, .quiz-prompt-card,
+    .dino-card, .dino-card:hover, .hero, .studio-card, .kid-chapters button, .kid-chapters button.active,
+    .story-item, .story-icon, .story-icon.auto, .story-icon.auto.on, .nav-arrow, .studio-nav .nav-arrow,
+    .filter-pill, .progress-pill, .quiz-score, .btn-study-link, .search-box input { box-shadow: none; }
+    .read-big-btn:hover, .dino-card:hover, .story-item:hover, .story-icon:hover, .manners-choice:hover,
+    .quiz-option:hover:not(:disabled) { transform: none; }
+    .read-big-btn:active, .story-icon:active, .manners-ask:active, .btn-speak:active { transform: scale(0.97); box-shadow: none; }
+    .story-icon.voice.on { box-shadow: 0 0 0 3px var(--cover); }
+    .dino-card.speaking { box-shadow: 0 0 0 3px var(--sun); }
+    .read-big-btn, .manners-ask, .manners-choice, .quiz-option, .kid-chapters button { border-width: 2px; }
+
+    /* Sách → hai cột phẳng, không bìa, không gáy */
+    .book, .stories-book {
+      background: none; background-image: none;
+      padding: 0; border-radius: 0; box-shadow: none;
+    }
+    .book-pages { gap: 10px; }
+    .book-pages::after { display: none; }
+    .book-page, .book-page.left, .book-page.right {
+      background: var(--surface); background-image: none;
+      border: 1px solid var(--border); border-radius: 14px;
+      box-shadow: none;
+      padding: 10px 14px 60px; gap: 10px;
+    }
+    .page-head { font-size: 0.8rem; padding-bottom: 4px; border-bottom: 1px solid var(--border); min-height: 0; }
+    .book-page.right .page-head { font-style: normal; }
+    .page-num {
+      bottom: 14px; height: 32px; min-width: 32px; padding: 0 8px;
+      border: 1px solid var(--border); background: var(--surface-soft);
+      font-size: 0.95rem;
+    }
+    .page-hint { font-size: 0.88rem; }
+
+    /* Nút lật trang: nút tròn phẳng thay cho góc giấy gập */
+    .page-turn { width: 52px; height: 52px; bottom: 8px; filter: none; animation: none !important; }
+    .page-turn::before { display: none; }
+    .page-turn.next { right: 10px; }
+    .page-turn.prev { left: 10px; filter: none; }
+    .page-turn span, .page-turn.next span, .page-turn.prev span {
+      inset: 0; top: 0; left: 0; right: 0; width: 52px; height: 52px; padding: 0;
+      box-shadow: none; font-size: 1.25rem;
+    }
+    .page-turn:hover { transform: none; }
+    .page-turn:active span { transform: scale(0.94); box-shadow: none; }
+    .flip-face::after { display: none; }
+
+    /* Thanh bên */
+    .sidebar { background: var(--surface); border-right: 1px solid var(--border); box-shadow: none; padding: 10px 10px 18px; }
+    .sidebar-head { padding: 2px 4px 8px; margin-bottom: 6px; border-bottom: 1px solid var(--border); }
+    .nav-tabs { gap: 4px; }
+    .nav-tab { padding: 9px 12px 9px 16px; background: var(--surface-soft); }
+    .side-ch::after { display: none; }
+    .side-label { margin: 10px 6px 4px; }
+
+    /* Khám phá */
+    .hero { background: var(--surface); border: 1px solid var(--border); padding: 12px 14px; margin-bottom: 10px; border-radius: 14px; }
+    .hero::before { display: none; }
+    .explore-toolbar { gap: 8px; margin-bottom: 8px; }
+    .chapter-strip { padding: 0; gap: 6px; align-items: center; }
+    .chapter-strip .filter-pill {
+      border-radius: 999px; border: 1px solid var(--border); background: var(--surface);
+      padding: 7px 13px; box-shadow: none;
+    }
+    .chapter-strip .filter-pill.active { padding: 7px 13px; background: var(--cover); border-color: var(--cover); }
+    .explore-book .page-cards { gap: 10px; }
+    .explore-book .dino-card { border: 1px solid var(--border); border-radius: 14px; box-shadow: none; }
+    .pager { margin-top: 10px; }
+    .pager-btn { border-width: 1px; min-height: 40px; }
+
+    /* Tab chương / bài học: hàng icon phẳng */
+    #panel-studio .kid-chapters, #panel-manners .kid-chapters, #panel-stories .kid-chapters {
+      align-items: center; gap: 6px; padding: 0; margin-bottom: 8px;
+    }
+    #panel-studio .kid-chapters button, #panel-manners .kid-chapters button, #panel-stories .kid-chapters button {
+      height: 48px; width: 52px; border-radius: 12px;
+      border: 1px solid var(--border); background: var(--surface); box-shadow: none;
+    }
+    #panel-studio .kid-chapters button.active, #panel-manners .kid-chapters button.active, #panel-stories .kid-chapters button.active {
+      height: 48px; background: var(--cover); border-color: var(--cover);
+    }
+    #panel-manners .kid-chapters button.done, #panel-stories .kid-chapters button.done { box-shadow: none; border-color: var(--sun); }
+
+    /* Ảnh: phẳng, không xoay, không viền trắng dày */
+    .studio-book .studio-frame, .manners-book .studio-frame, .stories-book .studio-frame, .stories-book .story-frame {
+      border: 1px solid var(--border); border-radius: 12px; box-shadow: none; transform: none;
+    }
+    .studio-book .studio-frame { max-width: 520px; }
+    .studio-book .kid-words, .manners-book .kid-words { gap: 10px; }
+    .studio-book .read-big-btn { min-height: 96px; }
+    .kid-words .read-big-btn { padding: 10px 14px; }
+    .manners-choices { gap: 10px; }
+    .manners-choice { padding: 10px 8px; }
+    .manners-book .studio-frame { max-width: 420px; }
+
+    /* Truyện */
+    .story-list { gap: 6px; }
+    .story-item { border-width: 1px; padding: 6px 10px 6px 6px; background: var(--surface-soft); }
+    .story-icon { background: var(--surface-soft); }
+    .story-lesson { border-width: 1px; border-style: solid; }
+    @media (min-width: 861px) { .stories-book .book-page { padding-bottom: 90px; } }
+
+    /* Đố vui */
+    .book-single { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 14px; box-shadow: none; }
+    .book-single .quiz-prompt-card { border-width: 1px; padding: 14px; margin-bottom: 10px; }
+    .quiz-controls { margin-bottom: 10px; }
+    .quiz-grid { gap: 10px; }
+    .quiz-option { border-width: 2px; }
+
+    @media (max-width: 860px) {
+      .main { padding: 8px 8px 24px; }
+      .book-pages { gap: 8px; }
+      .book-page, .book-page.left, .book-page.right { padding: 8px 10px 12px; box-shadow: none; border-radius: 12px; }
+      .book-page.right { padding-bottom: 64px; }
+      .page-turn { width: 52px; height: 52px; bottom: 8px; }
+      .page-turn.next { right: 10px; }
+      .page-turn.prev { left: 10px; }
+      .book-single { padding: 10px; }
+      .stories-book:has(.story-frame) { margin: 0 -8px; padding: 0; }
+      #panel-studio .kid-chapters, #panel-manners .kid-chapters, #panel-stories .kid-chapters { padding: 0; }
+      #panel-studio .kid-chapters button, #panel-manners .kid-chapters button, #panel-stories .kid-chapters button,
+      #panel-studio .kid-chapters button.active, #panel-manners .kid-chapters button.active, #panel-stories .kid-chapters button.active { width: 46px; height: 44px; }
+      .hero { padding: 10px 12px; }
+      .header-inner { flex-wrap: nowrap; padding: 6px 10px; }
+      .brand-text { min-width: 0; }
+      .brand-text h1 { font-size: 1rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+      .header-tools { flex-wrap: nowrap; flex-shrink: 0; }
+      .tool-btn { white-space: nowrap; padding: 6px 10px; }
+    }
   </style>
 </head>
 <body>
