@@ -1158,7 +1158,15 @@
       "Từ đó, sáng nào tối nào Cá Sấu cũng đánh răng. Hàm răng trắng tinh, Cá Sấu cười thật tươi."
      ],
      "lesson": "Bé đánh răng buổi sáng và trước khi đi ngủ nhé.",
-     "scene": "a cute baby crocodile brushing its big white teeth with a toothbrush and foam in a bright bathroom, smiling at the mirror"
+     "scene": "a cute baby crocodile brushing its big white teeth with a toothbrush and foam in a bright bathroom, smiling at the mirror",
+     "cast": "a cute baby green crocodile with big eyes, its mother crocodile in a floral apron, and a kind hippo dentist in a white coat",
+     "pageScenes": [
+      "night, baby crocodile in bed with candy wrappers, waving away mother who holds a toothbrush",
+      "morning, baby crocodile holding its cheek in pain, looking in a mirror at teeth with little black spots",
+      "a friendly dentist office, the hippo dentist examining the crocodile's open mouth, tiny cartoon germs on the teeth",
+      "the hippo dentist showing how to brush up and down with a giant toothbrush model, the crocodile copying",
+      "the baby crocodile with sparkling white teeth smiling big at the bathroom mirror, mother hugging it"
+     ]
     },
     {
      "id": "rua-tay-xa-phong",
@@ -1172,7 +1180,15 @@
       "Tay Bin sạch thơm. Bin ăn bánh ngon lành, bụng không đau tí nào."
      ],
      "lesson": "Trước khi ăn và sau khi đi vệ sinh, bé rửa tay bằng xà phòng nhé.",
-     "scene": "a happy little Vietnamese boy washing his hands with lots of soap bubbles at a sink, tiny cartoon germs running away scared"
+     "scene": "a happy little Vietnamese boy washing his hands with lots of soap bubbles at a sink, tiny cartoon germs running away scared",
+     "cast": "a little Vietnamese boy Bin in a green t-shirt, his mother in an apron, and tiny cute cartoon germs",
+     "pageScenes": [
+      "close-up of Bin's dirty little hands with tiny cute green cartoon germs dancing on them",
+      "Bin coming in from the yard reaching for a plate of cookies, the tiny germs cheering",
+      "mother calling from the kitchen, Bin at the sink turning on the tap and rubbing soap into big white bubbles",
+      "Bin scrubbing between his fingers, the tiny germs screaming and sliding away down the drain with the water",
+      "Bin with clean hands happily eating a cookie at the table, mother smiling"
+     ]
     },
     {
      "id": "tho-an-rau",
@@ -1186,7 +1202,15 @@
       "Mấy tuần sau, Na chạy nhanh như bạn Thỏ. Na bảo mẹ: “Mẹ ơi, mai nấu canh rau ngót cho con nhé!”"
      ],
      "lesson": "Bé ăn nhiều rau xanh để khoẻ mạnh nhé.",
-     "scene": "a happy little Vietnamese girl eating colorful vegetables, broccoli and carrots, at a dinner table next to a cheerful bunny friend"
+     "scene": "a happy little Vietnamese girl eating colorful vegetables, broccoli and carrots, at a dinner table next to a cheerful bunny friend",
+     "cast": "a little Vietnamese girl Na with a ponytail in a purple dress, her mother, and a cheerful white bunny friend",
+     "pageScenes": [
+      "dinner table, Na pushing green vegetables to the edge of her bowl with a frown",
+      "a playground, other kids running fast while Na sits tired on a bench",
+      "mother sitting with Na, showing her colorful vegetables with little sparkles, the bunny running fast in a picture",
+      "Na trying a piece of broccoli with surprise, then happily eating carrots and morning glory greens",
+      "Na running fast in a race with the bunny friend, both laughing"
+     ]
     },
     {
      "id": "tu-mac-ao",
@@ -1200,7 +1224,15 @@
       "Mẹ vỗ tay: “Con trai mẹ lớn rồi!” Bin đứng trước gương, ưỡn ngực tự hào."
      ],
      "lesson": "Bé tập tự làm những việc nhỏ như mặc áo, đi dép nhé.",
-     "scene": "a proud little Vietnamese boy putting on his t-shirt by himself in front of a mirror, mother clapping happily, bright bedroom"
+     "scene": "a proud little Vietnamese boy putting on his t-shirt by himself in front of a mirror, mother clapping happily, bright bedroom",
+     "cast": "a little Vietnamese boy Bin with short black hair, and his mother in a light green blouse",
+     "pageScenes": [
+      "bedroom morning, Bin holding a yellow t-shirt and telling mother he wants to dress himself",
+      "Bin with his head stuck in the t-shirt sleeve, giggling, mother laughing",
+      "mother kneeling and pointing to the t-shirt label, showing the big hole for the head",
+      "Bin popping his head out and pushing his arms through the sleeves, then buttoning his shorts",
+      "Bin standing proudly in front of a mirror fully dressed, mother clapping"
+     ]
     },
     {
      "id": "cu-con-thuc-khuya",
@@ -1214,7 +1246,15 @@
       "Sáng hôm sau, Sóc con dậy sớm, tươi tỉnh, nhảy nhót khắp cành cây. Ngủ sớm thật là thích!"
      ],
      "lesson": "Bé đi ngủ sớm để lớn nhanh và khoẻ mạnh nhé.",
-     "scene": "a sleepy little squirrel tucked in a cozy tree hole bed under the moon, a friendly wise owl on a branch saying goodnight"
+     "scene": "a sleepy little squirrel tucked in a cozy tree hole bed under the moon, a friendly wise owl on a branch saying goodnight",
+     "cast": "a little brown squirrel with a fluffy tail, its mother squirrel, and a wise brown owl with big eyes",
+     "pageScenes": [
+      "night, the little squirrel peeking out of a tree hole watching the owl fly under the moon, mother calling it to bed",
+      "a woodland classroom, the squirrel yawning and dozing at its desk while the teacher tells a story",
+      "daytime, the owl sleepy on a branch explaining kindly to the little squirrel",
+      "evening, the squirrel brushing its teeth, hugging mother, then climbing into a cozy leaf bed",
+      "bright morning, the refreshed squirrel jumping happily from branch to branch"
+     ]
     },
     {
      "id": "uong-nuoc",
@@ -1228,7 +1268,15 @@
       "Na và cây con cùng lớn lên khoẻ mạnh, xanh tươi."
      ],
      "lesson": "Bé uống đủ nước lọc mỗi ngày, ít uống nước ngọt nhé.",
-     "scene": "a little Vietnamese girl watering a small green plant in a pot while holding her own water bottle, sunny windowsill"
+     "scene": "a little Vietnamese girl watering a small green plant in a pot while holding her own water bottle, sunny windowsill",
+     "cast": "a little Vietnamese girl Na with short hair in a light blue dress, and her mother",
+     "pageScenes": [
+      "a windowsill, Na looking sadly at a small potted plant with drooping leaves",
+      "Na watering the plant with a small watering can, the leaves standing up green again",
+      "mother explaining to Na, holding a glass of water, a playful little drawing of a thirsty plant and a thirsty child",
+      "Na putting a pink water bottle in her backpack, then drinking water after playing in the schoolyard",
+      "Na and her taller, healthier plant side by side in sunshine, both looking happy"
+     ]
     },
     {
      "id": "do-choi-di-ngu",
@@ -1242,7 +1290,15 @@
       "Từ đó, chơi xong Bin luôn cất đồ chơi. Nhà gọn gàng, lần sau tìm đồ chơi cũng nhanh hơn."
      ],
      "lesson": "Chơi xong, bé cất đồ chơi vào đúng chỗ nhé.",
-     "scene": "a little Vietnamese boy putting colorful toys into a big toy box, teddy bear and toy cars with sleepy happy faces, tidy bedroom"
+     "scene": "a little Vietnamese boy putting colorful toys into a big toy box, teddy bear and toy cars with sleepy happy faces, tidy bedroom",
+     "cast": "a little Vietnamese boy Bin in striped pajamas, his mother, and his toys: a teddy bear, toy cars and wooden blocks with cute faces",
+     "pageScenes": [
+      "a messy living room with toys scattered everywhere, cars under the table and a teddy bear on a chair",
+      "a dream scene at night, the toys with sad faces shivering on the floor saying they have no place to sleep",
+      "morning, mother handing Bin a big colorful toy box",
+      "Bin putting cars into the box, blocks into a basket and the teddy bear on the bed, toys smiling",
+      "a tidy bedroom, Bin waving goodnight to his toys sleeping happily in their box"
+     ]
     },
     {
      "id": "gau-tu-xuc-com",
@@ -1256,7 +1312,15 @@
       "Về nhà, Gấu con khoe mẹ. Mẹ thơm Gấu con: “Con giỏi quá, con tự ăn được rồi!”"
      ],
      "lesson": "Bé tập tự xúc cơm, rơi cũng không sao, cứ thử tiếp nhé.",
-     "scene": "a proud little bear cub eating rice by itself with a spoon at a small kindergarten table, a kind teacher smiling"
+     "scene": "a proud little bear cub eating rice by itself with a spoon at a small kindergarten table, a kind teacher smiling",
+     "cast": "a little brown bear cub in a yellow bib, its mother bear, a kind kindergarten teacher, a kitten and a bunny classmate",
+     "pageScenes": [
+      "home kitchen, the bear cub waiting with an open mouth while busy mother cooks, rice bowl getting cold",
+      "kindergarten lunch, the kitten and bunny classmates eating with spoons by themselves",
+      "the bear cub holding a spoon, some rice falling on the table, the teacher encouraging",
+      "the bear cub scooping rice carefully, the bowl almost empty, proud face",
+      "home, the bear cub showing its empty bowl to mother, mother kissing its forehead"
+     ]
     },
     {
      "id": "chiec-bo-xinh",
@@ -1270,7 +1334,15 @@
       "Mẹ dán cho Bông một ngôi sao vàng. Bông tự hào vì mình đã lớn."
      ],
      "lesson": "Buồn đi vệ sinh, bé gọi người lớn và đi đúng chỗ nhé.",
-     "scene": "a cheerful little Vietnamese toddler girl getting a gold star sticker from her mother next to a cute yellow duck potty, clean bright bathroom"
+     "scene": "a cheerful little Vietnamese toddler girl getting a gold star sticker from her mother next to a cute yellow duck potty, clean bright bathroom",
+     "cast": "a little Vietnamese toddler girl Bong with two tiny buns, her mother, and a cute yellow duck-shaped potty",
+     "pageScenes": [
+      "mother giving Bong a yellow duck potty, Bong looking at it curiously but shy",
+      "mother kneeling and gently explaining to Bong beside the potty",
+      "Bong with wet pants looking sad near her toys, mother hugging her kindly",
+      "Bong calling mother and sitting on the duck potty, then washing her hands at a small sink",
+      "mother putting a gold star sticker on a chart, Bong beaming with pride"
+     ]
     },
     {
      "id": "mat-tho-moi",
@@ -1284,7 +1356,15 @@
       "Mắt Thỏ sáng long lanh trở lại. Thỏ thấy chơi ngoài trời còn vui hơn xem điện thoại nhiều."
      ],
      "lesson": "Bé xem ti vi, điện thoại một chút thôi, rồi ra chơi và cho mắt nghỉ nhé.",
-     "scene": "a happy little bunny playing outside chasing butterflies in a green garden, a phone resting turned off on a bench nearby"
+     "scene": "a happy little bunny playing outside chasing butterflies in a green garden, a phone resting turned off on a bench nearby",
+     "cast": "a little white bunny with long ears, its mother bunny, and a kind owl doctor with glasses",
+     "pageScenes": [
+      "the bunny lying on a sofa staring at a phone with cartoons, toys forgotten around",
+      "evening, the bunny rubbing its red tired eyes, the room looking blurry",
+      "the owl doctor gently checking the bunny's eyes, pointing to green trees outside the window",
+      "the bunny chasing butterflies in the garden, then building blocks and reading a picture book with mother",
+      "the bunny with sparkling bright eyes playing in a sunny garden, the phone turned off on a bench"
+     ]
     }
    ]
   },
