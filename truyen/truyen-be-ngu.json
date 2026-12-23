@@ -930,7 +930,15 @@
       "Mưa tạnh, cầu vồng hiện ra. Các bạn cảm ơn Ếch, rồi cùng nhau đi ngắm cầu vồng."
      ],
      "lesson": "Bạn gặp khó khăn, bé giúp đỡ và chia sẻ cùng bạn nhé.",
-     "scene": "a friendly green frog sharing a big lotus leaf umbrella with a little ant, a ladybug and a dragonfly in the rain on a pond"
+     "scene": "a friendly green frog sharing a big lotus leaf umbrella with a little ant, a ladybug and a dragonfly in the rain on a pond",
+     "cast": "a little red ant with big eyes, a friendly green frog, a cute spotted ladybug and a blue dragonfly",
+     "pageScenes": [
+      "a little red ant running through tall grass as heavy rain starts falling, soaked and worried",
+      "a green frog sitting under a huge lotus leaf on a pond, waving and calling the wet ant to come in",
+      "the ladybug and the dragonfly flying in from the rain, the frog making room under the crowded lotus leaf",
+      "all four friends squeezed together under the lotus leaf, laughing and telling stories, raindrops bouncing on the leaf",
+      "the rain stopped, a bright rainbow over the pond, the four friends walking together to look at it"
+     ]
     },
     {
      "id": "qua-tao-chia-doi",
@@ -944,7 +952,15 @@
       "Sóc cười: “Táo chia đôi ngon hơn táo ăn một mình!” Từ đó hai bạn có gì cũng chia cho nhau."
      ],
      "lesson": "Chia sẻ với bạn thì vui hơn giành lấy một mình.",
-     "scene": "a cute squirrel and a baby hedgehog each happily eating half of a red apple under a tree, a wise owl watching from a branch"
+     "scene": "a cute squirrel and a baby hedgehog each happily eating half of a red apple under a tree, a wise owl watching from a branch",
+     "cast": "a cute brown squirrel with a fluffy tail, a small round baby hedgehog, and a wise gray owl with round glasses",
+     "pageScenes": [
+      "the squirrel and the hedgehog finding a shiny red apple under a big tree, both surprised and happy",
+      "the squirrel and the hedgehog tugging the apple between them, frowning at each other",
+      "a wise owl on a branch above leaning down and speaking kindly to the two friends",
+      "the hedgehog carefully cutting the apple into two equal halves, the squirrel watching excitedly",
+      "the two friends sitting side by side eating their apple halves and laughing, sunset light under the tree"
+     ]
     },
     {
      "id": "ban-moi-den-lop",
@@ -958,7 +974,15 @@
       "Từ hôm đó, Hươu Cao có thật nhiều bạn. Hươu Cao không còn thấy lạ lẫm nữa."
      ],
      "lesson": "Có bạn mới, bé chào và rủ bạn cùng chơi nhé.",
-     "scene": "a friendly little bunny welcoming a shy baby giraffe with a backpack into a colorful kindergarten classroom, other animal kids playing"
+     "scene": "a friendly little bunny welcoming a shy baby giraffe with a backpack into a colorful kindergarten classroom, other animal kids playing",
+     "cast": "a shy baby giraffe with a small yellow backpack, a friendly little white bunny in a pink dress, and other animal kindergarten kids",
+     "pageScenes": [
+      "a bright kindergarten classroom, the shy baby giraffe standing alone in a corner holding its backpack straps",
+      "animal kids busy playing pretend shop, the baby giraffe looking down sadly in the background",
+      "the little bunny running over to the giraffe with a big smile, offering a paw",
+      "the giraffe stretching its long neck to get a red ball stuck in a tree in the schoolyard, all kids cheering",
+      "the giraffe happily playing ring-around with many animal friends in the schoolyard"
+     ]
     },
     {
      "id": "rua-va-huou",
@@ -972,7 +996,15 @@
       "Các bạn trong rừng hiểu ra: mỗi người một khác, nhưng ai cũng có điểm hay để giúp nhau."
      ],
      "lesson": "Bạn khác mình không sao cả. Ai cũng có điểm hay, mình cùng chơi nhé.",
-     "scene": "a tall baby giraffe bending down to share green leaves with a tiny smiling turtle, both best friends in a sunny savanna"
+     "scene": "a tall baby giraffe bending down to share green leaves with a tiny smiling turtle, both best friends in a sunny savanna",
+     "cast": "a tall friendly baby giraffe with brown spots and a tiny green smiling turtle",
+     "pageScenes": [
+      "savanna, other animals pointing and whispering at the very tall giraffe standing next to the tiny turtle",
+      "the giraffe reaching up high to pick fresh green leaves and lowering them to feed the turtle",
+      "the giraffe sadly looking at a shiny bead bracelet fallen into a narrow rock crack, the turtle crawling into the crack",
+      "the turtle handing the bracelet to the giraffe, the giraffe bending down hugging the turtle",
+      "the giraffe and the turtle with many animal friends together under a big acacia tree at sunset"
+     ]
     },
     {
      "id": "hai-chu-de",
@@ -986,7 +1018,15 @@
       "Dê Đen nói: “Lần sau tớ sẽ nhường cậu trước!” Hai chú dê trở thành đôi bạn tốt."
      ],
      "lesson": "Biết nhường nhịn nhau thì ai cũng vui, không ai bị đau.",
-     "scene": "a white goat lying down on a narrow wooden bridge so a black goat can gently step over, a sparkling stream below, both smiling"
+     "scene": "a white goat lying down on a narrow wooden bridge so a black goat can gently step over, a sparkling stream below, both smiling",
+     "cast": "a fluffy white goat and a black goat, both small with little horns",
+     "pageScenes": [
+      "a narrow wooden bridge over a sparkling stream, the white goat and the black goat stepping onto opposite ends",
+      "a memory scene: the two goats butting heads on the bridge and both splashing into the stream",
+      "the white goat on the bridge kindly lying down flat and inviting the black goat to step over",
+      "the black goat gently stepping over the white goat's back, both smiling",
+      "the two goats walking together on a green meadow beside the stream, best friends"
+     ]
     },
     {
      "id": "nhim-con-co-gai",
@@ -1000,7 +1040,15 @@
       "Thỏ nói: “Hoá ra gai của cậu để bảo vệ mọi người.” Từ đó, các bạn chơi cùng Nhím, chỉ cần nhẹ nhàng một chút là được."
      ],
      "lesson": "Đừng xa lánh bạn vì bạn khác mình. Hãy tìm hiểu bạn trước nhé.",
-     "scene": "a brave little hedgehog puffing up its spines protecting a group of small forest animal friends, a bunny hugging it gently afterward"
+     "scene": "a brave little hedgehog puffing up its spines protecting a group of small forest animal friends, a bunny hugging it gently afterward",
+     "cast": "a small brown hedgehog with soft-looking spines, a white bunny, a little squirrel and a baby deer-like fawn friend, and a sneaky orange fox",
+     "pageScenes": [
+      "forest friends playing tag and avoiding the hedgehog, the hedgehog standing alone",
+      "the hedgehog sitting sadly under a big tree watching the others play",
+      "a sneaky fox appearing from bushes, the small animals running, the brave hedgehog standing in front puffing up its spines",
+      "the fox running away scared, the friends coming back to thank the hedgehog",
+      "the bunny gently hugging the hedgehog, all friends playing together happily"
+     ]
     },
     {
      "id": "chim-se-bi-thuong",
@@ -1014,7 +1062,15 @@
       "Từ đó, sáng nào Chim Sẻ cũng hót những bài hay nhất để cảm ơn các bạn."
      ],
      "lesson": "Bạn bị đau, bé quan tâm, giúp đỡ bạn nhé.",
-     "scene": "little forest animal friends, a bunny, a hen and a squirrel, caring for a small sparrow with a bandaged wing in a straw nest"
+     "scene": "little forest animal friends, a bunny, a hen and a squirrel, caring for a small sparrow with a bandaged wing in a straw nest",
+     "cast": "a small brown sparrow, a white bunny, a red-and-white hen and a brown squirrel",
+     "pageScenes": [
+      "stormy windy day, a little sparrow fallen on the grass with a hurt wing",
+      "the bunny running to call friends, the hen carrying healing leaves and the squirrel carrying chestnuts",
+      "the friends building a cozy straw nest, the sparrow with a bandaged wing resting inside while they tell stories",
+      "weeks later, the sparrow flapping its healed wings and flying up, the friends cheering below",
+      "sunny morning, the sparrow singing on a branch, music notes floating to the friends below"
+     ]
     },
     {
      "id": "lau-dai-cat",
@@ -1028,7 +1084,15 @@
       "Bố mẹ chụp ảnh khen hai bạn. Bin nói: “Làm cùng nhau vui hơn làm một mình!”"
      ],
      "lesson": "Cùng nhau làm việc thì làm được nhiều điều lớn hơn.",
-     "scene": "two happy Vietnamese toddlers building a big sandcastle together on a sunny beach with a bucket and a shovel, little flag on top"
+     "scene": "two happy Vietnamese toddlers building a big sandcastle together on a sunny beach with a bucket and a shovel, little flag on top",
+     "cast": "a little Vietnamese boy Bin in blue swim shorts and a sun hat, and a little Vietnamese girl Na in a yellow swimsuit",
+     "pageScenes": [
+      "sunny beach, Bin and Na each building their own sandcastle next to each other",
+      "Bin's sandcastle collapsing, Na's castle very tiny because she has no shovel, both looking frustrated",
+      "Na walking over to Bin holding her bucket, suggesting they build together",
+      "Bin shoveling sand and Na flipping the bucket molds, building a big castle with a flag and a moat",
+      "the parents taking a photo of Bin and Na proudly standing beside the biggest sandcastle on the beach"
+     ]
     },
     {
      "id": "khi-ban-bi-nga",
@@ -1042,7 +1106,15 @@
       "Các bạn lúc nãy cười cũng đến xin lỗi Mít. Từ đó, cả lớp hứa: bạn ngã thì đỡ, không cười chê."
      ],
      "lesson": "Bạn bị ngã, bé đỡ bạn dậy và gọi người lớn, không cười chê bạn.",
-     "scene": "a kind little Vietnamese girl helping a boy who fell get up in a kindergarten playground, a teacher coming with a star bandage"
+     "scene": "a kind little Vietnamese girl helping a boy who fell get up in a kindergarten playground, a teacher coming with a star bandage",
+     "cast": "a little Vietnamese boy Mit in a white school shirt, a kind little Vietnamese girl Na with pigtails, and a gentle female kindergarten teacher",
+     "pageScenes": [
+      "kindergarten playground, Mit tripping and falling, his knee scraped, crying",
+      "a few kids standing far away pointing and giggling, Mit crying harder",
+      "Na running to help Mit stand up, holding his hand kindly",
+      "the teacher cleaning Mit's knee and putting on a star-shaped bandage, praising Na",
+      "the kids who laughed coming to say sorry to Mit, everyone holding hands in a circle"
+     ]
     },
     {
      "id": "lam-lanh",
@@ -1056,7 +1128,15 @@
       "Hai bạn móc ngón tay út: “Làm lành, làm lành, không giận nữa nhé!” Rồi cùng nhau chơi đến tối."
      ],
      "lesson": "Bạn bè giận nhau, mình nói xin lỗi và làm lành thật nhanh nhé.",
-     "scene": "a brown bear cub and a white bunny hooking pinky fingers to make up, a toy car between them, rainbow in the sky behind"
+     "scene": "a brown bear cub and a white bunny hooking pinky fingers to make up, a toy car between them, rainbow in the sky behind",
+     "cast": "a brown bear cub in red overalls and a white bunny with a blue bow",
+     "pageScenes": [
+      "the bear and the bunny pulling a toy car between them, then turning their backs to each other angrily",
+      "the bear playing alone on one side of the yard and the bunny alone on the other side, both bored",
+      "the bear sitting thinking, a dreamy thought bubble of the two friends playing hide and seek and picking strawberries",
+      "the bear bringing the toy car to the bunny and apologizing, the bunny smiling",
+      "the bear and the bunny hooking pinky fingers, a rainbow in the sky, playing with the car together"
+     ]
     }
    ]
   },
