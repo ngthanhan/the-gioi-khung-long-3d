@@ -1536,6 +1536,20 @@
       .header-tools { flex-wrap: nowrap; flex-shrink: 0; }
       .tool-btn { white-space: nowrap; padding: 6px 10px; }
     }
+
+    /* Màn hình lớn: trải hết bề ngang, ảnh to theo chiều cao màn hình */
+    .header-inner, .main, .site-footer { max-width: none; }
+    @media (min-width: 1500px) {
+      .explore-book .page-cards { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+      .studio-book .studio-frame { max-width: min(100%, calc(100vh - 230px)); }
+      .manners-book .studio-frame { max-width: min(100%, calc(100vh - 420px)); }
+      .studio-book .read-name { font-size: clamp(2rem, 2.6vw, 3.4rem); }
+      .studio-book .read-big-btn { min-height: 140px; }
+      .story-text { font-size: clamp(1.45rem, 1.6vw, 2.2rem); }
+      .quiz-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+      .quiz-option img { max-width: 100%; }
+    }
+    .quiz-shell { max-width: none; }
   </style>
 </head>
 <body>
@@ -3024,6 +3038,18 @@ function renderDino3DSVG(id, spec) {
       el.addEventListener('click', (e) => { if (swiped) { e.stopPropagation(); e.preventDefault(); swiped = false; } }, true);
     }
 
+    const exploreWide = () => window.matchMedia('(min-width: 1500px)').matches;
+    (() => {
+      let wasWide = exploreWide();
+      window.addEventListener('resize', () => {
+        const w = exploreWide();
+        if (w === wasWide) return;
+        wasWide = w;
+        state.page = 1;
+        renderExploreGrid();
+      });
+    })();
+
     function goExplorePage(page) {
       if (!page || page === state.page) return;
       const dir = page > state.page ? 1 : -1;
@@ -3039,7 +3065,7 @@ function renderDino3DSVG(id, spec) {
     // TAB 1: RENDER EXPLORE GRID + PAGINATION
     function renderExploreGrid() {
       const all = getFilteredDinos();
-      const perPage = 8; // 1 lần mở sách = 2 trang × 4 bạn
+      const perPage = exploreWide() ? 16 : 8; // 1 lần mở sách = 2 trang × 4 bạn (màn hình lớn: 2 trang × 8 bạn)
       const totalPages = Math.max(1, Math.ceil(all.length / perPage));
       if (state.page > totalPages) state.page = totalPages;
       const start = (state.page - 1) * perPage;
