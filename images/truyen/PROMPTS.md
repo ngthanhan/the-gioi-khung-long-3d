@@ -1489,7 +1489,7 @@ Generate a square 1:1 image: Adorable friendly 3D Pixar-style illustration for a
 
 #### #50 trang 1 · File: `050-lam-lanh-1.png`
 ```text
-Generate a square 1:1 image: Adorable friendly 3D Pixar-style picture book illustration, page 1 of a 5-page bedtime story. Characters (keep them exactly the same on every page of this story): a brown bear cub in red overalls and a white bunny with a blue bow. Scene: the bear and the bunny pulling a toy car between them, then turning their backs to each other angrily. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+Generate a square 1:1 image: Adorable friendly 3D Pixar-style picture book illustration, page 1 of a 5-page bedtime story. Characters (keep them exactly the same on every page of this story): a brown bear cub in red overalls and a white bunny with a blue bow. Scene: the bear and the bunny both tugging at the same red toy car on the playroom rug, pouting at each other. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
 ```
 
 #### #50 trang 2 · File: `050-lam-lanh-2.png`
@@ -1686,7 +1686,7 @@ Generate a square 1:1 image: page 3 of the same bedtime story. Draw a NEW pictur
 
 #### #56 trang 4 · File: `056-uong-nuoc-4.png`
 ```text
-Generate a square 1:1 image: page 4 of the same bedtime story. Draw a NEW picture with a clearly different composition, camera angle and action for this scene (not a small edit of the previous picture), same art style and the same characters looking exactly the same as before (a little Vietnamese girl Na with short hair in a light blue dress, and her mother). Scene: Na putting a pink water bottle in her backpack, then drinking water after playing in the schoolyard. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+Generate a square 1:1 image: page 4 of the same bedtime story. Draw a NEW picture with a clearly different composition, camera angle and action for this scene (not a small edit of the previous picture), same art style and the same characters looking exactly the same as before (a little Vietnamese girl Na with short hair in a light blue dress, and her mother). Scene: Na sitting on a bench in the sunny schoolyard after playing, happily drinking from her pink water bottle, mother smiling beside her. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
 ```
 
 #### #56 trang 5 · File: `056-uong-nuoc-5.png`
@@ -1776,7 +1776,7 @@ Generate a square 1:1 image: page 3 of the same bedtime story. Draw a NEW pictur
 
 #### #59 trang 4 · File: `059-chiec-bo-xinh-4.png`
 ```text
-Generate a square 1:1 image: page 4 of the same bedtime story. Draw a NEW picture with a clearly different composition, camera angle and action for this scene (not a small edit of the previous picture), same art style and the same characters looking exactly the same as before (a little Vietnamese toddler girl Bong with two tiny buns, her mother, and a cute yellow duck-shaped potty). Scene: Bong calling mother and sitting on the duck potty, then washing her hands at a small sink. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+Generate a square 1:1 image: page 4 of the same bedtime story. Draw a NEW picture with a clearly different composition, camera angle and action for this scene (not a small edit of the previous picture), same art style and the same characters looking exactly the same as before (a little Vietnamese toddler girl Bong with two tiny buns, her mother, and a cute yellow duck-shaped potty). Scene: Bong washing her hands with soap at a small low sink, standing on a little stool, mother helping her and smiling, the yellow duck potty in the background. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
 ```
 
 #### #59 trang 5 · File: `059-chiec-bo-xinh-5.png`
@@ -1806,7 +1806,7 @@ Generate a square 1:1 image: page 3 of the same bedtime story. Draw a NEW pictur
 
 #### #60 trang 4 · File: `060-mat-tho-moi-4.png`
 ```text
-Generate a square 1:1 image: page 4 of the same bedtime story. Draw a NEW picture with a clearly different composition, camera angle and action for this scene (not a small edit of the previous picture), same art style and the same characters looking exactly the same as before (a little white bunny with long ears, its mother bunny, and a kind owl doctor with glasses). Scene: the bunny chasing butterflies in the garden, then building blocks and reading a picture book with mother. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
+Generate a square 1:1 image: page 4 of the same bedtime story. Draw a NEW picture with a clearly different composition, camera angle and action for this scene (not a small edit of the previous picture), same art style and the same characters looking exactly the same as before (a little white bunny with long ears, its mother bunny, and a kind owl doctor with glasses). Scene: the bunny sitting on mother bunny's lap in a cosy armchair, reading a picture book together, the owl doctor watching kindly. Big expressive glossy eyes, sweet warm smiles, smooth soft 3D clay-toy matte render with soft warm lighting, gentle pastel colors, for toddlers age 3-5, ultra clean, no text, no letters, square 1:1
 ```
 
 #### #60 trang 5 · File: `060-mat-tho-moi-5.png`
